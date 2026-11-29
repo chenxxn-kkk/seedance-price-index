@@ -1,0 +1,74 @@
+[
+  {
+    "slug":"cutout",
+    "usd5":4.0,
+    "minimumTopupUSD":5.0,
+    "source":"https://www.cutout.pro/api-document/image-to-video",
+    "termsSource":"https://www.cutout.pro/image-pricing",
+    "basis":{"zh":"网页标准版 720p 五秒示例扣 80 个图像积分。按最小单买包 $5/100 积分计，每条折 $4.00。","en":"The standard 720p five-second generator quote is 80 image credits. The $5 pack of 100 credits makes this $4.00 per clip at the entry pack’s rate."},
+    "footnote":{"zh":"按 $7,500/500,000 图像积分的大包可折 $1.20/条。先确认接受的预付总额，再选择换算单价。","en":"The $7,500 pack of 500,000 image credits gives $1.20 per clip. The pack size determines the effective per-credit price."}
+  },
+  {
+    "slug": "bandicam",
+    "usd5": 3.69815,
+    "minimumTopupUSD": 19.99,
+    "source": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/",
+    "termsSource": "https://bandicam.ai/pricing?billing=monthly",
+    "basis": {"zh":"720p、16:9、带声文生五秒需 370 积分。按最低门槛包折算：370 × $19.99 ÷ 2,000。","en":"A five-second 720p 16:9 text-to-video job with sound uses 370 credits. With the entry pack the allocation is 370 × $19.99 ÷ 2,000."},
+    "footnote": {"zh":"也可一次购买 $499.99 的 85,000 积分，按该大包用足额度约 $2.1764/条。可用地区与积分有效期以本站条款为准。","en":"The $499.99 pack of 85,000 credits gives about $2.1764 per clip at full utilization. The entry-pack column keeps the upfront cash requirement visible."}
+  },
+  {
+    "slug":"martini",
+    "usd5":2.25,
+    "minimumTopupUSD":null,
+    "source":"https://www.martini.film/production-calculator",
+    "termsSource":"https://www.martini.film/pricing",
+    "basis":{"zh":"Martini 制作计算器将 720p 成片的 Seedance 2.5 按 $0.45/秒估算，五秒约 $2.25。","en":"Martini’s production calculator attributes 720p finals to Seedance 2.5 at $0.45 per second, or $2.25 for five seconds."},
+    "footnote":{"zh":"该列仅采用平台预付 Olives 路径，以 $0.10/olive 为换算依据。自带供应商密钥时另外结算。","en":"This uses the studio’s prepaid Olives at $0.10 per olive. Bringing a provider key has a different billing arrangement."}
+  },
+  {
+    "slug": "made",
+    "usd5": 0.98,
+    "source": "https://www.made.app/price-sheet/seedance-2-5",
+    "termsSource": "https://www.made.app/pricing",
+    "minimumTopupUSD": 20,
+    "basis": {
+      "zh": "Made 网页工作室的常规主路由：标准 2.5、720p、5 秒、无输入视频，每秒 $0.196，按整条向上取整到美分。",
+      "en": "Made web studio, primary route: full 2.5, 720p, five seconds, no input video. The published rate is $0.196 per second with the clip rounded up to the cent."
+    },
+    "footnote": {
+      "zh": "至少充值 $20，余额不过期。音频开关同价；如果转入备用服务，720p 的后备费率为每秒 $0.267 或 $0.473。",
+      "en": "Top-ups start at $20 and credits do not expire. Audio has the same price. If a backup provider takes the job, the published 720p rates rise to $0.267 or $0.473 per second."
+    }
+  },
+  {
+    "slug": "sume",
+    "usd5": 1.1556,
+    "source": "https://www.sume.com/compare/seedance-2-5-price",
+    "termsSource": "https://www.sume.com/pricing",
+    "minimumTopupUSD": 5,
+    "basis": {
+      "zh": "Sume Studio 默认价格表，标准 2.5，16:9、720p、无输入视频，5 秒示例列 $1.1556。",
+      "en": "Sume Studio default price book, full 2.5, 16:9, 720p, no video input. The five-second worked example is $1.1556."
+    },
+    "footnote": {
+      "zh": "预付余额 $5 起，购买额度时支付处理费另计；不能把 $1.1556 当作首次付款金额。",
+      "en": "Prepaid balance starts at $5 and payment-processing fees apply to credit purchases. The clip price excludes those fees and the minimum deposit."
+    }
+  },
+  {
+    "slug": "fal",
+    "usd5": 2.365,
+    "source": "https://fal.ai/learn/tools/how-to-access-seedance-2-5-on-fal",
+    "termsSource": "https://fal.ai/seedance-2.5",
+    "minimumTopupUSD": null,
+    "basis": {
+      "zh": "fal 美国托管的网页 Playground，标准 2.5、16:9、720p、无视频参考，公开近似单价每秒 $0.473，5 秒折约 $2.365。",
+      "en": "fal US-hosted web Playground, full 2.5, 16:9, 720p and no video reference. Published approximate $0.473 per second × 5 seconds."
+    },
+    "footnote": {
+      "zh": "最终按视频 token 结算，音频包含在内。未计试用或优惠；此表未核实最低入金。",
+      "en": "Actual charges settle on video tokens and include audio. Trial allocations are excluded; the minimum deposit is unverified."
+    }
+  }
+]

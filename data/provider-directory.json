@@ -1,0 +1,4847 @@
+{
+  "checked": "2026-11-29",
+  "scope": "Standard Seedance 2.5 access documented by the operator. One record per product channel, including separately billed API access and integrations.",
+  "maintainer": "Callirra",
+  "providers": [
+    {
+      "slug": "123rf",
+      "name": "123RF",
+      "home": "https://123rf.com/",
+      "model": "https://www.123rf.com/ai-video-generator/",
+      "price": "https://www.123rf.com/products/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "123RF 将标准 2.5 与其他视频模型列在其 AI Video Generator 选择器中。",
+        "en": "123RF lists standard 2.5 in its AI Video Generator’s model picker."
+      },
+      "note": {
+        "zh": "如果已有图库订阅，另核对生成服务的扣分方式与可用模型；素材下载次数不能当作视频生成次数。",
+        "en": "For a stock-library subscription, check video-generation credits separately from stock-download quotas."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "123rf.com"
+    },
+    {
+      "slug": "302-ai",
+      "name": "302.AI",
+      "home": "https://302.ai",
+      "model": "https://302.ai/product/detail/jimeng-doubao-seedance-2-5-260628",
+      "price": "https://302.ai/product/detail/jimeng-doubao-seedance-2-5-260628",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "302.AI 的 API 超市公开 doubao-seedance-2-5-260628 的接口、参数与计费单位。",
+        "en": "302.AI’s API marketplace lists the endpoint, parameters and billing units for doubao-seedance-2-5-260628."
+      },
+      "note": {
+        "zh": "网关保留火山方舟风格的任务路径；按每百万 token 的起售价无法直接推算每条成片价格。",
+        "en": "The gateway uses an Ark-style task route. A starting rate per million tokens is insufficient for a fixed clip cost."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://302.ai/product/list?cate=api&tag=Video+Generation"
+      ],
+      "siteDomain": "302.ai"
+    },
+    {
+      "slug": "a2e",
+      "name": "A2E",
+      "home": "https://a2e.ai/",
+      "model": "https://video.a2e.ai/seedance-2-5",
+      "price": "https://video.a2e.ai/seedance-2-5",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "A2E 的标准版 2.5 视频生成器公布不同分辨率、输入视频与输出时长的费率。",
+        "en": "A2E publishes separate 2.5 rates by resolution and input type in its generator."
+      },
+      "note": {
+        "zh": "有参考视频时还有最低输入计费长度，不能只把实际秒数简单相加。",
+        "en": "Video-reference billing uses a minimum input duration that can exceed the reference’s actual length."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "a2e.ai"
+    },
+    {
+      "slug": "abacus",
+      "name": "Abacus.AI",
+      "home": "https://abacus.ai/",
+      "model": "https://abacus.ai/teams/chatllm",
+      "price": null,
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "ChatLLM 的供应商目录将 Seedance 2.5 和 Kling 列为同一助手内可用的视频模型。",
+        "en": "Abacus.AI lists Seedance 2.5 among the video models in its ChatLLM assistant."
+      },
+      "note": {
+        "zh": "套餐的整体额度还可供其他工具使用；在当前工作区确认模型选项和一次请求的预估。",
+        "en": "The plan is shared across assistant tools. Confirm the model and request quote inside the workspace."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "abacus.ai"
+    },
+    {
+      "slug": "acrylic",
+      "name": "Acrylic（原 Yapper）",
+      "home": "https://acrylic.so/",
+      "model": "https://acrylic.so/seedance-2-5",
+      "price": "https://acrylic.so/seedance-2-5",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "把参考素材与预期声音一起带入 Acrylic 的 2.5 入口，保留一次生成的参数。",
+        "en": "Bring reference material and audio direction to Acrylic’s 2.5 workspace and retain that take’s settings."
+      },
+      "note": {
+        "zh": "Yapper 的旧模型网址已跳转 Acrylic；商事披露列出 Dream Vision Labs，同一供应商只计一次。",
+        "en": "Yapper’s model URL redirects to Acrylic. Its legal notice identifies Dream Vision Labs; both names refer to one supplier."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://acrylic.so/legal/tokushoho"
+      ],
+      "siteDomain": "acrylic.so"
+    },
+    {
+      "slug": "adobe",
+      "name": "Adobe Firefly",
+      "home": "https://firefly.adobe.com/",
+      "model": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html",
+      "price": "https://www.adobe.com/products/firefly/plans.html?country=US&locale=en_US",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Adobe 在合作模型表中列明 Seedance 2.5 的文本、图像视频生成和 Firefly Boards 入口。",
+        "en": "Adobe documents Seedance 2.5 for text-to-video, image-to-video and Firefly Boards."
+      },
+      "note": {
+        "zh": "官网区分 2.0 和 2.5；2.5 的 720p 输出为每秒 95 个生成式积分，先核对所选版本。",
+        "en": "The partner-model table separates 2.0 from 2.5 and quotes 95 generative credits per second at 720p for 2.5."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "adobe.com"
+    },
+    {
+      "slug": "adstellar",
+      "name": "AdStellar",
+      "home": "https://www.adstellar.ai",
+      "model": "https://www.adstellar.ai/ai-product-video-generator",
+      "price": "https://www.adstellar.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "AdStellar 的商品视频制作器列出 2.5 的参考素材模式，可选择 5、10、15 或 30 秒及输出分辨率。",
+        "en": "AdStellar’s product video tool lists 2.5 with media references and 5, 10, 15 or 30-second outputs."
+      },
+      "note": {
+        "zh": "这条模型证据对应参考视频广告制作。",
+        "en": "The demonstrated task is a reference-driven product ad."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.adstellar.ai/terms"
+      ],
+      "siteDomain": "adstellar.ai"
+    },
+    {
+      "slug": "ai-films",
+      "name": "AI FILMS Studio",
+      "home": "https://studio.aifilms.ai",
+      "model": "https://studio.aifilms.ai/blog/seedance-2-5-video-generation-tutorial",
+      "price": "https://studio.aifilms.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "AI FILMS Studio 解释如何在网页视频工具内使用 2.5 完成文生及图生影片。",
+        "en": "AI FILMS Studio documents creating 2.5 shots from a prompt or image in its own video workflow."
+      },
+      "note": {
+        "zh": "其隐私政策列明运营主体为美国怀俄明州 AI FILMS LLC。",
+        "en": "The privacy policy names AI FILMS LLC of Wyoming as operator."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://studio.aifilms.ai/privacy-policy"
+      ],
+      "siteDomain": "aifilms.ai"
+    },
+    {
+      "slug": "ai-ml-api",
+      "name": "AI/ML API",
+      "home": "https://aimlapi.com",
+      "model": "https://aimlapi.com/models/bytedance-seedance-2-5",
+      "price": "https://aimlapi.com/ai-ml-api-pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "AI/ML API 的模型卡列出 bytedance/seedance-2-5、示例及支持的输入。",
+        "en": "AI/ML API lists bytedance/seedance-2-5 with a playground, examples and supported inputs."
+      },
+      "note": {
+        "zh": "账单由 AI/ML API 结算。模型卡的起始价缺少相同输入、时长和分辨率的明细。",
+        "en": "AI/ML API handles billing. The headline rate does not establish a matching clip configuration."
+      },
+      "playground": "https://aimlapi.com/app/bytedance/seedance-2-5",
+      "checked": "2026-11-29",
+      "also": [
+        "https://docs.aimlapi.com/"
+      ],
+      "siteDomain": "aimlapi.com"
+    },
+    {
+      "slug": "aihubmix",
+      "name": "AIHubMix",
+      "home": "https://aihubmix.com",
+      "model": "https://aihubmix.com/model/doubao-seedance-2-5-260628",
+      "price": "https://aihubmix.com/models",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "AIHubMix 的字节跳动目录列出完整 ID doubao-seedance-2-5-260628，并有该模型专用接入示例。",
+        "en": "AIHubMix lists the full doubao-seedance-2-5-260628 ID in its ByteDance catalog and publishes model-specific examples."
+      },
+      "note": {
+        "zh": "平台的短 ID 与 Flash 条目不同。应核对实际模型 ID 和视频规格。",
+        "en": "Verify the full ID and media settings; the Flash model has a different listing."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://aihubmix.com/authors/bytedance"
+      ],
+      "siteDomain": "aihubmix.com"
+    },
+    {
+      "slug": "akool",
+      "name": "AKOOL",
+      "home": "https://akool.com",
+      "model": "https://akool.com/models/seedance25",
+      "price": "https://akool.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "AKOOL 在官方模型选择器中提供标准 2.5，并链接到已选此模型的图生视频编辑器。",
+        "en": "AKOOL links its 2.5 model card to an image-to-video editor preloaded with the model."
+      },
+      "note": {
+        "zh": "比价需区分编辑器所选模型与活动奖励。",
+        "en": "Compare the selected editor model independently of creator contest rewards."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://akool.com/ai-tools/ai-product-video-generator",
+        "https://help.akool.com/models",
+        "https://akool.com/apps/image-to-video/edit?model=doubao%2Fseedance-2-5%2Fimage-to-video"
+      ],
+      "playground": "https://akool.com/apps/image-to-video/edit?model=doubao%2Fseedance-2-5%2Fimage-to-video",
+      "siteDomain": "akool.com"
+    },
+    {
+      "slug": "api-mart",
+      "name": "APIMart",
+      "home": "https://apimart.ai",
+      "model": "https://apimart.ai/model/doubao-seedance-2-5",
+      "price": "https://apimart.ai/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "APIMart 的模型页与 API 文档给出标准 Seedance 2.5 视频生成参数及任务查询路径。",
+        "en": "APIMart publishes a standard Seedance 2.5 model card and generation/task API reference."
+      },
+      "note": {
+        "zh": "服务条款标明运营方为新加坡 APIMART PTE. LTD.；配置和套餐会影响费用。",
+        "en": "The terms identify APIMART PTE. LTD. of Singapore as the operator. Charges depend on configuration and plan."
+      },
+      "playground": "https://apimart.ai/model/doubao-seedance-2-5",
+      "checked": "2026-11-29",
+      "also": [
+        "https://docs.apimart.ai/en/api-reference/videos/seedance-2-5/generation"
+      ],
+      "siteDomain": "apimart.ai"
+    },
+    {
+      "slug": "apiframe",
+      "name": "Apiframe",
+      "home": "https://apiframe.ai",
+      "model": "https://docs-v2.apiframe.ai/docs/videos/seedance/seedance-2-5",
+      "price": "https://docs-v2.apiframe.ai/docs/videos/seedance/seedance-2-5",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Apiframe 的 v2 文档列出标准 2.5 的视频生成方式、参考时长和任务返回值。",
+        "en": "Apiframe’s v2 reference documents standard 2.5 generation, reference duration limits and the response shape."
+      },
+      "note": {
+        "zh": "服务条款列明运营方为 Katario LLC。应按文档的渠道和素材规则估价。",
+        "en": "The terms identify Katario LLC as the operator. Use the route and media rules in its documentation."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://apiframe.ai/terms"
+      ],
+      "siteDomain": "apiframe.ai"
+    },
+    {
+      "slug": "apimodels",
+      "name": "APIMODELS",
+      "home": "https://apimodels.app",
+      "model": "https://apimodels.app/docs/seedance-2-5",
+      "price": "https://apimodels.app/models/seedance-2.5",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "APIMODELS 文档提供 seedance-2.5 端点请求、视频编辑及任务查询。",
+        "en": "APIMODELS documents the seedance-2.5 request, video editing and task lookup."
+      },
+      "note": {
+        "zh": "条款将运营实体列为 PIXLUME LLC。标准与 Flash 的每秒费用分别列出。",
+        "en": "Its terms name PIXLUME LLC as the operator. Standard and Flash have separate per-second rates."
+      },
+      "playground": "https://apimodels.app/models/seedance-2.5",
+      "checked": "2026-11-29",
+      "also": [
+        "https://apimodels.app/terms"
+      ],
+      "siteDomain": "apimodels.app"
+    },
+    {
+      "slug": "apiyi",
+      "name": "APIYI (API易)",
+      "home": "https://apiyi.com",
+      "model": "https://help.apiyi.com/seedance-2-5-flash-vs-seedance-2-5.html",
+      "price": "https://help.apiyi.com/seedance-2-5-flash-price-480p-720p-per-second.html",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "API易文档区分标准 2.5 和 Flash，给出 doubao-seedance-2-5-260628 的可调模型 ID 与接入地址。",
+        "en": "APIYI’s own guide identifies the callable standard doubao-seedance-2-5-260628 separately from Flash."
+      },
+      "note": {
+        "zh": "服务商披露运营方为 MrrBase, LLC。SeeDance2 分组存在倍率，需按账户分组和 token 结算。",
+        "en": "The operator identifies itself as MrrBase, LLC. The SeeDance2 group uses a billing multiplier; actual tokens and account group determine the charge."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://help.apiyi.com/api-relay-data-security-self-check-5-steps.html"
+      ],
+      "siteDomain": "apiyi.com"
+    },
+    {
+      "slug": "arcads",
+      "name": "Arcads",
+      "home": "https://www.arcads.ai",
+      "model": "https://www.arcads.ai/blog/seedance-2-5-prompts-ugc-ads",
+      "price": "https://www.arcads.ai/blog/seedance-2-5-prompts-ugc-ads",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Arcads 的广告制作指南展示了在 Studio 中用静帧驱动 2.5、生成带音频的 4–30 秒片段。",
+        "en": "Arcads documents 4–30 second clips with audio and shows how to animate a still inside Studio."
+      },
+      "note": {
+        "zh": "生成按钮提供账户所适用的报价。",
+        "en": "Use the price displayed on the account’s Generate button."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.arcads.ai/terms",
+        "https://help.arcads.ai/en/articles/17350002-ai-video-models-in-arcads"
+      ],
+      "siteDomain": "arcads.ai"
+    },
+    {
+      "slug": "arcloop",
+      "name": "Arcloop",
+      "home": "https://arcloop.ai/",
+      "model": "https://arcloop.ai/models/zh-CN/seedance-2.5",
+      "price": "https://arcloop.ai/zh-CN",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "先把短剧脚本拆成镜头，在需要延续角色的段落复用参考。",
+        "en": "Break the script into shots and reuse the references in scenes involving the same character."
+      },
+      "note": {
+        "zh": "短剧平台的模型页和工作流导航同时列明标准 2.5。",
+        "en": "The short-drama workspace publishes a dedicated 2.5 generator and lists it in its model navigation."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "arcloop.ai"
+    },
+    {
+      "slug": "artcraft",
+      "name": "ArtCraft Studio",
+      "home": "https://getartcraft.com",
+      "model": "https://getartcraft.com/studio",
+      "price": "https://getartcraft.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "ArtCraft 的创作工具集公开列出 2.5，支持桌面和网页入口。",
+        "en": "ArtCraft lists full 2.5 in a studio available for desktop and web."
+      },
+      "note": {
+        "zh": "平台声明可不订阅，未据此推算免费或按量费率。",
+        "en": "The studio advertises access without a subscription; this does not specify the price of a generated clip."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "getartcraft.com"
+    },
+    {
+      "slug": "arteza",
+      "name": "Arteza",
+      "home": "https://arteza.ai",
+      "model": "https://arteza.ai/apps/text-to-video-seedance-2-5",
+      "price": "https://arteza.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Arteza 提供 2.5 文生视频应用，页面展示提示词制作流程与最长 30 秒输出。",
+        "en": "Arteza provides a dedicated 2.5 text-to-video app with a prompt workflow and up to 30 seconds per clip."
+      },
+      "note": {
+        "zh": "服务条款列明运营方为 Zeplik, Inc.。",
+        "en": "The terms identify Zeplik, Inc. as operator."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://arteza.ai/terms",
+        "https://arteza.ai/fr/apps/text-to-video-seedance-2-5",
+        "https://arteza.ai/fr/models/seedance-2-5"
+      ],
+      "siteDomain": "arteza.ai"
+    },
+    {
+      "slug": "artificialstudio",
+      "name": "Artificial Studio",
+      "home": "https://www.artificialstudio.ai",
+      "model": "https://app.artificialstudio.ai/tools/create-video",
+      "price": "https://app.artificialstudio.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Artificial Studio 的 Create Video 表单包含 2.5，可直接写提示词或提供图像作为首帧。",
+        "en": "Artificial Studio lists full 2.5 in its Create Video form for text or start-image input."
+      },
+      "note": {
+        "zh": "网页表单另有 API 与 MCP 入口，分别核算。",
+        "en": "The browser form, API and MCP are separate delivery channels."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://app.artificialstudio.ai/tools/create-video?model=seedance-2-5-text-to-video#playground"
+      ],
+      "siteDomain": "artificialstudio.ai"
+    },
+    {
+      "slug": "artlist",
+      "name": "Artlist",
+      "home": "https://artlist.io/",
+      "model": "https://artlist.io/ai/models/seedance-2-5",
+      "price": "https://help.artlist.io/hc/en-us/articles/38194082501021-Seedance-2-5",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Artlist 帮助中心按模型、分辨率列示扣费。720p 标准版每秒 500 积分，Flash 在另一行。",
+        "en": "Artlist’s support table separates model and resolution. Standard 720p uses 500 credits per second; Flash has its own entry."
+      },
+      "note": {
+        "zh": "制作含声音的剪辑时，同时核对型号和当前 AI 套餐可用积分。",
+        "en": "For a clip with sound, check the model selection and the allowance of the current AI subscription together."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "artlist.io"
+    },
+    {
+      "slug": "astragpt",
+      "name": "AstraGPT",
+      "home": "https://astragpt.net/",
+      "model": "https://astragpt.net/models/seedance-2-5",
+      "price": null,
+      "kind": "web",
+      "region": "Russia",
+      "summary": {
+        "zh": "AstraGPT 的俄语视频工作室给出标准版、示例提示词、时长和卢布支付说明。",
+        "en": "AstraGPT’s Russian-language studio documents the standard model, examples, duration and local payment flow."
+      },
+      "note": {
+        "zh": "账户可用订阅额度或额外积分，先记录实际购买方式再核算单条支出。",
+        "en": "Match each shot to the applicable subscription or purchased credit pack."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "astragpt.net"
+    },
+    {
+      "slug": "atlabs",
+      "name": "Atlabs",
+      "home": "https://www.atlabs.ai/",
+      "model": "https://www.atlabs.ai/models/seedance-2.5",
+      "price": "https://www.atlabs.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "先在故事板锁定画面意图，再从 Atlabs 的 2.5 入口生成待剪镜头。",
+        "en": "Lock the story beat in the storyboard before generating an editable shot from the 2.5 entry."
+      },
+      "note": {
+        "zh": "官网以独立模型页说明应用内入口与长镜头生产流程。",
+        "en": "Atlabs publishes its own 2.5 model page with a link into the production app."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "atlabs.ai"
+    },
+    {
+      "slug": "atlas-cloud",
+      "name": "Atlas Cloud",
+      "home": "https://www.atlascloud.ai",
+      "model": "https://www.atlascloud.ai/docs/more-models/bytedance/seedance-2.5-text-to-video/generateVideo",
+      "price": "https://www.atlascloud.ai/pricing/models",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Atlas Cloud 的标准文生接口记录了模型名、参数、时长和原生分辨率。",
+        "en": "Atlas Cloud’s standard text-to-video reference specifies the model, parameters, duration and native resolutions."
+      },
+      "note": {
+        "zh": "其价目使用预估每秒价格，最终计费参考视频 token 用量。",
+        "en": "Published per-second amounts are estimates. Final billing depends on the video-token usage."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://www.atlascloud.ai/models/bytedance/seedance-2.5/text-to-video",
+      "siteDomain": "atlascloud.ai"
+    },
+    {
+      "slug": "backstage",
+      "name": "Backstage",
+      "home": "https://backstage.builders/",
+      "model": "https://www.backstage.builders/modelos-de-ia/seedance-2-5",
+      "price": null,
+      "kind": "web",
+      "region": "Brazil",
+      "summary": {
+        "zh": "Backstage 在葡语界面用文本、起始图或参考素材生成视频，可通过 Pix 付款。",
+        "en": "Backstage supports text, a first frame or references in a Portuguese-language workspace with Pix payment."
+      },
+      "note": {
+        "zh": "比较时同时记录本地货币、所选付款方式和最终模型配置。",
+        "en": "Keep the local currency and payment method alongside the selected model configuration."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.backstage.builders/sobre",
+        "https://www.backstage.builders/termos"
+      ],
+      "siteDomain": "backstage.builders"
+    },
+    {
+      "slug": "bandicam",
+      "name": "Bandicam AI Studio",
+      "home": "https://bandicam.ai/",
+      "model": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/",
+      "price": "https://bandicam.ai/pricing?billing=monthly",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "先挑一条片长、画幅和声音相近的官方示例，再从同页使用提示词重建配置。",
+        "en": "Pick a tested clip with the target framing, duration and sound, then use the source prompt in Bandicam’s studio."
+      },
+      "note": {
+        "zh": "Bandicam AI 团队为九个 2.5 样例提供成片、实际提示词和消耗点数。",
+        "en": "Bandicam's team publishes nine 2.5 examples with the resulting clips, prompts and credit expenditure."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.bandicam.com/ai-studio/help/create/video-models/"
+      ],
+      "siteDomain": "bandicam.ai"
+    },
+    {
+      "slug": "basedlabs",
+      "name": "BasedLabs",
+      "home": "https://www.basedlabs.ai",
+      "model": "https://www.basedlabs.ai/",
+      "price": "https://www.basedlabs.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "BasedLabs 的模型目录明确标出 2.5 文生或照片生视频，并提供内置生成器链接。",
+        "en": "BasedLabs identifies full 2.5 in its model directory and links to its text-to-video generator."
+      },
+      "note": {
+        "zh": "仅按同名运营主体计一次。",
+        "en": "The directory counts the platform and its generator as one service."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.basedlabs.ai/legal"
+      ],
+      "siteDomain": "basedlabs.ai"
+    },
+    {
+      "slug": "bothub",
+      "name": "BotHub",
+      "home": "https://bothub.ru/",
+      "model": "https://bothub.ru/en/seedance-2.5",
+      "price": null,
+      "kind": "web",
+      "region": "Russia",
+      "summary": {
+        "zh": "BotHub 同时提供卢布按量支付的生成界面及带具体模型 ID 的 API 示例。",
+        "en": "BotHub documents ruble usage billing and an API example using the 2.5 model identifier."
+      },
+      "note": {
+        "zh": "本地余额和每次选择的预设决定支付金额。请按同一币种和时长与其他报价对照。",
+        "en": "Use the selected preset and local balance terms before comparing an amount in another currency."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "bothub.ru"
+    },
+    {
+      "slug": "byteplus",
+      "name": "BytePlus ModelArk",
+      "home": "https://www.byteplus.com/en/product/modelark",
+      "model": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-5",
+      "price": "https://docs.byteplus.com/en/docs/modelark/model-pricing?redirect=1",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "字节跳动海外 ModelArk API。标准版使用 dreamina-seedance-2-5-260628。",
+        "en": "ByteDance’s international ModelArk API serves the standard dreamina-seedance-2-5-260628 model."
+      },
+      "note": {
+        "zh": "按视频 token 计费。参考视频用另一组费率，并可能触发最低 token 用量。",
+        "en": "Video tokens determine the bill. Reference-video requests have separate rates and minimum token usage."
+      },
+      "usd5": 1.156,
+      "basis": {
+        "zh": "官方示例为 16:9、720p、5 秒、无视频输入，约 $1.156。",
+        "en": "ModelArk’s worked example quotes $1.156 for 5 s at 720p, 16:9, without a video input."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://ai.byteplus.com/ark/region:ap-southeast-1/experience/gen_video?model=dreamina-seedance-2-5-260628",
+      "siteDomain": "byteplus.com"
+    },
+    {
+      "slug": "callirra",
+      "name": "Callirra",
+      "home": "https://callirra.com/",
+      "model": "https://callirra.com/seedance2.5",
+      "price": "https://callirra.com/advantages/seedance",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在标准版 720p 文生视频表单中，五秒报价 60 积分。Max-L 按月发放 18,000 积分，适合持续生产并能用足额度的用户。",
+        "en": "The Standard 720p text-to-video form quotes 60 credits for five seconds. Max-L allocates 18,000 credits monthly for sustained production."
+      },
+      "note": {
+        "zh": "运营方说明其服务接入原生官方模型 API。用户可核对标准和 Wide-limit 的不同 ID、输入计费秒数与提交前报价；本目录的公开验证覆盖接口文档和费率。",
+        "en": "The operator states that it uses the original model API. Check the Standard and Wide-limit IDs, reference billing and generator quote. Public evidence here covers the model interface and rate card."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "callirra.com"
+    },
+    {
+      "slug": "callirra-api",
+      "name": "Callirra API",
+      "home": "https://callirra.com/api",
+      "model": "https://callirra.com/docs/developer-api",
+      "price": "https://callirra.com/advantages/seedance",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "标准版 seedance-2.5 可通过 /v1/videos 发起异步任务，账号需有 Starter 或更高订阅。",
+        "en": "The standard seedance-2.5 creates asynchronous /v1/videos jobs; an active Starter or higher plan is required."
+      },
+      "note": {
+        "zh": "5 秒的标准 720p 示例为 60 积分，按 $0.01/积分结算参考值约 $0.60。现金成本取决于套餐及额度使用率。",
+        "en": "The 5 s standard 720p example is 60 credits or $0.60 at the $0.01 reference settlement value. Effective cash cost depends on plan and utilization."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://callirra.com/seedance2.5",
+      "siteDomain": "callirra.com"
+    },
+    {
+      "slug": "canva-mcp",
+      "name": "Canva MCP",
+      "home": "https://www.canva.com/",
+      "model": "https://www.canva.com/newsroom/news/canva-mcp-video-generation/",
+      "price": "https://www.canva.com/canva-mcp/generate-video/",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "把简报和品牌素材带进 Canva 的对话式视频流程，先确认分镜时长表，再扣额度生成。",
+        "en": "Bring a brand brief into the Canva assistant workflow and approve the timed production plan before spending the AI allowance."
+      },
+      "note": {
+        "zh": "Canva 将 2.5 列为编排后台可用模型之一；通过 Claude 或 ChatGPT 使用，计入适用付费套餐的 AI 额度。未核实强制指定该模型的入口。",
+        "en": "Canva names 2.5 among models used by its orchestration layer. Video generation through Claude or ChatGPT draws on eligible paid-plan AI allowance. A user-controlled model lock was not verified."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "canva.com"
+    },
+    {
+      "slug": "cellcog",
+      "name": "CellCog",
+      "home": "https://cellcog.ai",
+      "model": "https://cellcog.ai/blog/seedance-2-5-full-films-one-prompt/",
+      "price": "https://cellcog.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "CellCog 产品更新说明其视频工作流会用 2.5 从提示词生成电影镜头。",
+        "en": "CellCog’s product update documents using 2.5 in its prompt-to-film video workflow."
+      },
+      "note": {
+        "zh": "代理规划、音频制作和多次生成都可能计入整片。",
+        "en": "An end-to-end film may also consume agent, audio and additional shot usage."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "cellcog.ai"
+    },
+    {
+      "slug": "chad",
+      "name": "Chad AI",
+      "home": "https://chadgpt.ru/",
+      "model": "https://chadgpt.ru/seedance",
+      "price": "https://chadgpt.ru/pricing",
+      "kind": "web",
+      "region": "Russia",
+      "summary": {
+        "zh": "Chad AI 在版本表中提供 2.5 模型按钮，并把消耗表达为站内的积分单位。",
+        "en": "Chad AI has a 2.5 entry in its version selector and quotes work in its own credit currency."
+      },
+      "note": {
+        "zh": "页面有起步积分，固定片长与分辨率的实际扣费需要对应的任务配置。",
+        "en": "A starting-credit figure requires an actual duration and resolution to yield a clip price."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "chadgpt.ru"
+    },
+    {
+      "slug": "cinemadrop",
+      "name": "CinemaDrop",
+      "home": "https://www.cinemadrop.com",
+      "model": "https://www.cinemadrop.com/blog/seedance-2-5",
+      "price": "https://www.cinemadrop.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "CinemaDrop 的制作指南说明可先做脚本和分镜，再使用 Plus 计划中的 2.5 生成动态镜头。",
+        "en": "CinemaDrop documents a script-to-storyboard workflow and the Plus upgrade used to animate shots with 2.5."
+      },
+      "note": {
+        "zh": "订阅门槛与单条积分采用不同计量。",
+        "en": "Separate the plan access requirement from the charge for the shot."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.cinemadrop.com/terms-of-use"
+      ],
+      "siteDomain": "cinemadrop.com"
+    },
+    {
+      "slug": "clickup-brain",
+      "name": "ClickUp Brain",
+      "home": "https://clickup.com",
+      "model": "https://help.clickup.com/hc/en-us/articles/44785060182679-Generate-videos-with-Brain",
+      "price": "https://clickup.com/pricing",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "ClickUp 帮助中心说明可在 Brain 对话中用 ByteDance Seedance 2.5 生成视频。",
+        "en": "ClickUp’s help center documents generating videos with ByteDance Seedance 2.5 inside Brain."
+      },
+      "note": {
+        "zh": "在工作区用 AI 功能发起生成；本条不是独立模型 API 报价。",
+        "en": "Generation is a workspace AI feature. The cited documentation does not give a stand-alone inference price."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://clickup.com/brain"
+      ],
+      "siteDomain": "clickup.com"
+    },
+    {
+      "slug": "clipfly",
+      "name": "Clipfly",
+      "home": "https://www.clipfly.ai",
+      "model": "https://www.clipfly.ai/video-ai/seedance-video-generator/",
+      "price": "https://www.clipfly.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Clipfly 的模型页说明如何在多模型生成器选择 Seedance 2.5，以文字或素材制作视频。",
+        "en": "Clipfly’s model page explains selecting Seedance 2.5 in its multi-model video generator."
+      },
+      "note": {
+        "zh": "本条覆盖 Clipfly 创作工具；合并目录时应识别其与 Fotor 的品牌关系。",
+        "en": "This entry covers the Clipfly creator tool. Cross-brand counts should account for the relationship with Fotor."
+      },
+      "playground": "https://www.clipfly.ai/aitools/ai-media-generator-v2?state=text",
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "clipfly.ai"
+    },
+    {
+      "slug": "cloudflare-ai",
+      "name": "Cloudflare AI Gateway",
+      "home": "https://www.cloudflare.com",
+      "model": "https://developers.cloudflare.com/ai/models/bytedance/seedance-2.5/",
+      "price": "https://developers.cloudflare.com/ai-gateway/get-started/",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Cloudflare 提供模型 bytedance/seedance-2.5 的网关 API 与 Workers 绑定示例。",
+        "en": "Cloudflare documents bytedance/seedance-2.5 through its AI Gateway and Workers binding."
+      },
+      "note": {
+        "zh": "设置账户、网关与付款方式；模型目录将其标为第三方模型。",
+        "en": "Configure the account, gateway and billing. Cloudflare classifies this as a third-party model."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://developers.cloudflare.com/ai/models/"
+      ],
+      "siteDomain": "cloudflare.com"
+    },
+    {
+      "slug": "comet-api",
+      "name": "CometAPI",
+      "home": "https://www.cometapi.com",
+      "model": "https://www.cometapi.com/how-to-use-seedance-2-5-api/",
+      "price": "https://www.cometapi.com/pricing/",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "官方开发指南使用 seedance-2-5-260628 通过 CometAPI 统一端点生成视频。",
+        "en": "CometAPI’s developer guide invokes seedance-2-5-260628 through its unified generation endpoint."
+      },
+      "note": {
+        "zh": "接入示例覆盖文本和参考图，规格和费用以该端点为准。",
+        "en": "The example covers text and reference-image input. Use this endpoint’s settings and billing information."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.cometapi.com/what-is-seedance-2-5-api-alternatives/"
+      ],
+      "siteDomain": "cometapi.com"
+    },
+    {
+      "slug": "comfyui",
+      "name": "ComfyUI Partner Node",
+      "home": "https://www.comfy.org",
+      "model": "https://blog.comfy.org/p/seedance-25-is-now-available-via",
+      "price": null,
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "ComfyUI 将 Seedance 2.5 作为 Partner Node 接入节点式工作流，官方附有模板。",
+        "en": "ComfyUI integrates Seedance 2.5 as a Partner Node and publishes workflow templates."
+      },
+      "note": {
+        "zh": "这是向托管模型提交生成请求的工作流节点。项目源码可核对支持的模型和参数。",
+        "en": "This workflow node calls hosted inference. Its source lists supported models and parameters."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://cloud.comfy.org/?template=api_seedance2_5_r2v",
+      "siteDomain": "comfy.org"
+    },
+    {
+      "slug": "comik",
+      "name": "Comik",
+      "home": "https://comik.ai/",
+      "model": "https://comik.ai/",
+      "price": "https://comik.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Comik 在动漫视频案例中标明使用标准 2.5，并把 Flash 作为另一个选择。",
+        "en": "Comik credits standard 2.5 on a generated anime example and lists Flash separately."
+      },
+      "note": {
+        "zh": "做动态漫画时区分生成静帧与让静帧动起来两个环节。",
+        "en": "Separate the cost of drawing the panels from animating them into video."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "comik.ai"
+    },
+    {
+      "slug": "creatify",
+      "name": "Creatify",
+      "home": "https://creatify.ai",
+      "model": "https://creatify.ai/blog/seedance-2-5-vs-kling-3-0",
+      "price": "https://creatify.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Creatify 用自身的 Credits 并列展示 2.5 和 Kling 的十秒广告片生成成本。",
+        "en": "Creatify compares ten-second ads on 2.5 and Kling using its own Creatify Credits."
+      },
+      "note": {
+        "zh": "2.5 费用取决于片长与分辨率。",
+        "en": "The 2.5 credit charge depends on duration and resolution."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://creatify.ai/terms"
+      ],
+      "siteDomain": "creatify.ai"
+    },
+    {
+      "slug": "creatii",
+      "name": "Creati AI",
+      "home": "https://creatii.ai/",
+      "model": "https://creatii.ai/models/seedance-2-5",
+      "price": "https://creatii.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Creatii 的产品文档按分辨率列出 2.5 积分，表明可以在提交前切换声音。",
+        "en": "Creatii documents resolution-based 2.5 credit rates and an audio toggle before submission."
+      },
+      "note": {
+        "zh": "产品页的 720p 费率按生成秒数换算，商业费用另取决于套餐所含积分。",
+        "en": "Convert the output-second rate using the allowance of the specific plan."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "creatii.ai"
+    },
+    {
+      "slug": "cutback",
+      "name": "Cutback Selects",
+      "home": "https://cutback.video",
+      "model": "https://help.cutback.video/en/articles/17434742-how-to-generate-ai-videos-in-selects",
+      "price": "https://tryselects.com/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Cutback 指南写明在 Selects 的 Create 面板里选择标准 2.5 进行纯文本视频生成。",
+        "en": "Cutback’s help guide names full 2.5 in the Selects Create panel for prompt-only generation."
+      },
+      "note": {
+        "zh": "官方价目表给出 5 秒样例：480p 约 93 分、720p 约 208 分、1080p 512 分。",
+        "en": "The five-second price table lists approximately 93 credits at 480p, 208 at 720p and 512 at 1080p."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "cutback.video"
+    },
+    {
+      "slug": "cutout",
+      "name": "Cutout.pro",
+      "home": "https://www.cutout.pro/",
+      "model": "https://www.cutout.pro/ai-video/seedance2_5",
+      "price": "https://www.cutout.pro/api-document/image-to-video",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "先从生成器选定 2.5 的首帧或多参考方式，再按对应模式查看积分表。",
+        "en": "Choose first-frame or multi-reference mode in the dedicated generator before consulting the rate table."
+      },
+      "note": {
+        "zh": "官网模型入口直达已选 2.5 的编辑器，开发文档分别列模型和工作方式。",
+        "en": "The model page opens a preselected editor. Its developer documentation identifies the supported Seedance workflows."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+      ],
+      "siteDomain": "cutout.pro"
+    },
+    {
+      "slug": "cyberlink",
+      "name": "CyberLink PowerDirector · 威力导演",
+      "home": "https://www.cyberlink.com/",
+      "model": "https://www.cyberlink.com/products/powerdirector-video-editing-software/whats-new_en_US.html",
+      "price": "https://www.cyberlink.com/products/powerdirector-video-editing-software/overview_en_US.html",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "在威力导演的编辑项目内生成短插镜，直接检查它和时间线上前后两镜的连贯性。",
+        "en": "Generate an insert inside a PowerDirector edit and compare it with its timeline neighbours."
+      },
+      "note": {
+        "zh": "官方更新记录在 PowerDirector 及 Director Suite 的 AI 视频模块中明确列出标准 2.5。",
+        "en": "The PowerDirector and Director Suite release pages both name standard 2.5 in their AI video tools."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.cyberlink.com/products/director-suite/whats-new_en_AU.html"
+      ],
+      "siteDomain": "cyberlink.com"
+    },
+    {
+      "slug": "dallfy",
+      "name": "Dallfy",
+      "home": "https://dallfy.ai",
+      "model": "https://dallfy.ai/best-ai-movie-maker",
+      "price": "https://dallfy.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Dallfy 的电影制作流程把剧本拆成多镜头，用 2.5 逐条生成，再剪辑与配音。",
+        "en": "Dallfy describes generating individual film shots with 2.5 in its script, edit and dubbing workflow."
+      },
+      "note": {
+        "zh": "整片估价通常包含多种工具。",
+        "en": "A film project quote can cover multiple tools in addition to generation."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://dallfy.ai/terms"
+      ],
+      "siteDomain": "dallfy.ai"
+    },
+    {
+      "slug": "deepbrain",
+      "name": "AI Studios by DeepBrain AI",
+      "home": "https://www.aistudios.com",
+      "model": "https://help.aistudios.com/en/articles/16781030-edit-and-extend-videos-with-seedance-2-5",
+      "price": "https://www.aistudios.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "DeepBrain AI 的 AI Studios 分别记录了用 2.5 新建视频、编辑片段和延长视频的入口。",
+        "en": "AI Studios by DeepBrain AI documents new generation, clip editing and extension with 2.5."
+      },
+      "note": {
+        "zh": "2026 年 11 月改为统一积分；旧教程的 Generative Credits 不能与新套餐额度直接相乘。",
+        "en": "The service introduced unified credits in November 2026. Legacy generative-credit quotes cannot be combined with the new plan allowances."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://help.aistudios.com/en/articles/18242035-ai-studios-pricing-update"
+      ],
+      "siteDomain": "aistudios.com"
+    },
+    {
+      "slug": "deevid",
+      "name": "DeeVid AI",
+      "home": "https://deevid.ai/",
+      "model": "https://deevid.ai/model/seedance-2",
+      "price": "https://deevid.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "DeeVid 的模型产品页列出 2.5 的视频、图片和音频参考输入，并提供实际创作入口。",
+        "en": "DeeVid’s model page describes a 2.5 workflow with image, video and audio references."
+      },
+      "note": {
+        "zh": "该页的网址仍含 seedance-2。核对页面标题和生成器里选中的完整版本。",
+        "en": "The URL retains an older family slug. Check the full model name in the generator."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://deevid.ai/about-us",
+        "https://deevid.ai/terms"
+      ],
+      "siteDomain": "deevid.ai"
+    },
+    {
+      "slug": "designkit",
+      "name": "Meitu DesignKit · 美图设计室",
+      "home": "https://www.designkit.com/",
+      "model": "https://www.designkit.com/seedance-2-5",
+      "price": "https://www.designkit.com/seedance-2-5",
+      "kind": "web",
+      "region": "China",
+      "summary": {
+        "zh": "用商品平面图测试 2.5 生成的转场，优先核对包装标识和品牌色。",
+        "en": "Test a transition from a flat product photo and inspect the package mark and brand colour first."
+      },
+      "note": {
+        "zh": "美图公司的 DesignKit 官网在电商广告模型页提供进入工作区的按钮。",
+        "en": "Meitu’s DesignKit publishes a product-ad generator and links to the workspace from its 2.5 page."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.designkit.com/about-us"
+      ],
+      "siteDomain": "designkit.com"
+    },
+    {
+      "slug": "dezgo",
+      "name": "Dezgo",
+      "home": "https://dezgo.com",
+      "model": "https://dezgo.com/app/image2video_seedance_2_5",
+      "price": "https://dezgo.com/app/image2video_seedance_2_5",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Dezgo 为标准 2.5 设置独立图生与文生网页，名称和输入模式都显示在工具中。",
+        "en": "Dezgo provides separate browser tools for 2.5 image-to-video and text-to-video."
+      },
+      "note": {
+        "zh": "输入类型不同的任务需分别比价。",
+        "en": "Verify the price for the selected input type."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://dezgo.com/app/text2video_seedance_2_5"
+      ],
+      "siteDomain": "dezgo.com"
+    },
+    {
+      "slug": "dify",
+      "name": "Dify",
+      "home": "https://dify.ai/",
+      "model": "https://marketplace.dify.ai/plugin/apimodels/apimodels_media",
+      "price": null,
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "Dify Marketplace 列出经过平台验证的媒体插件，可用上游 API 密钥调用 2.0 和 2.5。",
+        "en": "Dify Marketplace lists a verified media plugin that exposes Seedance 2.0 and 2.5 through an upstream API key."
+      },
+      "note": {
+        "zh": "该条目记录工作流集成。插件、运行环境和模型服务的费用需分别核对。",
+        "en": "This is an integration. Review the plugin, workflow hosting and upstream generation charges separately."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "dify.ai"
+    },
+    {
+      "slug": "domoai",
+      "name": "DomoAI",
+      "home": "https://www.domoai.app/",
+      "model": "https://www.domoai.app/ai-models/seedance-2-5",
+      "price": "https://www.domoai.app/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在 Omni Reference 里组合图像、视频与音频，生成 4–30 秒人物或产品镜头。",
+        "en": "DomoAI exposes Seedance 2.5 in Omni Reference for character and product shots from mixed visual and audio references."
+      },
+      "note": {
+        "zh": "记录参考视频的实际长度和输出时长，便于对照同一个素材组合的报价。",
+        "en": "Record both reference length and output length when comparing the cost of the same inputs."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "domoai.app"
+    },
+    {
+      "slug": "doubao-pro",
+      "name": "豆包专业版 · Doubao Pro",
+      "home": "https://www.doubao.com/",
+      "model": "https://seed.bytedance.com/zh/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+      "price": null,
+      "kind": "web",
+      "region": "China",
+      "summary": {
+        "zh": "字节跳动的正式发布说明将豆包专业版列为 2.5 生成入口。适合已使用豆包账号并需核对国内访问条件的读者。",
+        "en": "ByteDance’s launch note names Doubao Pro as a Seedance 2.5 video entry point for users checking mainland access."
+      },
+      "note": {
+        "zh": "在客户端选择视频生成及完整型号，按账号实际显示的常规权益核对。公开发布说明没有给出同规格按条价格。",
+        "en": "Choose video generation and confirm the full model name in the account. The launch note does not publish a matching per-clip tariff."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "doubao.com"
+    },
+    {
+      "slug": "dreamface",
+      "name": "DreamFace",
+      "home": "https://www.dreamfaceapp.com",
+      "model": "https://www.dreamfaceapp.com/tools/seedance-2-5",
+      "price": "https://www.dreamfaceapp.com/models/seedance-2-5",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "DreamFace 的模型页和创作工具页分别介绍并提供标准 2.5 多模态视频生成。",
+        "en": "DreamFace maintains both a full 2.5 model description and its own video creation tool."
+      },
+      "note": {
+        "zh": "页面里的免费体验不能充当常规订阅单价。",
+        "en": "The model trial is separate from a regular subscription unit price."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "dreamfaceapp.com"
+    },
+    {
+      "slug": "dreamini",
+      "name": "Dreamini",
+      "home": "https://dreamini.ai",
+      "model": "https://dreamini.ai/cinema-studio/",
+      "price": "https://dreamini.ai/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Dreamini Cinema Studio 的电影制作界面列明标准 2.5 和 2.0 等版本，并支持有声镜头。",
+        "en": "Dreamini Cinema Studio lists full 2.5 and older versions in its film production tool with sound and dialogue."
+      },
+      "note": {
+        "zh": "运营者信息见 Dreamini 的服务条款。",
+        "en": "The operator is named in Dreamini’s terms."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://dreamini.ai/terms"
+      ],
+      "siteDomain": "dreamini.ai"
+    },
+    {
+      "slug": "dzine",
+      "name": "Dzine",
+      "home": "https://www.dzine.ai",
+      "model": "https://www.dzine.ai/faq/",
+      "price": "https://www.dzine.ai/pricing/",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "Dzine 在 AI 视频档的模型表中列出标准 Seedance 2.5，套餐页面给出 480p 五秒样例产能。",
+        "en": "Dzine lists standard Seedance 2.5 in its AI video model table and gives five-second 480p capacity examples for creator plans."
+      },
+      "note": {
+        "zh": "480p 的套餐样例不能折算为 720p 精确单价；此处收录创作端。",
+        "en": "A 480p plan example does not establish the benchmark 720p price. The evidence covers creator access."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "dzine.ai"
+    },
+    {
+      "slug": "eachlabs",
+      "name": "EachLabs",
+      "home": "https://www.eachlabs.ai",
+      "model": "https://www.eachlabs.ai/bytedance/seedance-2-5/bytedance-seedance-2-5-text-to-video",
+      "price": "https://www.eachlabs.ai/bytedance/seedance-2-5/bytedance-seedance-2-5-text-to-video",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "EachLabs 把标准版文生、图生、参考生成分别封装为 prediction API 模型。",
+        "en": "EachLabs exposes separate prediction models for standard text, image and reference generation."
+      },
+      "note": {
+        "zh": "此处使用文生模型的公开分辨率费率；其他端点需看各自的模型页。",
+        "en": "This uses the text-to-video model’s published resolution rates. Other endpoints have their own model cards."
+      },
+      "usd5": 1.335,
+      "basis": {
+        "zh": "720p 文生 $0.267/秒 × 5。",
+        "en": "The 720p text-to-video rate is $0.267 per second × 5."
+      },
+      "playground": "https://www.eachlabs.ai/bytedance/seedance-2-5/bytedance-seedance-2-5-text-to-video",
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.eachlabs.ai/blog/seedance-2-5-thirty-seconds-in-one-take",
+        "https://www.eachlabs.ai/pricing"
+      ],
+      "siteDomain": "eachlabs.ai"
+    },
+    {
+      "slug": "easy-peasy",
+      "name": "Easy-Peasy.AI",
+      "home": "https://easy-peasy.ai",
+      "model": "https://easy-peasy.ai/ai-video-generator/seedance-2-5",
+      "price": "https://easy-peasy.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Easy-Peasy.AI 的视频工具提供 Seedance 2.5 模型工作室和逐镜头制作指南。",
+        "en": "Easy-Peasy.AI documents its Seedance 2.5 video studio and a shot-by-shot creation workflow."
+      },
+      "note": {
+        "zh": "实际点数与片长和渲染设置相关；公开介绍链接登录时会跳到通用视频专区。",
+        "en": "Credits depend on duration and settings; the public signup link leads to the broader video area."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://easy-peasy.ai/blog/how-to-make-an-ai-short-film"
+      ],
+      "siteDomain": "easy-peasy.ai"
+    },
+    {
+      "slug": "eden-ai",
+      "name": "Eden AI",
+      "home": "https://www.edenai.co",
+      "model": "https://www.edenai.co/expert-models/bytedance-dreamina-seedance-2-5-260628",
+      "price": "https://www.edenai.co/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Eden AI 在统一视频生成服务中单独列出 BytePlus Dreamina Seedance 2.5 260628。",
+        "en": "Eden AI lists BytePlus Dreamina Seedance 2.5 260628 for its unified video-generation API."
+      },
+      "note": {
+        "zh": "按所选模型与服务商报价，账单走 Eden AI。",
+        "en": "The selected model and provider determine the rate within Eden AI billing."
+      },
+      "playground": "https://app.edenai.run/playground/universal-ai?feature=video%2Fgeneration_async&models=video%2Fgeneration_async%2Fbytedance%2Fdreamina-seedance-2-5-260628",
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.edenai.co/providers"
+      ],
+      "siteDomain": "edenai.co"
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "home": "https://elevenlabs.io",
+      "model": "https://elevenlabs.io/video/seedance-2-5",
+      "price": "https://elevenlabs.io/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "ElevenCreative 的官方页面在模型名旁提供 Generate Video，支持按提示词制作带声长镜头。",
+        "en": "ElevenCreative offers a Generate Video action for full 2.5 and documents native sound for extended shots."
+      },
+      "note": {
+        "zh": "自有播放及语音工具的积分不能单独代表视频的费用。",
+        "en": "The cost of ElevenLabs speech or playback alone does not establish the price of a finished video."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://elevenlabs.io/docs/overview/capabilities/image-video",
+        "https://elevenlabs.io/docs/es/overview/capabilities/image-video",
+        "https://elevenlabs.io/docs/api-reference/flows/video/create",
+        "https://elevenlabs.io/app/image-video?platform=creative&modality=video&model=bytedance-seedance-v2.5"
+      ],
+      "playground": "https://elevenlabs.io/app/image-video?platform=creative&modality=video&model=bytedance-seedance-v2.5",
+      "siteDomain": "elevenlabs.io"
+    },
+    {
+      "slug": "empiriolabs",
+      "name": "EmpirioLabs AI",
+      "home": "https://empiriolabs.ai",
+      "model": "https://docs.empiriolabs.ai/models/seedance-2-5",
+      "price": "https://docs.empiriolabs.ai/models/seedance-2-5",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "EmpirioLabs 自有推理 API 的 /v1/videos/generations 接受标准模型；另有由其托管的 Poe 机器人。",
+        "en": "EmpirioLabs offers the standard model on /v1/videos/generations and also operates its Poe bot."
+      },
+      "note": {
+        "zh": "Poe 模型标明服务器由 EmpirioLabs 管理，只将该运营方计入一次。",
+        "en": "Poe identifies EmpirioLabs as the server operator. Both access paths represent one provider."
+      },
+      "usd5": 2.31,
+      "basis": {
+        "zh": "720p 文生/图生每秒 $0.462，输出 5 秒为 $2.31。",
+        "en": "The 720p text/image rate is $0.462 per second × 5."
+      },
+      "playground": "https://platform.empiriolabs.ai/dashboard/playground?model=seedance-2-5",
+      "checked": "2026-11-29",
+      "also": [
+        "https://empiriolabs.ai/models/seedance-2-5"
+      ],
+      "siteDomain": "empiriolabs.ai"
+    },
+    {
+      "slug": "envato",
+      "name": "Envato",
+      "home": "https://elements.envato.com/",
+      "model": "https://elements.envato.com/learn/seedance-2-5-flash",
+      "price": "https://elements.envato.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "用 Flash 尝试运镜，再在同一生成器比较旗舰 2.5 的成片分辨率和最终报价。",
+        "en": "Try the camera move in Flash, then compare the flagship 2.5 resolution and final quote in the same generator."
+      },
+      "note": {
+        "zh": "官网对照表把 Flash 与旗舰分列为 3、4 积分起。两项都是起价，表中没有固定分辨率、时长及美元单价。",
+        "en": "The official table gives starting prices of 3 credits for Flash and 4 for flagship 2.5. Neither figure fixes a duration, resolution and USD conversion."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "envato.com"
+    },
+    {
+      "slug": "evolink",
+      "name": "EvoLink",
+      "home": "https://evolink.ai",
+      "model": "https://evolink.ai/seedance-2-5",
+      "price": "https://evolink.ai/seedance-2-5",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "EvoLink 为标准版的文生、图生、参考、编辑和延长分别给出接入方法。",
+        "en": "EvoLink documents standard text, image, reference, edit and extension workflows."
+      },
+      "note": {
+        "zh": "样片与转高清成片分别收费，带视频参考会增加计费秒数。",
+        "en": "Drafts and finalization have separate charges. Video references add billable seconds."
+      },
+      "usd5": 1.48,
+      "basis": {
+        "zh": "720p Standard Text-to-Video $0.296/秒 × 5。",
+        "en": "Standard 720p text-to-video costs $0.296 per second × 5."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://evolink.ai/seedance-2-5#playground",
+      "siteDomain": "evolink.ai"
+    },
+    {
+      "slug": "fal",
+      "name": "fal",
+      "home": "https://fal.ai",
+      "model": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
+      "price": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "标准文生视频端点有独立 API 与 Playground，另设图生与参考输入端点。",
+        "en": "The standard text-to-video endpoint has a playground and API, with separate image and reference endpoints."
+      },
+      "note": {
+        "zh": "美国托管和 Flash 是其他端点。单秒宣传示例与精确五秒算例略有差异。",
+        "en": "US-hosted and Flash endpoints are separate. The rounded per-second estimate differs from the exact five-second example."
+      },
+      "usd5": 2.3112,
+      "basis": {
+        "zh": "16:9、1280×720、24 fps 的 5 秒用量为 108,000 tokens，按 $0.0214/千 tokens 约 $2.31。",
+        "en": "For 1280×720 at 24 fps, five seconds use 108,000 tokens × $0.0214/1,000, or about $2.31."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
+      "siteDomain": "fal.ai"
+    },
+    {
+      "slug": "felo",
+      "name": "Felo AI",
+      "home": "https://felo.ai/",
+      "model": "https://felo.ai/ja/ai-video-generator/seedance-2-5",
+      "price": "https://felo.ai/ja/ai-video-generator/seedance-2-5",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "把已查证的日语资料整理成短片分镜，再在同一主题线程中修改生成结果。",
+        "en": "Turn the researched material into shot directions and revise the footage in the same project thread."
+      },
+      "note": {
+        "zh": "官方日文页预先选中 2.5，并给出六秒、720p 的实例。",
+        "en": "The Japanese generator preselects 2.5 and includes a six-second 720p example."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://mutb.felo.ai/ja/ai-video-generator/ai-video-creation-platform",
+        "https://felo.ai/en/pricing",
+        "https://felo.ai/ai-video-generator/seedance-2-5",
+        "https://felo.ai/ai-video-generator/seedance-2-5#seedance-2-5-composer"
+      ],
+      "playground": "https://felo.ai/ai-video-generator/seedance-2-5#seedance-2-5-composer",
+      "siteDomain": "felo.ai"
+    },
+    {
+      "slug": "figma-weave",
+      "name": "Figma Weave",
+      "home": "https://weave.figma.com/",
+      "model": "https://weave.figma.com/change-log",
+      "price": "https://weave.figma.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "可在节点流程中选择标准版文本、图片或参考视频生成。更新记录列出 4K 输出及相应积分规则。",
+        "en": "The Weave changelog documents standard Seedance 2.5 nodes for text, image and video references, including 4K rates."
+      },
+      "note": {
+        "zh": "Weave 单独定价。核对节点的地区、分辨率与输入方式，并使用 Weave 账户额度。",
+        "en": "Weave uses its own credits. Match the node’s region, resolution and input mode to the Weave plan."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "figma.com"
+    },
+    {
+      "slug": "fliki",
+      "name": "Fliki",
+      "home": "https://fliki.ai",
+      "model": "https://fliki.ai/models/video/seedance-2-5",
+      "price": "https://fliki.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Fliki 的专用生成页将 2.5 标为 ByteDance 视频模型，支持生成最长 30 秒的多镜头片段。",
+        "en": "Fliki’s dedicated model page identifies ByteDance as the maker and supports multi-shot clips up to 30 seconds."
+      },
+      "note": {
+        "zh": "整片中的语音与画面生成是不同消耗。",
+        "en": "A longer narrated video can add usage beyond the generated shot."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://fliki.ai/terms",
+        "https://fliki.ai/masterclass/tutorials/credits",
+        "https://fliki.ai/blog/ai-bullet-time-effect"
+      ],
+      "playground": "https://fliki.ai/models/video/seedance-2-5",
+      "siteDomain": "fliki.ai"
+    },
+    {
+      "slug": "flixier",
+      "name": "Flixier",
+      "home": "https://flixier.com",
+      "model": "https://flixier.com/announcements/page/null",
+      "price": "https://flixier.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Flixier 发布记录列明在编辑器的 Generate 中加入标准 2.5，与 Wan 和 MiniMax 分列。",
+        "en": "Flixier’s release notes list full 2.5 as a model added to its editor’s Generate tool alongside Wan and MiniMax."
+      },
+      "note": {
+        "zh": "发布记录确认工具可选模型，未给出同规格单条价格。",
+        "en": "The release notes establish the model selection, without a matching clip quote."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://flixier.com/terms"
+      ],
+      "siteDomain": "flixier.com"
+    },
+    {
+      "slug": "flora",
+      "name": "FLORA",
+      "home": "https://flora.ai/",
+      "model": "https://flora.ai/guides/how-to-use-seedance-from-claude-or-cursor",
+      "price": "https://flora.ai/academy/seedance",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "在代理中传入一张已确认的图像和运镜描述，保留返回的素材以便下轮修改。",
+        "en": "Pass an approved still and motion direction to the agent, then retain the resulting asset for revisions."
+      },
+      "note": {
+        "zh": "官方 MCP 教程展示调用 FLORA 的 Seedance 2.5 图生流程。",
+        "en": "FLORA’s MCP tutorial documents its own Seedance 2.5 image-to-video model and agent workflow."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "flora.ai"
+    },
+    {
+      "slug": "flowith",
+      "name": "Flowith",
+      "home": "https://flowith.io/",
+      "model": "https://flowith.io/ai-models/seedance-2-5/",
+      "price": "https://flowith.io/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在 Flowith 的模型页选标准版，按参考素材安排 480p、720p 或 1080p 镜头。",
+        "en": "Flowith offers standard 2.5 at 480p, 720p and 1080p for reference-guided shots."
+      },
+      "note": {
+        "zh": "Flash 使用独立菜单和上限。正式报价前记录所选版本与参考数量。",
+        "en": "Flash has its own menu and caps. Record the variant and reference count before quoting."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://flowith.io",
+        "https://flowith.io/ai-models/seedance-2-5",
+        "https://flowith.io/blank?mode=dmlkZW8&model=c2VlZGFuY2UtMi41"
+      ],
+      "playground": "https://flowith.io/blank?mode=dmlkZW8&model=c2VlZGFuY2UtMi41",
+      "siteDomain": "flowith.io"
+    },
+    {
+      "slug": "floyo",
+      "name": "Floyo",
+      "home": "https://floyo.ai/",
+      "model": "https://www.floyo.ai/workflows/seedance-2-5-product-tutorial-refere-b6p4ybbenzo0",
+      "price": null,
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "Floyo 官方参考工作流用商品图和出镜人图做视觉锚点，生成带声横屏演示。",
+        "en": "Floyo’s published workflow uses presenter and product images as anchors for a landscape demonstration with audio."
+      },
+      "note": {
+        "zh": "工作流模板与底层推理费用分开；复现时固定每个节点使用的型号和图片。",
+        "en": "Separate workflow hosting from inference, and reproduce the selected nodes and images."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "floyo.ai"
+    },
+    {
+      "slug": "fotor",
+      "name": "Fotor",
+      "home": "https://www.fotor.com",
+      "model": "https://www.fotor.com/ai-models/seedance-2-5/",
+      "price": "https://www.fotor.com/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Fotor 的独立模型页提供 2.5 视频生成入口，支持最长约 30 秒。",
+        "en": "Fotor’s model page offers a dedicated 2.5 video-generation entry for clips up to 30 seconds."
+      },
+      "note": {
+        "zh": "套餐额度不能直接推算单条消耗。",
+        "en": "A subscription allowance alone does not establish the charge for a clip."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.fotor.com/termsofservice",
+        "https://www.fotor.com/aboutus.html",
+        "https://www.fotor.com/privacypolicy"
+      ],
+      "siteDomain": "fotor.com"
+    },
+    {
+      "slug": "freebeat",
+      "name": "freebeat",
+      "home": "https://freebeat.ai/",
+      "model": "https://freebeat.ai/text-to-video/seedance-2.5",
+      "price": "https://freebeat.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "提供 Seedance 2.5 文本和图片视频入口，可设置宽高比与时长，并生成同步声音。",
+        "en": "Its Seedance 2.5 generator accepts text or images, with selectable duration and aspect ratio and synchronized audio."
+      },
+      "note": {
+        "zh": "做竖屏音乐素材时先锁定画幅和时长，再用同样的输入比较生成设置。",
+        "en": "Fix the aspect ratio and duration before comparing variations for a vertical music clip."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "freebeat.ai"
+    },
+    {
+      "slug": "genas",
+      "name": "genas.AI",
+      "home": "https://genas.ai/",
+      "model": "https://genas.ai/",
+      "price": "https://genas.ai/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "用报价页中的 720p 图生样例对照图像驱动广告镜头的日元预算。",
+        "en": "Use the published 720p image-to-video example to budget a Japanese-yen product shot."
+      },
+      "note": {
+        "zh": "自营报价明确给出 5 秒图生 14 点、280 日元；这个样例只覆盖图生条件。",
+        "en": "The rate card gives 14 points or ¥280 for a five-second image-to-video sample."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://prtimes.jp/main/html/rd/p/000000084.000127837.html"
+      ],
+      "siteDomain": "genas.ai"
+    },
+    {
+      "slug": "genbrasil",
+      "name": "GenBrasil",
+      "home": "https://genbrasil.com.br/",
+      "model": "https://genbrasil.com.br/blog/manual-todos-os-modelos-de-video-do-genbrasil",
+      "price": "https://genbrasil.com.br/blog/manual-todos-os-modelos-de-video-do-genbrasil",
+      "kind": "web",
+      "region": "Brazil",
+      "summary": {
+        "zh": "GenBrasil 的产品手册列出标准 2.5 的输入要求，并给出 720p 五秒 76 积分的案例。",
+        "en": "GenBrasil’s model manual documents its inputs and a 76-credit example for five seconds at 720p."
+      },
+      "note": {
+        "zh": "这个数字是该站的计量单位；还需已核实的套餐现金价格才能比较美元成本。",
+        "en": "Those are platform-specific credits. A verified plan price is necessary before comparing cash costs."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://genbrasil.com.br/termos"
+      ],
+      "siteDomain": "genbrasil.com.br"
+    },
+    {
+      "slug": "generuj",
+      "name": "Generuj AI",
+      "home": "https://generuj.ai",
+      "model": "https://generuj.ai/en-US/help/video/models/seedance-2.5",
+      "price": "https://generuj.ai/en-US/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Generuj AI 的使用说明列出制作面板的标准 2.5，可进入 Video 页面选择模型和参数。",
+        "en": "Generuj AI provides in-product settings and a Video launcher for full 2.5 in its Create panel."
+      },
+      "note": {
+        "zh": "官方卖方联系页面提供注册信息。",
+        "en": "The provider’s seller contact page gives registration details."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://generuj.ai/sk/legal/contact"
+      ],
+      "siteDomain": "generuj.ai"
+    },
+    {
+      "slug": "genmv",
+      "name": "GenMV",
+      "home": "https://genmv.io/",
+      "model": "https://genmv.io/pricing",
+      "price": "https://genmv.io/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "GenMV 的音乐视频价目表把标准 2.5、Flash 和其他生成档位分开，并链接到渲染器。",
+        "en": "GenMV’s music-video pricing table separates standard 2.5, Flash and other tiers and links to rendering."
+      },
+      "note": {
+        "zh": "从歌曲到成片可能使用多个镜头。保存渲染设置与完成镜头数，再比较整首歌的成本。",
+        "en": "Save the render settings and count completed takes when budgeting a full music video."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "genmv.io"
+    },
+    {
+      "slug": "genspark",
+      "name": "Genspark",
+      "home": "https://www.genspark.ai",
+      "model": "https://www.genspark.ai/tools/seedance-2-5",
+      "price": "https://www.genspark.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Genspark 的专页直接将 2.5 标为可在 Genspark 在线运行的模型，可从其媒体制作界面创建。",
+        "en": "Genspark’s model page explicitly offers to run 2.5 in its own online media studio."
+      },
+      "note": {
+        "zh": "模型提供方为字节，网站为 Genspark。",
+        "en": "The model producer and the hosting website are distinct."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.genspark.ai/terms",
+        "https://secc2.genspark.ai/tools/seedance-2-5",
+        "https://www.genspark.ai/agents?type=video_generation_agent"
+      ],
+      "playground": "https://www.genspark.ai/agents?type=video_generation_agent",
+      "siteDomain": "genspark.ai"
+    },
+    {
+      "slug": "getimg",
+      "name": "getimg.ai",
+      "home": "https://getimg.ai",
+      "model": "https://getimg.ai/models/bytedance-seedance",
+      "price": "https://getimg.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "模型页展示 2.5 生成表单，包括首帧、尾帧、参考素材和时长选择。",
+        "en": "The 2.5 model form provides first and last frames, reference controls and clip length selection."
+      },
+      "note": {
+        "zh": "其视频编辑器另支持以已有片段为参考。",
+        "en": "Its video editor also accepts existing clips as references."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://getimg.ai/ai-video-editor",
+        "https://getimg.ai/changelog",
+        "https://getimg.ai/guides/guide-to-video-generation-models",
+        "https://getimg.ai/app/create-video"
+      ],
+      "playground": "https://getimg.ai/app/create-video",
+      "siteDomain": "getimg.ai"
+    },
+    {
+      "slug": "glif",
+      "name": "Glif",
+      "home": "https://glif.app/",
+      "model": "https://glif.app/models/video?lab=ByteDance",
+      "price": "https://glif.app/models/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Glif 的 ByteDance 目录将标准 2.5、Reference、Flash 和 2.0 系列分开列出。",
+        "en": "Glif separates full 2.5, Reference, Flash and the 2.0 family in its ByteDance catalog."
+      },
+      "note": {
+        "zh": "记录模型节点类型，直接生成、参考编辑和草稿定稿的调用次数不同。",
+        "en": "Record the node type. Direct generation, editing and draft completion involve different job sequences."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "glif.app"
+    },
+    {
+      "slug": "globalgpt",
+      "name": "GlobalGPT",
+      "home": "https://glbgpt.com/",
+      "model": "https://www.glbgpt.com/home/updates",
+      "price": "https://www.glbgpt.com/hub/seedance-2-5-pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "GlobalGPT 的正式更新记录分别公布 2.5 标准版与 Flash 的接入。",
+        "en": "GlobalGPT’s release history lists separate launches for standard 2.5 and Flash."
+      },
+      "note": {
+        "zh": "查看具体模型卡并核对输出时长，版本更新时间可在官方日志中追踪。",
+        "en": "Use the changelog to distinguish model releases, then inspect the output duration in the active model card."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "glbgpt.com"
+    },
+    {
+      "slug": "gmi-cloud",
+      "name": "GMI Cloud",
+      "home": "https://www.gmicloud.ai",
+      "model": "https://www.gmicloud.ai/en/blog/what-we-learned-benchmarking-11-video-models",
+      "price": "https://www.gmicloud.ai/en/blog/what-we-learned-benchmarking-11-video-models",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "GMI Inference Engine 目录列出 BytePlus seedance-2-5-260628。其开发团队公开了队列请求与实测报价。",
+        "en": "The GMI Inference Engine catalog lists BytePlus seedance-2-5-260628. GMI publishes its queue request and benchmark quote."
+      },
+      "note": {
+        "zh": "价格取 GMI 的文生视频配置表，排队时间不可当作性能承诺。",
+        "en": "The comparison uses GMI’s text-to-video configuration table. Its measured queue times are not a service commitment."
+      },
+      "usd5": 1.155,
+      "basis": {
+        "zh": "官方测试表：五秒、720p、16:9 的纯文本任务，标准 2.5 标价 $1.155。",
+        "en": "GMI’s text-only benchmark quotes $1.155 for standard 2.5 at 720p, 16:9, five seconds."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://console.gmicloud.ai/?tab=maas",
+        "https://www.gmicloud.ai/en/pricing"
+      ],
+      "siteDomain": "gmicloud.ai"
+    },
+    {
+      "slug": "goenhance",
+      "name": "GoEnhance AI",
+      "home": "https://www.goenhance.ai",
+      "model": "https://www.goenhance.ai/video-models/seedance-2-5",
+      "price": "https://www.goenhance.ai/app/member?entry=nav_pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "GoEnhance 自家视频模型页提供 2.5 的创作说明和工具入口。",
+        "en": "GoEnhance’s provider-owned model page documents its 2.5 video workflow and tool entry."
+      },
+      "note": {
+        "zh": "同站其他 Seedance 型号需要单独选取。",
+        "en": "Its other Seedance versions are distinct selections."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.goenhance.ai/tools",
+        "https://www.goenhance.ai/",
+        "https://www.goenhance.ai/pricing",
+        "https://platform.goenhance.ai",
+        "https://platform.goenhance.ai/models/seedance-2-5"
+      ],
+      "playground": "https://www.goenhance.ai/video-models/seedance-2-5",
+      "siteDomain": "goenhance.ai"
+    },
+    {
+      "slug": "gptunnel",
+      "name": "GPTunnel",
+      "home": "https://gptunnel.ru/",
+      "model": "https://www.gptunnel.ru/ru/blog/seedance-2-5-news",
+      "price": "https://gptunnel.ru/prices/",
+      "kind": "web",
+      "region": "Russia",
+      "summary": {
+        "zh": "GPTunneL 在官方上线说明中给出实验室生成入口，可按卢布支付。",
+        "en": "GPTunneL’s announcement links its 2.5 lab and describes ruble payment."
+      },
+      "note": {
+        "zh": "从公告进入生成界面，核对输入视频、输出时长和当次预计花费。",
+        "en": "Follow the lab link and match video-input duration and output length to the displayed quote."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "gptunnel.ru"
+    },
+    {
+      "slug": "gpu-ai",
+      "name": "GPU.ai",
+      "home": "https://gpu.ai",
+      "model": "https://gpu.ai/models/gpuai/seedance-2.5",
+      "price": "https://gpu.ai/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "GPU.ai 在托管模型 API 中单列 gpuai/seedance-2.5，并提供平台余额试用入口。",
+        "en": "GPU.ai lists gpuai/seedance-2.5 in its hosted model API with a credit-funded playground."
+      },
+      "note": {
+        "zh": "其条款列明运营方为迪拜 BitCore AI Ltd；模型 API 与 GPU 实例租用分别计费。",
+        "en": "The terms identify Dubai’s BitCore AI Ltd. Hosted model billing is separate from GPU instance rental."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://gpu.ai/terms"
+      ],
+      "siteDomain": "gpu.ai"
+    },
+    {
+      "slug": "hedra",
+      "name": "Hedra",
+      "home": "https://www.hedra.com",
+      "model": "https://www.hedra.com/models/video/bytedance/seedance-25",
+      "price": "https://www.hedra.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "模型页提供浏览器 Playground 和开发者接口，可生成最长 30 秒的带声视频。",
+        "en": "Hedra links to a reference-driven browser Playground and a separate developer endpoint for clips up to 30 seconds with audio."
+      },
+      "note": {
+        "zh": "网页和 API 费用应分开核算。",
+        "en": "A developer rate does not establish the price of a web subscription."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.hedra.com/develop/models/video",
+        "https://www.hedra.com/develop/models/video/seedance-25"
+      ],
+      "playground": "https://www.hedra.com/develop/models/video/seedance-25",
+      "siteDomain": "hedra.com"
+    },
+    {
+      "slug": "heygen",
+      "name": "HeyGen",
+      "home": "https://www.heygen.com/",
+      "model": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio",
+      "price": "https://www.heygen.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Creative Studio 的 B-roll 模型表给出了 720p 与 1080p 的逐秒积分，支持帧或参考素材。",
+        "en": "Creative Studio’s B-roll table quotes per-second rates at 720p and 1080p, with frames or reference inputs."
+      },
+      "note": {
+        "zh": "标准版示例中 720p 的十秒镜头用 77 积分。Video Agent 的整片费用使用另一套估算。",
+        "en": "The published 720p example costs 77 credits for ten seconds. Whole-project Video Agent estimates use a different basis."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "heygen.com"
+    },
+    {
+      "slug": "higgsfield",
+      "name": "Higgsfield",
+      "home": "https://higgsfield.ai/",
+      "model": "https://higgsfield.ai/seedance/2.5",
+      "price": "https://higgsfield.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "公开模型页提供参考素材和不同输出分辨率；有五秒、十秒的创作网站扣费示例可复查。",
+        "en": "The model page documents reference inputs and output options. The provider publishes worked web-credit examples for different durations."
+      },
+      "note": {
+        "zh": "套餐权益和积分档位随时间变化，先以当前订阅页确定月费，再套用相应型号的生成扣费。",
+        "en": "Read the current plan allowance before converting model credits. The web and developer catalogs are separate."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "higgsfield.ai"
+    },
+    {
+      "slug": "higgsfield-api",
+      "name": "Higgsfield API",
+      "home": "https://open.higgsfield.ai",
+      "model": "https://open.higgsfield.ai/models/bytedance/seedance-2.5/text-to-video/api-reference",
+      "price": "https://open.higgsfield.ai/models/bytedance/seedance-2.5/text-to-video/playground",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "独立的 Higgsfield 开发者 API 提供标准版文生端点与队列轮询 SDK。",
+        "en": "Higgsfield’s developer API provides a standard text-to-video endpoint and SDK polling."
+      },
+      "note": {
+        "zh": "引用模型端点的公开自助价；网页端订阅积分和最高折扣档另算。",
+        "en": "This uses the endpoint’s self-service price. Creator subscriptions and maximum discount tiers have separate terms."
+      },
+      "usd5": 1.3235,
+      "basis": {
+        "zh": "标准文生 API 720p 自助价 $0.2647/输出秒 × 5。",
+        "en": "The standard self-service 720p rate is $0.2647 per output second × 5."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://open.higgsfield.ai/models/bytedance/seedance-2.5/text-to-video/playground",
+      "siteDomain": "higgsfield.ai"
+    },
+    {
+      "slug": "hypernatural",
+      "name": "Hypernatural",
+      "home": "https://hypernatural.ai",
+      "model": "https://hypernatural.ai/ai-models/seedance-2-5",
+      "price": "https://hypernatural.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Hypernatural 列出标准 2.5，并提供带原生音频的图生和对话镜头工具。",
+        "en": "Hypernatural documents full 2.5 and links to its dialogue and image-to-video creation tools."
+      },
+      "note": {
+        "zh": "声音生成与画面同步，选定工作流的实际报价另查。",
+        "en": "Audio is generated alongside the visual. Inspect the selected workflow for its charge."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://hypernatural.ai/skill/hn/seedance-2-5-image-to-video"
+      ],
+      "siteDomain": "hypernatural.ai"
+    },
+    {
+      "slug": "illuminai",
+      "name": "illuminAI",
+      "home": "https://illumin-ai.io/",
+      "model": "https://illumin-ai.io/release/release-notes-v2-5-0/",
+      "price": "https://illumin-ai.io/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在日语项目管理界面中保留镜头版本，对照模型更新说明再做批量尝试。",
+        "en": "Keep shot versions together in the Japanese project workspace and verify the release entry before batching."
+      },
+      "note": {
+        "zh": "运营方的版本更新明确将 Seedance 2.5 加入生成模型，产品版本号另列。",
+        "en": "The operator’s release notes name Seedance 2.5 as a new generation model separately from the app version."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "illumin-ai.io"
+    },
+    {
+      "slug": "imagineart",
+      "name": "ImagineArt",
+      "home": "https://www.imagine.art/",
+      "model": "https://www.imagine.art/ai-video-generator",
+      "price": "https://www.imagine.art/subscription",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在多模型工作台选择 Seedance 2.5，可设置画幅、输出时长和分辨率。",
+        "en": "ImagineArt lists Seedance 2.5 in its multi-model video generator with aspect-ratio, duration and resolution controls."
+      },
+      "note": {
+        "zh": "核对每一项配置在该模型菜单中是否可选，尤其是竖屏画幅与声音。",
+        "en": "Check the settings exposed by the selected model, particularly vertical framing and audio."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "imagine.art"
+    },
+    {
+      "slug": "infoseek-ai",
+      "name": "InfoseekAI",
+      "home": "https://infoseek.ai",
+      "model": "https://infoseek.ai/mcp/a7034de3f7/seedance-video/",
+      "price": "https://openai.com/business/plugins/ai-video-maker/",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "InfoseekAI 通过自己的 MCP 和 ChatGPT 插件提供 Seedance 2 与 2.5，OpenAI 的插件目录指名其为开发者。",
+        "en": "InfoseekAI offers Seedance 2 and 2.5 through its MCP and ChatGPT plugin. The OpenAI listing names InfoseekAI as its developer."
+      },
+      "note": {
+        "zh": "按 Infoseek 账号和所选参数使用。该插件不是 OpenAI 自营模型 API。",
+        "en": "The plugin uses an Infoseek account and bills by configuration; OpenAI hosts the listing."
+      },
+      "playground": "https://chatgpt.com/plugins/plugin_asdk_app_6a1f42809af88191ae3055304a69523a",
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "infoseek.ai"
+    },
+    {
+      "slug": "insmind",
+      "name": "insMind",
+      "home": "https://www.insmind.com",
+      "model": "https://www.insmind.com/video-model/seedance-2-5",
+      "price": "https://www.insmind.com/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "insMind 的视频工具公开显示 2.5 专属生成界面，支持多素材参考和最长 30 秒输出。",
+        "en": "insMind’s model page exposes a 2.5 video creator with multimodal references and up to 30 seconds of output."
+      },
+      "note": {
+        "zh": "其不同清晰度可能需要不同套餐。",
+        "en": "Check the plan eligibility for the chosen resolution."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.insmind.com/terms-of-use"
+      ],
+      "siteDomain": "insmind.com"
+    },
+    {
+      "slug": "invideo",
+      "name": "invideo",
+      "home": "https://invideo.io/",
+      "model": "https://invideo.io/ai-models/seedance-2-5/",
+      "price": "https://invideo.io/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "同一制作环境提供标准生成、Flash 和 Draft。标准版支持文本、帧或多种参考素材。",
+        "en": "The agent supports standard generation from text, frames or mixed references, plus separate Flash and Draft workflows."
+      },
+      "note": {
+        "zh": "核价时选标准版。Draft 预览与后续定稿是两个步骤，套餐页面也标识模型访问级别。",
+        "en": "Select the standard model for a quote. Draft previews and finalization are separate steps, with plan-specific access."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "invideo.io"
+    },
+    {
+      "slug": "iqiyi-nadoupro",
+      "name": "爱奇艺纳逗 Pro",
+      "home": "https://nadoupro.iqiyi.com/",
+      "model": "https://nadoupro.iqiyi.com/docs/model-selection-guide",
+      "price": "https://nadoupro.iqiyi.com/docs/getting-started",
+      "kind": "web",
+      "region": "China",
+      "summary": {
+        "zh": "在纳逗 Pro 的分镜项目中，把需要同步声音或多素材参考的镜头分配给即梦 Seedance 2.5。",
+        "en": "Choose the JiMeng Seedance 2.5 option for a storyboard shot needing synchronised audio or several references."
+      },
+      "note": {
+        "zh": "爱奇艺的模型速查表分别列出 2.5、2.0 和 2.0 Fast。",
+        "en": "iQIYI’s production guide lists 2.5 separately from 2.0 and 2.0 Fast."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.iqiyi.com/common/aqynatoopro.html"
+      ],
+      "siteDomain": "iqiyi.com"
+    },
+    {
+      "slug": "jogg",
+      "name": "JoggAI",
+      "home": "https://www.jogg.ai",
+      "model": "https://www.jogg.ai/seedance2_5/",
+      "price": "https://www.jogg.ai/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "JoggAI 的模型页明确可用文本或图片开始创作，然后在自家编辑器继续处理。",
+        "en": "JoggAI’s model page starts a video from text or images and hands it to the JoggAI editor."
+      },
+      "note": {
+        "zh": "人物、素材和编辑消耗可能与单独生成不同。",
+        "en": "Read the model charge separately from avatar or editing credits."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "jogg.ai"
+    },
+    {
+      "slug": "kaiber",
+      "name": "Kaiber",
+      "home": "https://kaiber.ai/",
+      "model": "https://helpcenter.kaiber.ai/en/help/articles/0203475-getting-started-with-seedance-25-in-kaiber-canvas",
+      "price": "https://kaiber.ai/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "官方教程逐步演示在 Canvas 添加 Seedance 2.5、接入参考素材并设置镜头。",
+        "en": "Kaiber documents a Canvas flow for adding Seedance 2.5 and connecting references to a shot."
+      },
+      "note": {
+        "zh": "教程支持从图像、视频和音频建立参考。复核多个试拍时保留同一个 Canvas 配置。",
+        "en": "The guide covers image, video and audio references. Keep the Canvas configuration when comparing multiple takes."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "kaiber.ai"
+    },
+    {
+      "slug": "kapwing",
+      "name": "Kapwing",
+      "home": "https://www.kapwing.com/",
+      "model": "https://www.kapwing.com/ai/models/seedance/2.5",
+      "price": "https://www.kapwing.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在网页编辑器里生成镜头并局部修改画面，可用同一个项目比较替换物体前后的连续性。",
+        "en": "Generate and revise a shot in the web editor. The model guide demonstrates replacing an object across frames."
+      },
+      "note": {
+        "zh": "打开 Seedance 2.5 模型页进入生成器，先保留原片，再对照同一时间点的编辑效果。",
+        "en": "Start on the version-specific model page. Keep the source clip available to inspect the edited frames."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "kapwing.com"
+    },
+    {
+      "slug": "katalist",
+      "name": "Katalist",
+      "home": "https://www.katalist.ai",
+      "model": "https://www.katalist.ai/",
+      "price": "https://www.katalist.ai/katalist-pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Katalist 的分镜时间线示范显示 2.5 模型、提示词、时长和画幅控件。",
+        "en": "Katalist shows 2.5 in its shot timeline with prompt, duration and aspect-ratio controls."
+      },
+      "note": {
+        "zh": "分镜项目与其中一条镜头应分别核算。",
+        "en": "Cost an individual shot separately from a full storyboard project."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "katalist.ai"
+    },
+    {
+      "slug": "kie-ai",
+      "name": "Kie.ai",
+      "home": "https://kie.ai",
+      "model": "https://kie.ai/seedance-2-5",
+      "price": "https://kie.ai/seedance-2-5",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Kie 的标准版模型 ID 为 bytedance/seedance-2-5，提供生成与任务查询。",
+        "en": "Kie exposes bytedance/seedance-2-5 for generation and task lookup."
+      },
+      "note": {
+        "zh": "挂牌价为 beta 价。充值奖励随档位变化，参考视频走输入加输出的计量规则。",
+        "en": "Rates are labelled beta. Funding bonuses depend on the tier, and video references bill input plus output seconds."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://kie.ai/seedance-2-5",
+      "siteDomain": "kie.ai"
+    },
+    {
+      "slug": "kittl",
+      "name": "Kittl",
+      "home": "https://www.kittl.com/",
+      "model": "https://www.kittl.com/blogs/kittl-review-seedance-2-5/",
+      "price": "https://www.kittl.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Kittl 的产品评测说明了其 720p 工作流，并记录了首帧、文字与多镜头控制的实际表现。",
+        "en": "Kittl’s own assessment describes its 720p workflow and observations about a starting frame, lettering and shot lists."
+      },
+      "note": {
+        "zh": "品牌产品镜头可重点检查首帧标签。厂商自测结果只代表示例，不计入跨站质量评分。",
+        "en": "For packaging shots, inspect the first-frame label. Kittl’s demonstration is provider-specific evidence."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "kittl.com"
+    },
+    {
+      "slug": "krea",
+      "name": "Krea",
+      "home": "https://www.krea.ai/",
+      "model": "https://www.krea.ai/models/seedance-2-5",
+      "price": "https://www.krea.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Krea 的模型页可从镜头任务跳转到 Seedance Studio，说明了标准生成、分辨率与草稿定稿流程。",
+        "en": "Krea links to Seedance Studio and documents standard generation, resolution choices and draft finalization."
+      },
+      "note": {
+        "zh": "Krea 的网页版 compute units 与开发者渠道应各自按套餐和使用方式核对。",
+        "en": "Match the web plan’s compute units to the chosen workflow; use the separate API entry for developer billing."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "krea.ai"
+    },
+    {
+      "slug": "krea-api",
+      "name": "Krea API",
+      "home": "https://www.krea.ai/features/api",
+      "model": "https://www.krea.ai/blog/seedance-2-5-what-s-new-how-it-works-and-what-you-can-do-with-it",
+      "price": "https://www.krea.ai/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "标准版 REST 路径为 /generate/video/bytedance/seedance-2-5，支持提示词与参考素材。",
+        "en": "The standard REST route is /generate/video/bytedance/seedance-2-5, with prompt and reference inputs."
+      },
+      "note": {
+        "zh": "定价页展示套餐在 720p、5 秒、无视频参考时的预计生成量，实际成本取决于方案。",
+        "en": "The pricing page estimates 5 s, 720p, no-video outputs per plan; effective cost depends on the plan."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://www.krea.ai/models/seedance-2-5",
+      "siteDomain": "krea.ai"
+    },
+    {
+      "slug": "kreatorflow",
+      "name": "KreatorFlow",
+      "home": "https://kreatorflow.ai",
+      "model": "https://kreatorflow.ai/",
+      "price": "https://kreatorflow.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "KreatorFlow 将 2.5 与 2.0 分列，提供网页视频制作工具及独立计费的 API。",
+        "en": "KreatorFlow separates 2.5 and 2.0 and offers a browser video studio alongside a separately priced API."
+      },
+      "note": {
+        "zh": "服务由英格兰和威尔士注册的 KREATOR FLOW AI LIMITED 运营。",
+        "en": "The operator names KREATOR FLOW AI LIMITED, registered in England and Wales."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://kreatorflow.ai/terms"
+      ],
+      "siteDomain": "kreatorflow.ai"
+    },
+    {
+      "slug": "kubeez",
+      "name": "Kubeez",
+      "home": "https://kubeez.com/",
+      "model": "https://kubeez.com/models/seedance",
+      "price": null,
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Kubeez 的创作模型菜单将标准 2.5 与 Seedance 2 和 Mini 分列。",
+        "en": "The Kubeez media catalog separates 2.5 from Seedance 2 and Mini."
+      },
+      "note": {
+        "zh": "从型号入口进入目标工作区，确认选择的是视频任务，再检查其积分预估。",
+        "en": "Enter through the model catalog and verify that the quote applies to the selected video task."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://kubeez.com/docs/tools-media"
+      ],
+      "siteDomain": "kubeez.com"
+    },
+    {
+      "slug": "leonardo",
+      "name": "Leonardo.Ai",
+      "home": "https://leonardo.ai/",
+      "model": "https://leonardo.ai/models",
+      "price": "https://leonardo.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "从模型目录选中 2.5 后进入生成器，在当前分辨率与时长下核对 token 预估。",
+        "en": "Select 2.5 in the model directory, then check the token estimate at the chosen resolution and duration in the generator."
+      },
+      "note": {
+        "zh": "官网模型卡直达参数含 bytedance/seedance-2.5 的生成器，打开后需要登录；套餐页单列可用无限生成的视频模型。",
+        "en": "The public model card links to a sign-in-gated generator preselected to bytedance/seedance-2.5. The pricing page lists which video models qualify for unlimited generation."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://docs.leonardo.ai/docs/seedance-25"
+      ],
+      "siteDomain": "leonardo.ai"
+    },
+    {
+      "slug": "libtv",
+      "name": "LibTV · 哩布哩布",
+      "home": "https://www.liblib.tv/",
+      "model": "https://www.liblib.tv/lp/ai-video",
+      "price": null,
+      "kind": "web",
+      "region": "China",
+      "summary": {
+        "zh": "用哩布的多模型视频工作台试同一段分镜，记录具体选中的 Seedance 2.5 和生成前积分。",
+        "en": "Run the same shot in LibTV’s multi-model workspace and record which Seedance card was selected with the quote."
+      },
+      "note": {
+        "zh": "产品页明确说明 2.5 接入。核对常规方案时还需要相同片长、分辨率及按条扣分。",
+        "en": "The product page identifies 2.5 access. Comparing regular plans also requires credits for the same resolution and clip length."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "liblib.tv"
+    },
+    {
+      "slug": "lightx",
+      "name": "LightX",
+      "home": "https://www.lightxeditor.com",
+      "model": "https://www.lightxeditor.com/ai-video-generator/text-to-video-ai/",
+      "price": "https://www.lightxeditor.com/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "LightX 的 Text to Video 工具在模型选择器中直接列出 Seedance 2.5。",
+        "en": "LightX lists Seedance 2.5 in the Text to Video tool’s model selector."
+      },
+      "note": {
+        "zh": "此页面只验证网站生成器；片长、点数及下载选项由账号所选配置决定。",
+        "en": "The page verifies its website generator. Duration, credit use and export options depend on the selected configuration."
+      },
+      "playground": "https://www.lightxeditor.com/ai-video-generator/text-to-video-ai/",
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.lightxeditor.com/terms/"
+      ],
+      "siteDomain": "lightxeditor.com"
+    },
+    {
+      "slug": "litellm",
+      "name": "LiteLLM (fal integration)",
+      "home": "https://docs.litellm.ai",
+      "model": "https://docs.litellm.ai/release_notes/v1.104.0/v1-104-0",
+      "price": null,
+      "kind": "integration",
+      "region": "Self-hosted",
+      "summary": {
+        "zh": "LiteLLM 发布记录列出 fal_ai/bytedance/seedance-2.5/text-to-video，可放入自己的网关路由。",
+        "en": "LiteLLM’s changelog lists fal_ai/bytedance/seedance-2.5/text-to-video for routing through your own gateway."
+      },
+      "note": {
+        "zh": "此条使用配置的上游 fal 渠道，按上游服务条款与价格计费。",
+        "en": "This integration uses a configured upstream fal route; upstream terms and prices apply."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "litellm.ai"
+    },
+    {
+      "slug": "litmedia",
+      "name": "LitMedia",
+      "home": "https://www.litmedia.ai",
+      "model": "https://www.litmedia.ai/ai-video-model/seedance-2-5/",
+      "price": "https://www.litmedia.ai/app/litvideo/subscription-marketing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "LitMedia 的 LitVideo 提供标准 2.5 文本、图片、声音和视频参考生成，工具页给出 4–30 秒时长。",
+        "en": "LitMedia’s LitVideo tool offers full 2.5 with text, image, audio or video references and 4–30-second output."
+      },
+      "note": {
+        "zh": "LitMedia 与 LitVideo 计为一个服务。",
+        "en": "LitMedia and LitVideo are treated as one service."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.litmedia.ai/about-us/terms-conditions/"
+      ],
+      "siteDomain": "litmedia.ai"
+    },
+    {
+      "slug": "lovart",
+      "name": "Lovart",
+      "home": "https://www.lovart.ai/",
+      "model": "https://www.lovart.ai/landing/seedance_2_5",
+      "price": "https://www.lovart.ai/statement/lovart-subscribe-faq",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Lovart 提供 Seedance 2.5 商品展示和创意广告工作流，并从型号页连接到创作工具。",
+        "en": "Lovart’s model page links to its creative workspace and demonstrates product and campaign video workflows."
+      },
+      "note": {
+        "zh": "订阅说明列出月度积分及到期规则。采购前用相同镜头检查实时扣费。",
+        "en": "Its subscription FAQ explains monthly credit resets. Check the quote for the intended shot."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "lovart.ai"
+    },
+    {
+      "slug": "luma",
+      "name": "Luma",
+      "home": "https://lumalabs.ai/",
+      "model": "https://lumalabs.ai/learning-center/articles/seedance-2-5-complete-guide",
+      "price": "https://lumalabs.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "公开表同时列出套餐积分和具体模型：720p 文生/图生带声报价为 78 积分/输出秒。",
+        "en": "The same pricing document covers plan allowances and a 78-credit-per-second 720p Seedance text/image workflow with audio."
+      },
+      "note": {
+        "zh": "Luma 分别列出带参考视频的工作流。先区分图片和视频输入，再比较同档时长。",
+        "en": "Luma lists video-reference workflows separately. Match the input type before comparing clips of the same duration."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "lumalabs.ai"
+    },
+    {
+      "slug": "made",
+      "name": "Made",
+      "home": "https://www.made.app",
+      "model": "https://www.made.app/tools/scene-studio",
+      "price": "https://www.made.app/price-sheet/seedance-2-5",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Made Scene Studio 可在 3D 场景中摆放主体、设定相机并使用 2.5 生成镜头。",
+        "en": "Made Scene Studio pairs 3D staging and camera setup with 2.5 video generation."
+      },
+      "note": {
+        "zh": "服务条款列明 Made 由 Instasize, Inc. 运营。",
+        "en": "Made is identified in its terms as a service of Instasize, Inc."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.made.app/terms"
+      ],
+      "siteDomain": "made.app"
+    },
+    {
+      "slug": "mage",
+      "name": "Mage",
+      "home": "https://mage.space/",
+      "model": "https://www.mage.space/blog/pika-h3-flex-seedance-25-wan-30-sidekick-customization",
+      "price": "https://www.mage.space/developers/models/seedance",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Mage 在更新记录和模型菜单中分别列出了标准 Seedance 2.5 和其他视频模型。",
+        "en": "Mage documents the standard Seedance 2.5 release in its changelog and model catalog."
+      },
+      "note": {
+        "zh": "核对当前菜单的标准版、声音和时长。Mage 自有图像模型的额度不能直接用于推断视频总价。",
+        "en": "Check the standard variant, audio and duration in the live menu before converting the plan allowance."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.mage.space/developers",
+        "https://www.mage.space/playground/seedance"
+      ],
+      "playground": "https://www.mage.space/playground/seedance",
+      "siteDomain": "mage.space"
+    },
+    {
+      "slug": "magic-hour",
+      "name": "Magic Hour",
+      "home": "https://magichour.ai",
+      "model": "https://magichour.ai/models/seedance-2-5",
+      "price": "https://magichour.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Magic Hour 发布标准 2.5 的规格与价格说明，并在视频生成器提供该模型。",
+        "en": "Magic Hour’s first-party 2.5 model page documents the generation workflow and rate information."
+      },
+      "note": {
+        "zh": "自有视频工具和模型页可互相核对。",
+        "en": "Its generator and model page corroborate the same product."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://magichour.ai/products/ai-video-generator",
+        "https://magichour.ai/changelog/2026/08",
+        "https://magichour.ai/create/text-to-video?model=seedance-2.5"
+      ],
+      "playground": "https://magichour.ai/create/text-to-video?model=seedance-2.5",
+      "siteDomain": "magichour.ai"
+    },
+    {
+      "slug": "magnific",
+      "name": "Magnific (Freepik)",
+      "home": "https://www.magnific.com/",
+      "model": "https://www.magnific.com/ai/seedance/seedance-2-5",
+      "price": "https://www.magnific.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "模型页介绍参考输入，定价页列有 720p、1080p 和 Draft 的点数示例。",
+        "en": "The model guide covers reference inputs, while the pricing page separately lists 720p, 1080p and Draft examples."
+      },
+      "note": {
+        "zh": "核对积分池是年额度还是月额度，并按原始样例片长查看可用条数。",
+        "en": "Check whether credits form an annual pool or a monthly allocation before calculating how many complete clips it covers."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "magnific.com"
+    },
+    {
+      "slug": "makeinfluencer",
+      "name": "MakeInfluencer",
+      "home": "https://www.makeinfluencer.ai",
+      "model": "https://www.makeinfluencer.ai/guides/ai-storyboard-to-film-workflow",
+      "price": "https://www.makeinfluencer.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "MakeInfluencer 的分镜制作教程区分标准和 Turbo 两条路径，用人物参考和静帧生成镜头。",
+        "en": "MakeInfluencer’s storyboard guide distinguishes Standard from Turbo and uses reference frames to animate shots."
+      },
+      "note": {
+        "zh": "720p 5 秒标准示例列 $1.80；教程默认的较低金额属于 Turbo。",
+        "en": "The guide lists $1.80 for the five-second 720p Standard example and a lower amount for Turbo."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.makeinfluencer.ai/terms"
+      ],
+      "siteDomain": "makeinfluencer.ai"
+    },
+    {
+      "slug": "makeugc",
+      "name": "MakeUGC",
+      "home": "https://www.makeugc.ai",
+      "model": "https://makeugc.ai/docs/api/v2/features",
+      "price": "https://www.makeugc.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "MakeUGC 的官方功能说明写明电影、游戏和动画功能可打开 Studio 的标准 2.5 创作器。",
+        "en": "MakeUGC’s feature guide maps its Cinematic, Gaming and Animation modes to the 2.5 composer in Studio."
+      },
+      "note": {
+        "zh": "网页 Studio 与 API 另有不同的提交与结算流程。",
+        "en": "The Studio composer and API have separate submission and billing workflows."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://makeugc.ai/docs/api/v2/models/seedance-2.5"
+      ],
+      "siteDomain": "makeugc.ai"
+    },
+    {
+      "slug": "manus",
+      "name": "Manus",
+      "home": "https://manus.im",
+      "model": "https://www.manus.im/models/seedance-2-5",
+      "price": "https://www.manus.im/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Manus 的产品页直接说明如何在其视频制作工具中选择 Seedance 2.5，把提示词转为电影镜头。",
+        "en": "Manus documents selecting 2.5 inside its video tool to turn a prompt into a finished scene."
+      },
+      "note": {
+        "zh": "制作代理处理的额外环节需要与生成模型区分。",
+        "en": "An end-to-end agent task can include additional work beyond the generated clip."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.manus.im/about",
+        "https://www.manus.im/terms",
+        "https://www.manus.im/fr/models/seedance-2-5",
+        "https://manus.im/pricing",
+        "https://help.manus.im/en/articles/11711172-what-can-manus-video-generation-feature-do"
+      ],
+      "playground": "https://www.manus.im/models/seedance-2-5",
+      "siteDomain": "manus.im"
+    },
+    {
+      "slug": "martini",
+      "name": "Martini",
+      "home": "https://www.martini.film/",
+      "model": "https://www.martini.film/supported-models",
+      "price": "https://www.martini.film/production-calculator",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "先按预计可用片段数和重拍次数估算总片长，再选择交付分辨率。",
+        "en": "Budget for usable takes and retries in the production calculator before choosing a finishing resolution."
+      },
+      "note": {
+        "zh": "官方支持表单列 2.5 和 Flash；预算器给出各分辨率的模型说明。",
+        "en": "The supported-model catalogue separates 2.5 and Flash; the production calculator states the model used at each output tier."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "martini.film"
+    },
+    {
+      "slug": "media-io",
+      "name": "Media.io",
+      "home": "https://www.media.io/",
+      "model": "https://www.media.io/ai/image-to-video/seedance-2-5",
+      "price": "https://www.media.io/pricing.html",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "从 2.5 专属页面载入产品图，先对照画面中最小的文字或标识，再决定是否扩成更长视频。",
+        "en": "Start with one product image on the dedicated 2.5 page and review the smallest label or mark before extending the clip."
+      },
+      "note": {
+        "zh": "官方定价页直接链接模型生成器。会员与额外积分包各有条件，公开页的动态价格不能单独证实指定片长的实扣。",
+        "en": "The pricing page links directly to the 2.5 generator. Subscriptions and top-ups have separate terms; the public dynamic pricing display does not establish the final debit for a specific clip."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "media.io"
+    },
+    {
+      "slug": "models-lab",
+      "name": "ModelsLab",
+      "home": "https://modelslab.com",
+      "model": "https://modelslab.com/models/byteplus/seedance-2-5-text-to-video",
+      "price": "https://modelslab.com/models/byteplus/seedance-2-5-text-to-video",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "以模型 ID seedance-2-5-text-to-video 访问标准版，ModelsLab 公开模型卡、API 说明和按秒价格。",
+        "en": "ModelsLab publishes a model card, API instructions and per-second rates for seedance-2-5-text-to-video."
+      },
+      "note": {
+        "zh": "此价格对应文生视频端点；图片作为输入时应查看图生视频端点。",
+        "en": "This rate applies to the text-to-video endpoint. Check the image-to-video endpoint for image inputs."
+      },
+      "usd5": 1.386,
+      "basis": {
+        "zh": "模型页列出 720p $0.2772/秒 × 5。",
+        "en": "The model page specifies $0.2772 per second for 720p × 5."
+      },
+      "playground": "https://modelslab.com/models/byteplus/seedance-2-5-text-to-video",
+      "checked": "2026-11-29",
+      "also": [
+        "https://modelslab.com/pricing",
+        "https://modelslab.com/terms-of-service"
+      ],
+      "siteDomain": "modelslab.com"
+    },
+    {
+      "slug": "mootion",
+      "name": "Mootion",
+      "home": "https://www.mootion.com",
+      "model": "https://mootion.com/ugc/en/tool/seedance-2-5-ai-video-generator",
+      "price": "https://www.mootion.com/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Mootion 将标准 2.5 用于短剧及多镜头制作；工具页可从故事提示词或参考素材开始。",
+        "en": "Mootion offers a full 2.5 generator and names the model in its short-drama creation workflow."
+      },
+      "note": {
+        "zh": "项目价与单镜头模型费率分开。",
+        "en": "Separate project-level costs from the model charge for a shot."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://mootion.com/ugc/en/tool/ai-short-drama-series-generator",
+        "https://www.mootion.com/docs/terms-of-service.html",
+        "https://www.mootion.com/"
+      ],
+      "siteDomain": "mootion.com"
+    },
+    {
+      "slug": "morphic",
+      "name": "Morphic",
+      "home": "https://morphic.com/",
+      "model": "https://morphic.com/resources/tools/seedance-2-5-ai-video-generator",
+      "price": "https://morphic.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "模型工具页直接进入 Studio，并提供生成、编辑、延展的操作路径以及成片示例。",
+        "en": "The model tool opens Morphic Studio and documents generation, editing and extension alongside examples."
+      },
+      "note": {
+        "zh": "比较预算时记录是新镜头、编辑还是延长已有片段；三者使用的输入不同。",
+        "en": "Record whether the task creates, edits or extends a shot so that the input settings can be reproduced."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "morphic.com"
+    },
+    {
+      "slug": "motionelements",
+      "name": "MotionElements Studio AI",
+      "home": "https://ai.motionelements.com/",
+      "model": "https://www.motionelements.com/blog/ko/articles/seedance-25-is-now-available-on-motionelements-studio-ai",
+      "price": "https://ai.motionelements.com/models/seedance-2",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "先在 Studio AI 的文生入口生成缺少的插镜，再与素材库镜头统一长度。",
+        "en": "Generate a missing cutaway in Studio AI, then match its length to the surrounding stock shots."
+      },
+      "note": {
+        "zh": "官方上新日志提供了带 seedance_2_5 参数的文生视频入口。",
+        "en": "The product announcement links to its text-to-video studio with the seedance_2_5 model preselected."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://ai.motionelements.com/text-to-video?model=seedance_2_5"
+      ],
+      "siteDomain": "motionelements.com"
+    },
+    {
+      "slug": "muapi",
+      "name": "MuAPI",
+      "home": "https://muapi.ai",
+      "model": "https://muapi.ai/playground/seedance-2.5-intl-text-to-video/api",
+      "price": "https://muapi.ai/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "MuAPI 的国际版标准文生接口明确给出 seedance-2.5-intl-text-to-video 和任务查询流程。",
+        "en": "MuAPI gives an explicit seedance-2.5-intl-text-to-video endpoint and job flow for its international standard route."
+      },
+      "note": {
+        "zh": "平台在条款中标注 Vadoo Internet Services Private Limited。国际和中国大陆路由分列。",
+        "en": "The terms identify Vadoo Internet Services Private Limited. International and mainland routes are listed separately."
+      },
+      "playground": "https://muapi.ai/playground/seedance-2.5-intl-text-to-video",
+      "checked": "2026-11-29",
+      "also": [
+        "https://muapi.ai/seedance-2.5"
+      ],
+      "siteDomain": "muapi.ai"
+    },
+    {
+      "slug": "mvland",
+      "name": "MVLand",
+      "home": "https://mvland.com/",
+      "model": "https://mvland.com/",
+      "price": null,
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "MVLand 将 Seedance 2.5 放在音乐视频制作工作区，并展示该型号案例。",
+        "en": "MVLand lists 2.5 inside its music-video workspace with model-specific examples."
+      },
+      "note": {
+        "zh": "音乐和视频可使用不同模型。对比费用时只计算相同剪辑结构的镜头生成部分。",
+        "en": "Music and video can use different models. Compare matched shots within the same edit structure."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "mvland.com"
+    },
+    {
+      "slug": "n8n",
+      "name": "n8n",
+      "home": "https://n8n.io/",
+      "model": "https://n8n.io/workflows/21079-create-episodic-seedance-25-tiktok-shorts-with-gpt-6-and-replicate/",
+      "price": null,
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "工作流模板用 Replicate 提交 2.5 请求，轮询成片后才交给后续发布步骤。",
+        "en": "The documented workflow submits 2.5 to Replicate, polls for completion and hands the result to downstream nodes."
+      },
+      "note": {
+        "zh": "n8n 是编排入口，执行模型和模型计费来自连接的上游；模板的社交发布步骤为独立操作。",
+        "en": "The inference provider bills the model call. Social publishing is a separate downstream step."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "n8n.io"
+    },
+    {
+      "slug": "nabn",
+      "name": "NABN",
+      "home": "https://nabn.app/",
+      "model": "https://nabn.app/comic-to-video-ai",
+      "price": "https://nabn.app/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "nabn 的漫画工作流以裁好的起始格或首尾两格为参考，使用标准 2.5 生成过渡。",
+        "en": "nabn’s comic workflow animates cropped panels using one starting image or a pair of frame anchors with 2.5."
+      },
+      "note": {
+        "zh": "整页漫画需要先裁图。估算时将剪裁、静图处理和视频部分分开。",
+        "en": "Prepare individual panels first and account for any image processing separately from the video render."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://nabn.app/about",
+        "https://nabn.app/privacy-policy"
+      ],
+      "siteDomain": "nabn.app"
+    },
+    {
+      "slug": "neural-frames",
+      "name": "Neural Frames",
+      "home": "https://www.neuralframes.com/",
+      "model": "https://www.neuralframes.com/post/best-ai-image-to-video-generators-2026",
+      "price": "https://www.neuralframes.com/post/best-ai-image-to-video-generators-2026",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "为音乐视频选择主镜头时，在同一首曲子和关键帧上比较 2.5 与其他图生模型。",
+        "en": "Compare 2.5 and alternative animation models against one music-video keyframe and the same music cue."
+      },
+      "note": {
+        "zh": "平台将自家关键帧的图生测试、点数及模型选择放在同一份制作记录内。",
+        "en": "The platform includes 2.5 in its own keyframe animation tests, model selection and compute analysis."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "neuralframes.com"
+    },
+    {
+      "slug": "neuralframes",
+      "name": "neural frames",
+      "home": "https://www.neuralframes.com",
+      "model": "https://www.neuralframes.com/post/best-ai-image-to-video-generators-2026",
+      "price": "https://www.neuralframes.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Neural Frames 以同一首帧实测多款图生模型，公布 2.5 的生成例子、积分及站内模型切换记录。",
+        "en": "Neural Frames documents its own image-to-video test with a shared keyframe, model credits and in-product selection data."
+      },
+      "note": {
+        "zh": "音乐视频通常需要多镜头，本条仅确认图生视频功能。",
+        "en": "The documented task is one image-to-video shot. A music video can require several shots."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.neuralframes.com/about",
+        "https://www.neuralframes.com/termsofservice"
+      ],
+      "siteDomain": "neuralframes.com"
+    },
+    {
+      "slug": "neuromia",
+      "name": "Neuromia",
+      "home": "https://neuromia.ru/",
+      "model": "https://neuromia.ru/models/seedance",
+      "price": null,
+      "kind": "web",
+      "region": "Russia",
+      "summary": {
+        "zh": "Neuromia 在其账号工作区区分 2.5、2.5 Flash、2.0 和 Mini。",
+        "en": "Neuromia lists 2.5, 2.5 Flash, 2.0 and Mini as distinct model choices in the account workspace."
+      },
+      "note": {
+        "zh": "标准版与 Flash 均可做较长片段；其单位起价、输出长度和参考规则需按型号核对。",
+        "en": "Standard and Flash both offer longer clips. Check the chosen model’s duration and billing inputs."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "neuromia.ru"
+    },
+    {
+      "slug": "newface",
+      "name": "NewFace.AI",
+      "home": "https://newface.ai",
+      "model": "https://newface.ai/features/seedance-2-5-ugc-video-generator",
+      "price": "https://newface.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "平台的商品广告创作器提供独立的标准 2.5 模型、素材与生成设置，并将 Flash 另列。",
+        "en": "Its UGC ad creator exposes full 2.5 with reference and output controls; Flash has a separate model card."
+      },
+      "note": {
+        "zh": "运营主体在条款中标为 ORCORB PTE. LTD.。",
+        "en": "The terms identify ORCORB PTE. LTD. as operator."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://newface.ai/terms"
+      ],
+      "siteDomain": "newface.ai"
+    },
+    {
+      "slug": "nexscope",
+      "name": "Nexscope",
+      "home": "https://www.nexscope.ai/",
+      "model": "https://www.nexscope.ai/seedance-2-5",
+      "price": "https://www.nexscope.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Nexscope Creative 的 2.5 工具将商品静图和运镜提示转换为视频，也给出开发者接入入口。",
+        "en": "Nexscope Creative runs 2.5 for image-led product footage with motion prompts and offers developer access."
+      },
+      "note": {
+        "zh": "该条目按商品图生视频理解。在文生视频价格榜使用前，还需验证对应输入模式。",
+        "en": "This evidence covers a product-image workflow. A text-only benchmark needs an appropriate input-specific quote."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.nexscope.ai/privacy"
+      ],
+      "siteDomain": "nexscope.ai"
+    },
+    {
+      "slug": "nightcafe",
+      "name": "NightCafe Studio",
+      "home": "https://nightcafe.studio",
+      "model": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe",
+      "price": "https://help.nightcafe.studio/portal/en/kb/articles/nightcafe-pro-plans",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "NightCafe 帮助中心给出在 Video 表单选择 2.5 的步骤，支持文生和图生。",
+        "en": "NightCafe’s help center specifies the Video model picker and confirms both text-to-video and image-to-video."
+      },
+      "note": {
+        "zh": "需 AI Enthusiast 或更高档且使用购买的 Fast Credits，720p 5 秒官方示例约 125 分。",
+        "en": "Requires AI Enthusiast or above and purchased Fast Credits. The published 720p five-second estimate is about 125 credits."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "nightcafe.studio"
+    },
+    {
+      "slug": "openart",
+      "name": "OpenArt",
+      "home": "https://openart.ai/",
+      "model": "https://openart.ai/ai-model/seedance-2-5/",
+      "price": "https://openart.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "平台给出标准版 720p、带声五秒示例，实用之处是可以直接按实际购买的套餐换算这一次的额度成本。",
+        "en": "OpenArt publishes a five-second 720p example with audio, allowing a credit-to-cash conversion for the selected plan."
+      },
+      "note": {
+        "zh": "五秒样例对其他时长的支持取决于公开费率。用定价页的常规套餐与原始试算核对。",
+        "en": "Use regular plan terms and apply the five-second example only to output settings documented by the provider."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "openart.ai"
+    },
+    {
+      "slug": "openrouter",
+      "name": "OpenRouter",
+      "home": "https://openrouter.ai",
+      "model": "https://openrouter.ai/bytedance/seedance-2.5",
+      "price": "https://openrouter.ai/blog/insights/seedance-2-5-review/",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "在 OpenRouter 视频 API 选择 bytedance/seedance-2.5，再按返回的轮询地址获取结果。",
+        "en": "Select bytedance/seedance-2.5 on the OpenRouter video API and poll its returned URL for the result."
+      },
+      "note": {
+        "zh": "该基准为生成费用；余额充值时产生的费用单独核算。",
+        "en": "The benchmark is generation cost. Any fees paid when funding the balance are separate."
+      },
+      "usd5": 1.1556,
+      "basis": {
+        "zh": "1280×720×24×5÷1024 = 108,000 视频 tokens，乘 $0.0000107。",
+        "en": "1280×720×24×5÷1024 = 108,000 video tokens × $0.0000107."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://openrouter.ai/bytedance/seedance-2.5#playground",
+      "siteDomain": "openrouter.ai"
+    },
+    {
+      "slug": "oxen-ai",
+      "name": "Oxen AI",
+      "home": "https://www.oxen.ai",
+      "model": "https://www.oxen.ai/ai/models/bytedance-seedance-2-5-text-to-video",
+      "price": "https://www.oxen.ai/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Oxen 的 Workbench 和队列 API 提供 bytedance-seedance-2-5-text-to-video。",
+        "en": "Oxen provides bytedance-seedance-2-5-text-to-video in its Workbench and queue API."
+      },
+      "note": {
+        "zh": "标准生成与样片转正分步调用。Oxen 的信任中心还公布了供应商协议覆盖的模型清单。",
+        "en": "Standard renders and draft finalization are distinct operations. Oxen also publishes a model-verification policy."
+      },
+      "playground": "https://www.oxen.ai/ai/workbench?model=bytedance-seedance-2-5-text-to-video",
+      "checked": "2026-11-29",
+      "also": [
+        "https://docs.oxen.ai/inference-api/reference/models/bytedance-seedance-2-5-text-to-video"
+      ],
+      "siteDomain": "oxen.ai"
+    },
+    {
+      "slug": "perplexity-computer",
+      "name": "Perplexity Computer",
+      "home": "https://www.perplexity.ai",
+      "model": "https://www.perplexity.ai/changelog/automations-inline-visualizations-and-gpt-6-1-sol",
+      "price": "https://www.perplexity.ai/changelog/automations-inline-visualizations-and-gpt-6-1-sol",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "Perplexity 的产品更新明确宣布在 Computer 中可选择 MiniMax H3 或 Seedance 2.5 生成视频。",
+        "en": "Perplexity’s product update names Seedance 2.5 and MiniMax H3 for video generation in Computer."
+      },
+      "note": {
+        "zh": "该能力属于 Computer。这里不将其视为 Sonar API 的视频模型端点。",
+        "en": "The capability belongs to Computer. It does not establish a Sonar video-generation endpoint."
+      },
+      "playground": "https://www.perplexity.ai/computer",
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.perplexity.ai/changelog"
+      ],
+      "siteDomain": "perplexity.ai"
+    },
+    {
+      "slug": "photo-ai",
+      "name": "Photo AI",
+      "home": "https://photoai.com",
+      "model": "https://photoai.com/seedance-2-5",
+      "price": "https://photoai.com/faq/how-much-does-it-cost-to-generate-on-photo-ai-and-how-do-credits-work",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "Photo AI 可用标准 Seedance 2.5 生成角色视频；上传或选定照片后，平台会将其作为参考图。",
+        "en": "Photo AI exposes standard 2.5 for character video, passing selected photos as references."
+      },
+      "note": {
+        "zh": "应区分为角色建模、购买点数与单次生成产生的成本。",
+        "en": "Character setup, credit purchases and the individual generation are separate budget inputs."
+      },
+      "playground": "https://photoai.com/?ref=seedance-2-5",
+      "checked": "2026-11-29",
+      "also": [
+        "https://photoai.com/ai-video-generator"
+      ],
+      "siteDomain": "photoai.com"
+    },
+    {
+      "slug": "photo2ads",
+      "name": "Photo2Ads",
+      "home": "https://photo2ads.com",
+      "model": "https://photo2ads.com/seedance-2-5",
+      "price": "https://photo2ads.com/models",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Photo2Ads 在 Pro 产品视频工具中提供 2.5，可上传产品或人物参考、选择画幅及原生声音。",
+        "en": "Photo2Ads exposes 2.5 on Pro for product videos using reference assets, framing and optional generated sound."
+      },
+      "note": {
+        "zh": "运营商 West North Labs LLC；模型价目表提供输出范围和积分范围。",
+        "en": "West North Labs LLC operates the service. The model directory lists its output and credit ranges."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://photo2ads.com/terms"
+      ],
+      "siteDomain": "photo2ads.com"
+    },
+    {
+      "slug": "piapi",
+      "name": "PiAPI",
+      "home": "https://piapi.ai",
+      "model": "https://piapi.ai/docs/seedance-api/seedance-25",
+      "price": "https://piapi.ai/docs/seedance-api/seedance-25",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "以 POST /api/v1/task 创建任务，task_type 选 seedance-2.5；接口文档区分标准版、Flash 和其他路由。",
+        "en": "Submit to POST /api/v1/task with task_type seedance-2.5. The API reference distinguishes standard, Flash and other routes."
+      },
+      "note": {
+        "zh": "文档同时列出编辑、样片与有参考视频的计费规则。",
+        "en": "Consult the separate rules for editing, drafts and reference-video input."
+      },
+      "usd5": 1.75,
+      "basis": {
+        "zh": "标准档无参考视频的 720p 单价 $0.35/秒 × 5。",
+        "en": "Standard 720p without reference video is $0.35 per second × 5."
+      },
+      "playground": "https://piapi.ai/seedance-2-5#playground",
+      "checked": "2026-11-29",
+      "also": [
+        "https://piapi.ai/docs/overview",
+        "https://piapi.ai/docs/billings"
+      ],
+      "siteDomain": "piapi.ai"
+    },
+    {
+      "slug": "piclumen",
+      "name": "PicLumen",
+      "home": "https://www.piclumen.com/",
+      "model": "https://www.piclumen.com/model/seedance-2-5/",
+      "price": "https://www.piclumen.com/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "产品页列出最长 30 秒的生成能力，并分别公开标准版参考视频与无参考视频的价格算例。",
+        "en": "The model page covers clips up to 30 seconds, and PicLumen publishes worked examples with and without reference video."
+      },
+      "note": {
+        "zh": "其公开算例按 Elite 年付额度折算，使用量较低时应同时看预付总额。",
+        "en": "PicLumen’s worked example assumes an Elite annual allocation. Consider the full upfront payment for low-volume projects."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "piclumen.com"
+    },
+    {
+      "slug": "picsart",
+      "name": "Picsart",
+      "home": "https://picsart.com/",
+      "model": "https://picsart.com/ai-models/seedance-2-5/",
+      "price": "https://picsart.com/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "模型页给出从文字或参考素材做多镜头成片的入口，适合已有 Picsart 设计素材的创作者。",
+        "en": "Picsart offers a model-specific entry for making a multi-shot clip from a prompt or visual references."
+      },
+      "note": {
+        "zh": "网页版套餐和开发者 API 都有定价页面，核对自己使用渠道的额度及扣费。",
+        "en": "Match the plan and credit rate to your channel. Picsart also operates a separate developer platform."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "picsart.com"
+    },
+    {
+      "slug": "pika",
+      "name": "Pika",
+      "home": "https://pika.art/",
+      "model": "https://pika.art/model/seedance-2-5",
+      "price": "https://pika.art/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "套餐页并排列出 Pika 自家模型和 Seedance 的五秒积分示例。720p 的 2.5 基准条目约 122 积分。",
+        "en": "Pika publishes a five-second example alongside its own video models. The 720p Seedance 2.5 entry uses about 122 credits."
+      },
+      "note": {
+        "zh": "Pika 2.5 和 Seedance 2.5 是不同模型。选好完整型号后再用套餐月费和积分换算。",
+        "en": "Select Seedance 2.5 explicitly before using the plan’s credit conversion; Pika 2.5 has a separate rate."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "pika.art"
+    },
+    {
+      "slug": "pilio",
+      "name": "Pilio",
+      "home": "https://pilio.ai/",
+      "model": "https://pilio.ai/seedance-2-5",
+      "price": "https://pilio.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Pilio 的产品页说明标准版可以生成到 30 秒，并张贴 720p 的逐秒积分与 30 秒样例。",
+        "en": "Pilio documents standard output of up to 30 seconds, with a 720p credit rate and a worked 30-second example."
+      },
+      "note": {
+        "zh": "音频开关在该公开费率中同价；先确定所用积分的获取成本。",
+        "en": "Its published rate is the same with or without generated audio. Check the cost of obtaining the credits."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://pilio.ai/about",
+        "https://pilio.ai/terms"
+      ],
+      "siteDomain": "pilio.ai"
+    },
+    {
+      "slug": "pippit",
+      "name": "Pippit",
+      "home": "https://pippit.ai/",
+      "model": "https://www.pippit.ai/models/seedance/2-5",
+      "price": null,
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Pippit 发布了标准版 2.5 的产品页，支持用提示词的时间点安排广告镜头内的动作。",
+        "en": "Pippit publishes a 2.5 workflow for directing actions at specific moments in marketing footage."
+      },
+      "note": {
+        "zh": "使用平台已有的商品素材时，按实际选用的标准版和生成长度核对额度。",
+        "en": "Match the standard model and clip length when reusing e-commerce assets in the editor."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "pippit.ai"
+    },
+    {
+      "slug": "pixa",
+      "name": "Pixa (Pixelcut)",
+      "home": "https://www.pixelcut.ai",
+      "model": "https://www.pixelcut.ai/ai-video-generator/models/seedance",
+      "price": "https://www.pixelcut.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Pixa（Pixelcut）的实际模型表单默认显示 2.5、16:9、5 秒、720p 和开启声音，可直接输入提示词或加入照片。",
+        "en": "Pixa’s model form shows 2.5 at 16:9, five seconds, 720p, sound on, with a prompt and optional photo."
+      },
+      "note": {
+        "zh": "旧 Pixelcut 品牌和 Pixa 作为同一服务统计。",
+        "en": "Pixelcut and Pixa are counted as one service."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.pixelcut.ai/models"
+      ],
+      "playground": "https://www.pixelcut.ai/ai-video-generator/models/seedance",
+      "siteDomain": "pixelcut.ai"
+    },
+    {
+      "slug": "pixai",
+      "name": "PixAI Platform",
+      "home": "https://pixai.art/",
+      "model": "https://platform.pixai.art/en/docs/api-v2/video/createReferenceVideo",
+      "price": "https://platform.pixai.art/en/docs/features",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "在 PixAI 的参考生成请求中保存 v4.0.3 映射，并把参考素材分开登记。",
+        "en": "Pin PixAI’s v4.0.3 mapping when generating a shot with multiple reference assets."
+      },
+      "note": {
+        "zh": "官方接口把 v4.0.3 映射到标准 2.5，并为该版本单列 4–30 秒的参考视频生成规格。",
+        "en": "PixAI maps v4.0.3 to standard 2.5 and specifies the reference-video mode and its 4–30 second range."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://platform.pixai.art/en/docs/about/copyright"
+      ],
+      "siteDomain": "pixai.art"
+    },
+    {
+      "slug": "pixelmax",
+      "name": "PixMax",
+      "home": "https://pixmax.ai/",
+      "model": "https://www.pixmax.ai/solutions/ai-comic-drama.html",
+      "price": "https://www.pixmax.ai/pricing.html",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "PixMax 的漫画短剧工作台列出标准 2.5、2.5 Flash 和 2.0 的独立选项。",
+        "en": "The PixMax comic-drama workspace has separate options for standard 2.5, 2.5 Flash and 2.0."
+      },
+      "note": {
+        "zh": "在同一张分镜图下比较各个视频版本，并单记图像生成费用。",
+        "en": "Reuse a storyboard frame for a model comparison and keep image-generation spend separate."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.pixmax.ai/about.html",
+        "https://www.pixmax.ai/pixmax-privacy-policy-en.html"
+      ],
+      "siteDomain": "pixmax.ai"
+    },
+    {
+      "slug": "pixlr",
+      "name": "Pixlr",
+      "home": "https://pixlr.com",
+      "model": "https://pixlr.com/video-generator/",
+      "price": "https://pixlr.com/pricing/",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "Pixlr 的视频工具及产品说明都指明标准 Seedance 2.5，可以从文本或图片生成视频。",
+        "en": "Pixlr lists standard Seedance 2.5 in its working video generator and demonstrates it in its product guide."
+      },
+      "note": {
+        "zh": "可在浏览器中输入提示词并选择模型与画幅；跨品牌汇总应核对 Pixlr 与 123RF 的集团关系。",
+        "en": "Set the prompt, model and framing in the browser. Cross-brand counts should account for Pixlr’s corporate relationship with 123RF."
+      },
+      "playground": "https://pixlr.com/video-generator/",
+      "checked": "2026-11-29",
+      "also": [
+        "https://pixlr.com/blog/meet-your-new-creative-team-how-pixlr-ai-handles-design-photography-video-and-music/",
+        "https://pixlr.com/about-us/",
+        "https://pixlr.com/terms-of-use/"
+      ],
+      "siteDomain": "pixlr.com"
+    },
+    {
+      "slug": "pixo",
+      "name": "Pixo",
+      "home": "https://pixo.video/",
+      "model": "https://pixo.video/models/seedance-2.5",
+      "price": "https://pixo.video/models/seedance-2.5",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "把动作拆成时间点明确的指令，在同一素材上验证局部调整。",
+        "en": "Write the action as timed cues and evaluate a local adjustment against the same reference asset."
+      },
+      "note": {
+        "zh": "独立工具有专属模型入口，站点披露运营主体为 Pensieve Pte. Ltd.。",
+        "en": "Its model page provides a direct 2.5 entry, and the site identifies Pensieve Pte. Ltd. as its operator."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://pixo.video/about"
+      ],
+      "siteDomain": "pixo.video"
+    },
+    {
+      "slug": "pixverse",
+      "name": "PixVerse",
+      "home": "https://pixverse.ai/",
+      "model": "https://pixverse.ai/en/model/seedance-2-5",
+      "price": "https://app.pixverse.ai/subscribe",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "官方模型页列出 Seedance 2.5 的生成入口和设置，适合已有 PixVerse 工作区的用户。",
+        "en": "PixVerse lists a Seedance 2.5 entry with a generator and configuration guide for existing workspaces."
+      },
+      "note": {
+        "zh": "模型按账号、地区和开放进度提供，先检查工作区的实际型号、输入和积分。",
+        "en": "Availability depends on account, region and rollout. Check the live model card and its credit quote."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "pixverse.ai"
+    },
+    {
+      "slug": "pollo",
+      "name": "Pollo AI",
+      "home": "https://pollo.ai/",
+      "model": "https://pollo.ai/hub/seedance-2-5-release-date",
+      "price": "https://pollo.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Pollo 的官方上线说明与模型菜单提供标准 2.5 入口。可从同一站点比较不同版本。",
+        "en": "Pollo’s release note and model menu identify the standard 2.5 product in its multi-model video workspace."
+      },
+      "note": {
+        "zh": "选择模型时保留完整版本名，再核对套餐内积分及本次生成的预计扣费。",
+        "en": "Capture the full model name before matching the live quote to a subscription allowance."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "pollo.ai"
+    },
+    {
+      "slug": "poppixs",
+      "name": "PopPixs",
+      "home": "https://anime.poppixs.ai/",
+      "model": "https://prtimes.jp/main/html/rd/p/000000001.000187393.html",
+      "price": "https://anime.poppixs.ai/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "用日语描述单个动漫场景，先定角色与风格，再把可用镜头带进下一场。",
+        "en": "Set one character and style in Japanese before building the next anime scene."
+      },
+      "note": {
+        "zh": "运营方 Yuna Media Partner 的上线公告指明通过 BytePlus 接入 2.5；本次部分访问地区无法打开创作工作区。",
+        "en": "Operator Yuna Media Partner confirms BytePlus integration in its launch release. The workspace was unavailable from one review location."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "poppixs.ai"
+    },
+    {
+      "slug": "prayproduction",
+      "name": "Pray Studio",
+      "home": "https://www.praystudio.com",
+      "model": "https://www.praystudio.com/models/seedance-2-5",
+      "price": "https://www.praystudio.com/tiers",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Pray Studio 将标准 2.5 作为默认视频模型，并展示制作实例和加入时间线的工作流。",
+        "en": "Pray Studio names 2.5 as its default video model and publishes samples with a timeline workflow."
+      },
+      "note": {
+        "zh": "平台示例为 720p 10 秒约 335 积分，5 秒费用不能直接按一半取整。",
+        "en": "Its 10-second 720p example is about 335 credits. A five-second charge should be checked separately."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.praystudio.com/terms-of-service"
+      ],
+      "siteDomain": "praystudio.com"
+    },
+    {
+      "slug": "predis",
+      "name": "Predis.ai",
+      "home": "https://predis.ai",
+      "model": "https://predis.ai/ai-models/seedance-2-5/",
+      "price": "https://predis.ai/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Predis.ai 为 2.5 提供文生广告视频和案例提示词，进入工具的链接会预选 2.5。",
+        "en": "Predis.ai provides a dedicated 2.5 tool and starter prompts that open its own app with the model selected."
+      },
+      "note": {
+        "zh": "支持有声扩展片段。",
+        "en": "The page demonstrates generating a continuous clip with sound."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "predis.ai"
+    },
+    {
+      "slug": "predis-ai",
+      "name": "Predis.ai",
+      "home": "https://predis.ai",
+      "model": "https://predis.ai/ai-models/seedance-2-5/",
+      "price": "https://predis.ai/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Predis.ai 提供标准版专属的模型入口和生成素材示例，可用于社媒或商品内容。",
+        "en": "Predis.ai provides a model-specific generator and sample clips for standard Seedance 2.5, including social and product content."
+      },
+      "note": {
+        "zh": "模型页与多模型库互相对应。创作套餐金额和每条任务用量分别核算。",
+        "en": "Its model-specific and multi-model pages agree. Subscription prices and per-request credits are separate inputs."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://predis.ai/ai-models/"
+      ],
+      "siteDomain": "predis.ai"
+    },
+    {
+      "slug": "promeai",
+      "name": "PromeAI",
+      "home": "https://www.promeai.pro/",
+      "model": "https://www.promeai.pro/",
+      "price": "https://www.promeai.pro/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "将设计项目的定稿图作为视频起点，再核对选的是哪条 2.5 会员权益。",
+        "en": "Carry an approved design frame into the video workspace and confirm the eligible 2.5 plan benefit."
+      },
+      "note": {
+        "zh": "官网视频模型区点名 2.5；其公司页标明运营方 Winroad Holdings Limited。",
+        "en": "The homepage lists 2.5 as a video tool, and the company page identifies Winroad Holdings Limited."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.promeai.pro/about"
+      ],
+      "siteDomain": "promeai.pro"
+    },
+    {
+      "slug": "qixiang",
+      "name": "奇想 AI",
+      "home": "https://www.qixiangai.com.cn/",
+      "model": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530050.PDF#page=12",
+      "price": "https://www.qixiangai.com.cn/index",
+      "kind": "web",
+      "region": "China",
+      "summary": {
+        "zh": "在平台的漫剧创作项目中，先核对订阅账户能调用的 2.5 档位。",
+        "en": "Check which 2.5 tier the account can select before scheduling shots in a drama project."
+      },
+      "note": {
+        "zh": "德才股份 2026 年半年报第 12 页披露，2026 年 7 月已完成 2.5 API 对接并在奇想 AI 上线完整功能。当前登录账号的套餐和扣费尚待公开材料核对。",
+        "en": "Page 12 of DeCai’s 2026 interim filing reports that the full 2.5 API integration went live on Qixiang in July. Current account pricing is not established by that filing."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530050.PDF#page=12"
+      ],
+      "siteDomain": "qixiangai.com.cn"
+    },
+    {
+      "slug": "recraft",
+      "name": "Recraft",
+      "home": "https://www.recraft.ai/",
+      "model": "https://www.recraft.ai/blog/seedance-2-5-in-recraft-studio",
+      "price": "https://www.recraft.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Recraft Studio 把 Seedance 2.5 的镜头生成与后续编辑放在同一创作环境。",
+        "en": "Recraft Studio includes Seedance 2.5 alongside its editing tools, with up to 30 seconds in one generation."
+      },
+      "note": {
+        "zh": "品牌设计稿转动态时，可用同一套输入检查跨镜头的配色和构图。",
+        "en": "When animating brand artwork, reuse the inputs and inspect color and composition across shots."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "recraft.ai"
+    },
+    {
+      "slug": "reelmate-cn",
+      "name": "万兴剧厂 · Wondershare ReelMate",
+      "home": "https://www.reelmate.cn/",
+      "model": "https://www.wondershare.cn/new/details/id/1211.html",
+      "price": "https://www.reelmate.cn/products/credits-rules.html",
+      "kind": "web",
+      "region": "China",
+      "summary": {
+        "zh": "将短剧团队的预算分为订阅积分和额外充值，再把平台逐镜报价换算成人民币。",
+        "en": "Budget team drama shoots by separating subscription credits from top-ups, then convert each shot’s editor quote to RMB."
+      },
+      "note": {
+        "zh": "万兴公告点名 2.5 1080p；基础充值规则与每个镜头的实际扣分应分别核对。",
+        "en": "Wondershare identifies the 1080p 2.5 route. Check base top-up terms separately from the per-shot quote."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "reelmate.cn"
+    },
+    {
+      "slug": "renderforest",
+      "name": "Renderforest",
+      "home": "https://www.renderforest.com/",
+      "model": "https://www.renderforest.com/seedance-2-5",
+      "price": "https://www.renderforest.com/subscription/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在编辑器里从提示词或参考素材生成带声镜头，再应用品牌工具和模板。",
+        "en": "Renderforest documents Seedance 2.5 generation with sound and integration with its editor, templates and brand kit."
+      },
+      "note": {
+        "zh": "可先按官方型号页检查参考素材与可选分辨率，再决定是否把后续模板编辑计入制作预算。",
+        "en": "Confirm reference inputs and resolution, then decide separately how to budget template-based post-production."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "renderforest.com"
+    },
+    {
+      "slug": "renoise",
+      "name": "Renoise AI",
+      "home": "https://renoise.ai",
+      "model": "https://renoise.ai/guides/ai-music-video",
+      "price": "https://renoise.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Renoise 的音乐视频制作指南列明 2.5，由模型负责生成视频镜头，音乐配合其他工具生成。",
+        "en": "Renoise lists 2.5 for video shots in a music-video workflow that uses separate audio tools."
+      },
+      "note": {
+        "zh": "其服务条款披露运营主体 YouWare HK Limited。",
+        "en": "Its terms identify YouWare HK Limited as the operator."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://renoise.ai/models/seedance-2-5"
+      ],
+      "siteDomain": "renoise.ai"
+    },
+    {
+      "slug": "replicate",
+      "name": "Replicate",
+      "home": "https://replicate.com",
+      "model": "https://replicate.com/bytedance/seedance-2.5",
+      "price": "https://replicate.com/bytedance/seedance-2.5",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "可用 predictions API 调用标有 Official 的 bytedance/seedance-2.5，支持音频和多模态参考。",
+        "en": "The predictions API exposes the Official bytedance/seedance-2.5 model with native audio and multimodal references."
+      },
+      "note": {
+        "zh": "价格需同时匹配输入模式和目标分辨率。",
+        "en": "Choose the matching input variant and target resolution in the pricing table."
+      },
+      "usd5": 1.156,
+      "basis": {
+        "zh": "无视频输入的 720p 档 $0.2312/秒 × 5。",
+        "en": "The 720p non_video_in rate is $0.2312 per output second × 5."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://replicate.com/bytedance/seedance-2.5",
+      "siteDomain": "replicate.com"
+    },
+    {
+      "slug": "revid",
+      "name": "Revid.ai",
+      "home": "https://www.revid.ai",
+      "model": "https://www.revid.ai/faq",
+      "price": "https://www.revid.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Revid 的官方 FAQ 将标准 2.5 列为其社交短视频制作所用的视频模型之一。",
+        "en": "Revid’s official FAQ names full 2.5 among the models used by its social video tool."
+      },
+      "note": {
+        "zh": "完整项目可能同时消耗旁白与其他素材额度。",
+        "en": "Narration and other assets can add to the cost of a full project."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.revid.ai/terms",
+        "https://www.revid.ai/ai-animation-better-than-disney",
+        "https://www.revid.ai/case-studies/ai-video-model-index",
+        "https://www.revid.ai/ai-video-models"
+      ],
+      "siteDomain": "revid.ai"
+    },
+    {
+      "slug": "runninghub",
+      "name": "RunningHub",
+      "home": "https://www.runninghub.ai",
+      "model": "https://pre.runninghub.ai/runninghub-api-doc-en/api-498749513",
+      "price": "https://www.runninghub.ai/third-party-fees",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "RunningHub 开放 API 提供标准 2.5 全模态端点，并将国内和全球路由分开列出。",
+        "en": "RunningHub’s open API lists multimodal standard 2.5, distinguishing domestic and global routes."
+      },
+      "note": {
+        "zh": "按所选端点核对 token 计费和素材数量；工作流示例与开放 API 分开。",
+        "en": "Check token billing and asset limits for the selected endpoint. The open API is distinct from community workflows."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.runninghub.ai/call-api/search-api/standard-model"
+      ],
+      "siteDomain": "runninghub.ai"
+    },
+    {
+      "slug": "runware",
+      "name": "Runware",
+      "home": "https://runware.ai",
+      "model": "https://runware.ai/docs/models/bytedance-seedance-2-5",
+      "price": "https://runware.ai/docs/models/bytedance-seedance-2-5",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Runware 统一 API 的标准 Seedance 2.5 接口包括文生、首尾帧和参考生成请求示例。",
+        "en": "Runware documents standard Seedance 2.5 with API recipes for text prompts, reference inputs, and first/last frames."
+      },
+      "note": {
+        "zh": "可在请求中设置 includeCost，让响应返回任务成本。",
+        "en": "Set includeCost in the request to return the task’s USD cost in the response."
+      },
+      "usd5": 1.165,
+      "basis": {
+        "zh": "模型文档的 720p 文本/图片单价约 $0.233/秒 × 5。",
+        "en": "The model reference gives about $0.233 per second for 720p text/image generation × 5."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://runware.ai/models/bytedance-seedance-2-5",
+      "siteDomain": "runware.ai"
+    },
+    {
+      "slug": "runway",
+      "name": "Runway",
+      "home": "https://runway.com/",
+      "model": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5",
+      "price": "https://runway.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Runway 支持生成、编辑和延长。720p 输出每秒 30 积分，若有参考视频，再按每秒输入 15 积分计算。",
+        "en": "Runway documents generation, editing and extension, with 30 credits per output second at 720p plus 15 per input-video second."
+      },
+      "note": {
+        "zh": "使用 5 秒输入再生成 5 秒，在这套公式中是 225 积分。开发者 API 有独立的支付与费率入口。",
+        "en": "Five seconds in plus five out costs 225 web credits at 720p under this formula. Developer API billing has its own entry."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "runway.com"
+    },
+    {
+      "slug": "runway-api",
+      "name": "Runway Developer API",
+      "home": "https://dev.runwayml.com",
+      "model": "https://dev.runwayml.com/learn/seedance-2-5-api",
+      "price": "https://docs.dev.runwayml.com/guides/pricing/",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Runway 开发者 API 在文生、图生和视频参考端点中接受模型 ID seedance2_5。",
+        "en": "Runway’s developer API accepts seedance2_5 on text-to-video, image-to-video and video-to-video endpoints."
+      },
+      "note": {
+        "zh": "参考视频另按时长收费。开发者积分与创作端套餐分别计价。",
+        "en": "Reference video adds a duration-based charge. Developer credits are distinct from creator subscriptions."
+      },
+      "usd5": 1.5,
+      "basis": {
+        "zh": "720p 输出每秒 30 积分，5 秒 150 积分，每积分 $0.01；单次最低 80 积分。",
+        "en": "30 credits per 720p output second × 5 × $0.01; the 80-credit minimum does not bind."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://dev.runway.com/endpoints/image_to_video?modelId=seedance2_5",
+      "siteDomain": "runwayml.com"
+    },
+    {
+      "slug": "samsar",
+      "name": "Samsar",
+      "home": "https://samsar.one",
+      "model": "https://docs.samsar.one/models/",
+      "price": "https://docs.samsar.one/pricing/",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "Samsar 开源创意工作流的能力表将 SEEDANCE2.5I2V 标为标准 2.5 图生视频，并披露托管 worker 上游。",
+        "en": "Samsar’s open-source workflow model matrix names SEEDANCE2.5I2V for standard image-to-video and identifies the hosted worker’s upstream."
+      },
+      "note": {
+        "zh": "可用适配器取决于部署，文档指向 GenBlaze/GMI Cloud 或 fal；没有把上游重复计为另一托管模型。",
+        "en": "Adapter availability is deployment-specific. The matrix identifies GenBlaze/GMI Cloud or fal; this entry is a workflow integration."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://docs.samsar.one/external-requests/"
+      ],
+      "siteDomain": "samsar.one"
+    },
+    {
+      "slug": "scenario",
+      "name": "Scenario",
+      "home": "https://www.scenario.com/",
+      "model": "https://help.scenario.com/articles/1651934064-seedance-2-5-the-essentials",
+      "price": "https://www.scenario.com/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "模型文档公布参考图、视频、音频的限制，以及标准、Flash、Draft 各自的能力和 CU 用量示例。",
+        "en": "The model guide details reference constraints, generation modes, and compute-unit examples for standard, Flash and Draft."
+      },
+      "note": {
+        "zh": "文档说明开关音频不改变示例费率，参考视频会增加用量；定稿 Draft 单独扣费。",
+        "en": "Audio toggling does not change the documented example cost. Video input and draft finalization affect the bill."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "scenario.com"
+    },
+    {
+      "slug": "sceneform",
+      "name": "Sceneform",
+      "home": "https://sceneform.ai/",
+      "model": "https://sceneform.ai/changelog/seedance-2-5",
+      "price": "https://sceneform.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Sceneform 的产品日志宣布 2.5 成为文本起步的默认生成模型，并提供图生视频和参考生成。",
+        "en": "Sceneform’s changelog makes 2.5 the default for prompt-led jobs and documents image and reference generation."
+      },
+      "note": {
+        "zh": "旧项目可能仍在用 2.0。比较任务时记录实际选择的版本及输入类型。",
+        "en": "Record the selected model on existing projects, since 2.0 remains an option."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "sceneform.ai"
+    },
+    {
+      "slug": "sdz365",
+      "name": "深度智像",
+      "home": "https://www.sdz365.com/",
+      "model": "https://www.sdz365.com/",
+      "price": "https://www.sdz365.com/pricing",
+      "kind": "web",
+      "region": "China",
+      "summary": {
+        "zh": "从工作台选择标为 Seedance 2.5 的图生工作流，分开登记底图和镜头规格。",
+        "en": "Open the named 2.5 image-to-video workflow and keep the input still separate from the camera directions."
+      },
+      "note": {
+        "zh": "官网同时列出独立的标准版图生模板和 Flash 公告，页脚公布上海峻迹智能科技有限公司及备案编号。",
+        "en": "The catalogue lists a standard image-to-video template alongside the distinct Flash announcement and identifies the Shanghai operator."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.sdz365.com/legal/user-agreement"
+      ],
+      "siteDomain": "sdz365.com"
+    },
+    {
+      "slug": "seaart",
+      "name": "SeaArt AI",
+      "home": "https://www.seaart.ai",
+      "model": "https://www.seaart.ai/ai-tools/seedance/",
+      "price": "https://www.seaart.ai/ai-tools/seedance/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "SeaArt 官方创作页面将 2.5 标为已推出，并说明文生、图生和首尾帧模式。",
+        "en": "SeaArt’s creation page identifies 2.5 as available for text, image and start/end frame control."
+      },
+      "note": {
+        "zh": "公开页面用于证明可用性，未列出可换算为美元的对应费率。",
+        "en": "The referenced page establishes access; a matching USD tariff was not verified."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.seaart.ai/ja/features/free-ai-video-generator",
+        "https://www.seaart.ai/ai-tools/seedance"
+      ],
+      "siteDomain": "seaart.ai"
+    },
+    {
+      "slug": "seadanse",
+      "name": "SeaDanse",
+      "home": "https://seadanse.com/",
+      "model": "https://seadanse.com/video-tools/blender-to-seedance-2-5",
+      "price": "https://seadanse.com/pricing",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "SeaDanse 的 Blender 插件工作流从三维场景导出白模参考，官网给出了相应 2.5 成片。",
+        "en": "SeaDanse documents a Blender-to-2.5 workflow based on a clay reference render and a matching finished shot."
+      },
+      "note": {
+        "zh": "插件导出和上游视频生成分开计量。下载前可核对网站公示的文件版本与校验信息。",
+        "en": "Distinguish reference rendering from the later model charge. The download page identifies the add-on version and checksum."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://seadanse.com/about",
+        "https://seadanse.com/privacy"
+      ],
+      "siteDomain": "seadanse.com"
+    },
+    {
+      "slug": "segmind",
+      "name": "Segmind",
+      "home": "https://www.segmind.com",
+      "model": "https://www.segmind.com/models/seedance-2.5",
+      "price": "https://www.segmind.com/models/seedance-2.5/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "标准模型页面及 API 接受提示词、首帧和参考素材。",
+        "en": "The standard model page and API accept text, a first frame, and reference assets."
+      },
+      "note": {
+        "zh": "定价文档逐项列出画幅和有无视频输入的差异，超分端点有自己的计费表。",
+        "en": "The rate card itemizes aspect ratio and input type. The upscaled endpoint has separate pricing."
+      },
+      "usd5": 1.23,
+      "basis": {
+        "zh": "当前价目页的精确 16:9、720p、5 秒文/图生示例为 $1.23，已含额外一帧。",
+        "en": "The current worked 5 s, 720p, 16:9 text/image example is $1.23, including the extra billed frame."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://www.segmind.com/models/seedance-2.5",
+      "siteDomain": "segmind.com"
+    },
+    {
+      "slug": "sensetime-seko",
+      "name": "商汤 Seko · SenseTime",
+      "home": "https://seko.sensetime.com/",
+      "model": "https://seko.sensetime.com/explore",
+      "price": null,
+      "kind": "web",
+      "region": "China",
+      "summary": {
+        "zh": "在探索页打开 Seedance2.5 视频生成入口，把需要保持一致的角色和分镜留在同一制作项目。",
+        "en": "Use the Seedance2.5 entry on Explore and keep recurring characters and shot revisions in the same Seko production."
+      },
+      "note": {
+        "zh": "官网探索页的工具卡明确列出 Seedance2.5 视频生成。当前目录未收录同规格、同地区可核对的单条费用。",
+        "en": "The official Explore tool card identifies Seedance2.5 video generation. A comparable per-clip regular price is pending verification."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "sensetime.com"
+    },
+    {
+      "slug": "shotstack",
+      "name": "Shotstack",
+      "home": "https://shotstack.io",
+      "model": "https://shotstack.io/docs/guide/generating-assets/ai-video-generation/",
+      "price": "https://shotstack.io/pricing/",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Shotstack 的视频生成 API 分开列出 seedance-2.5-text-to-video 和 seedance-2.5-image-to-video。",
+        "en": "Shotstack documents separate seedance-2.5-text-to-video and seedance-2.5-image-to-video models."
+      },
+      "note": {
+        "zh": "生成素材与后续编辑或渲染另行核算；可以先请求报价。",
+        "en": "Asset generation and subsequent editing/rendering are separate charges. A quote endpoint is available."
+      },
+      "usd5": 2.96,
+      "basis": {
+        "zh": "官方价页示例：720p、5 秒的 Seedance 2.5 为 14.8 积分，折合 $2.96。",
+        "en": "Shotstack’s published 5 s, 720p generation example is 14.8 credits, or $2.96."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://shotstack.io/learn/how-to-use-seedance-2-5/"
+      ],
+      "siteDomain": "shotstack.io"
+    },
+    {
+      "slug": "shuut",
+      "name": "shuut",
+      "home": "https://shuut.ai",
+      "model": "https://shuut.ai/en/models/seedance-2-5",
+      "price": "https://shuut.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "shuut 公布自身制作的镜头、运行时长和 2.5 价格，网页视频工具可切换标准与 Flash。",
+        "en": "shuut publishes its own samples, timings and model rates and distinguishes full 2.5 from Flash in the video tool."
+      },
+      "note": {
+        "zh": "服务条款列明由 Doers US, Inc. 运营。",
+        "en": "The terms identify Doers US, Inc. as operator."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://shuut.ai/legal/terms?lang=en"
+      ],
+      "siteDomain": "shuut.ai"
+    },
+    {
+      "slug": "sigmachat",
+      "name": "SigmaChat",
+      "home": "https://sigma-chat.ru/",
+      "model": "https://sigma-chat.ru/",
+      "price": null,
+      "kind": "web",
+      "region": "Russia",
+      "summary": {
+        "zh": "SigmaChat 的公开服务清单给出 2.5 的卢布计价条目。",
+        "en": "SigmaChat’s public catalog contains a ruble-priced 2.5 video item."
+      },
+      "note": {
+        "zh": "按次价格缺少相同输出长度或分辨率时，保留原产品依据。",
+        "en": "An item price needs a matching resolution and duration before it can enter the standard five-second comparison."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://sigma-chat.ru/privacy-policy"
+      ],
+      "siteDomain": "sigma-chat.ru"
+    },
+    {
+      "slug": "simplified",
+      "name": "Simplified",
+      "home": "https://simplified.com",
+      "model": "https://docs.simplified.com/api-reference/platform/ai-generation/generate-video",
+      "price": "https://simplified.com/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Simplified 开发者文档在注册引擎表明确将 BSD25 对应到 Seedance 2.5，支持文本、图像和视频输入。",
+        "en": "Simplified’s developer API lists BSD25 as its Seedance 2.5 engine for text, image and video workflows."
+      },
+      "note": {
+        "zh": "SDK 调用方需要选择正确的 engine；BSD2 是另一个版本。",
+        "en": "Select engine BSD25 in the request. BSD2 is a different model version."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://docs.simplified.com/api-reference/get-started/introduction"
+      ],
+      "siteDomain": "simplified.com"
+    },
+    {
+      "slug": "somio",
+      "name": "Somio",
+      "home": "https://somio.ai/",
+      "model": "https://somio.ai/whats-new/",
+      "price": null,
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Somio 在短音乐视频工具的更新记录中明确列出 2.5 和 2.0。",
+        "en": "Somio names both 2.5 and 2.0 in the release history for its short music-video generator."
+      },
+      "note": {
+        "zh": "在试算前确定版本，同时保留账号用量历史和这次创作的镜头数。",
+        "en": "Match the release variant to the account usage history and the number of shots generated."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://somio.ai/about/",
+        "https://somio.ai/terms/"
+      ],
+      "siteDomain": "somio.ai"
+    },
+    {
+      "slug": "souz",
+      "name": "SOUZ AI",
+      "home": "https://souz.ai/",
+      "model": "https://souz.ai/models/seedance-2.5",
+      "price": "https://souz.ai/pricing",
+      "kind": "api",
+      "region": "Russia",
+      "summary": {
+        "zh": "SOUZ 的 2.5 产品页提供 API 请求示例和使用相同参数的网页 Playground。",
+        "en": "SOUZ offers a 2.5 API request example and an authenticated playground using the same parameters."
+      },
+      "note": {
+        "zh": "官网说明普通任务会显示预设价、带参考视频显示每秒费率。实际任务所在地区与币种应保留。",
+        "en": "The playground distinguishes preset quotes and reference-video rates. Retain the billed currency and region."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "souz.ai"
+    },
+    {
+      "slug": "storydirector",
+      "name": "StoryDirector",
+      "home": "https://storydirector.ai",
+      "model": "https://storydirector.ai/engine/releases",
+      "price": "https://storydirector.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "StoryDirector 的引擎发布说明支持在 Seedance 2.5 与 Wan 3.0 之间选模型，比较镜头并在编辑器完成剪辑。",
+        "en": "StoryDirector’s release notes describe selecting 2.5 or Wan 3.0, comparing takes, and editing them on a timeline."
+      },
+      "note": {
+        "zh": "供应商为 SMADA WORKS LLC，当前引擎发布记录是模型证据。",
+        "en": "The service identifies SMADA WORKS LLC as operator; the first-party engine release documents the model."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://storydirector.ai/terms"
+      ],
+      "siteDomain": "storydirector.ai"
+    },
+    {
+      "slug": "study24",
+      "name": "Study AI",
+      "home": "https://studyai.ru/",
+      "model": "https://study24.ai/",
+      "price": null,
+      "kind": "web",
+      "region": "Russia",
+      "summary": {
+        "zh": "StudyAI 的产品首页将 Seedance 2.5 列为视频生成入口，也单独列有 Lite 版。",
+        "en": "StudyAI highlights a Seedance 2.5 video entry and also lists a distinct Lite variant."
+      },
+      "note": {
+        "zh": "核对完整型号，记录账户所选套餐的积分换算，避免把 Lite 用量套到标准版。",
+        "en": "Record the complete variant before converting local plan credits for a clip."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "studyai.ru"
+    },
+    {
+      "slug": "sume",
+      "name": "Sume",
+      "home": "https://www.sume.com/",
+      "model": "https://www.sume.com/fr-fr/models/bytedance/seedance-2.5",
+      "price": "https://www.sume.com/fr-fr/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "从官网已预选模型的工作区开始，比较同一参考图在不同镜头提示下的表现。",
+        "en": "Start from the preselected studio and compare two shot directions using the same image."
+      },
+      "note": {
+        "zh": "Sume 的模型说明及画布入口均标注 2.5，可从首页打开文生或图生流程。",
+        "en": "Sume links its named 2.5 page to a studio supporting both text and image input."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.sume.com/videos?model=seedance-2.5"
+      ],
+      "siteDomain": "sume.com"
+    },
+    {
+      "slug": "sunra",
+      "name": "Sunra",
+      "home": "https://sunra.ai/",
+      "model": "https://sunra.ai/seedance/2.5",
+      "price": "https://sunra.ai/seedance/2.5",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Sunra 同页提供标准版视频生成器、计费说明，以及 API 和 MCP 接入路径。",
+        "en": "Sunra’s 2.5 catalog page provides a generator, pricing and links for API and MCP access."
+      },
+      "note": {
+        "zh": "模型页的参考模式和普通输出应匹配各自费率，保存生成设置以便核对。",
+        "en": "Match the reference mode or ordinary-output rate to the saved generation configuration."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "sunra.ai"
+    },
+    {
+      "slug": "synthesia",
+      "name": "Synthesia",
+      "home": "https://www.synthesia.io",
+      "model": "https://help.synthesia.io/en/articles/14050662-how-do-i-use-the-ai-playground-in-synthesia",
+      "price": "https://www.synthesia.io/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Synthesia 帮助文档指导用户在 AI Playground 的视频模型列表中选择 2.5，再选择画幅和分辨率。",
+        "en": "Synthesia documents picking 2.5 in the AI Playground, followed by aspect ratio and resolution."
+      },
+      "note": {
+        "zh": "Playground 片段费用应与常规数字人视频分钟数分开。",
+        "en": "The Playground clip should be costed independently of avatar video minutes."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.synthesia.io/legal/subprocessors",
+        "https://help.synthesia.io/en/articles/11793992-how-can-i-generate-custom-video-and-image-assets-in-synthesia"
+      ],
+      "siteDomain": "synthesia.io"
+    },
+    {
+      "slug": "syntx",
+      "name": "SYNTX",
+      "home": "https://syntx.ai/",
+      "model": "https://syntx.ai/models/seedance",
+      "price": "https://syntx.ai/models/seedance",
+      "kind": "web",
+      "region": "Russia",
+      "summary": {
+        "zh": "SYNTX 的产品页将 2.5 和 2.0 的时长、参考素材上限分列，提供多模型生成入口。",
+        "en": "SYNTX’s product page distinguishes the 2.5 and 2.0 duration and reference limits in its generator."
+      },
+      "note": {
+        "zh": "订阅采用自己的额度单位；比较本地价格时按该账户的额度规则换算。",
+        "en": "Apply the account’s own token allowance and local price to a matching shot."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://syntx.ai/privacy-policy"
+      ],
+      "siteDomain": "syntx.ai"
+    },
+    {
+      "slug": "tagshop",
+      "name": "Tagshop",
+      "home": "https://tagshop.ai",
+      "model": "https://help.tagshop.ai/en/articles/16162162-how-to-generate-an-ai-ugc-video-with-seedance-2-5",
+      "price": "https://tagshop.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Tagshop 的帮助中心给出用 2.5 制作 UGC 广告的操作步骤，并说明素材库和发布流程。",
+        "en": "Tagshop’s help center walks through producing a UGC ad with the model and saving the resulting asset."
+      },
+      "note": {
+        "zh": "面向广告创意；确认所选输出时长再核算。",
+        "en": "The documented workflow is for ad creatives. Check the selected output length before costing."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://tagshop.ai/ai-models/seedance-2-5"
+      ],
+      "siteDomain": "tagshop.ai"
+    },
+    {
+      "slug": "tapemoon",
+      "name": "Tapemoon",
+      "home": "https://tapemoon.com/",
+      "model": "https://tapemoon.com/",
+      "price": null,
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Tapemoon 的音乐视频流程允许每次渲染时在标准 2.5、2.0 Mini 和其他型号间选择。",
+        "en": "Tapemoon lets artists choose standard 2.5 or alternative models on each music-video render."
+      },
+      "note": {
+        "zh": "一个音乐视频可能包含多次渲染；计算整首歌的镜头预算时保留每次作业。",
+        "en": "Track each render when budgeting a sequence cut to a complete song."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "tapemoon.com"
+    },
+    {
+      "slug": "tencent-cloud-agent",
+      "name": "Tencent Cloud Agent Development Platform",
+      "home": "https://cloud.tencent.com",
+      "model": "https://cloud.tencent.com/document/product/1759/127343",
+      "price": "https://cloud.tencent.com/document/product/1759/127343",
+      "kind": "integration",
+      "region": "China",
+      "summary": {
+        "zh": "腾讯云智能体开发平台在 VS 视频生成工具的套餐资源抵扣表中列出 Seedance 2.5 的无视频输入与参考视频档。",
+        "en": "Tencent Cloud’s agent-development platform lists standard Seedance 2.5 in the VS video tool’s subscription-resource schedule, including video-reference tiers."
+      },
+      "note": {
+        "zh": "通过该工具扣除平台 PU；普通 TokenHub 模型目录是另一个产品，不据此认定两个服务均可调用。",
+        "en": "The agent tool consumes platform units. This does not establish standard-model availability through the separate TokenHub product."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://cloud.tencent.com/document/product/1759"
+      ],
+      "siteDomain": "tencent.com"
+    },
+    {
+      "slug": "together-ai",
+      "name": "Together AI",
+      "home": "https://www.together.ai",
+      "model": "https://www.together.ai/models/seedance-2-5",
+      "price": "https://www.together.ai/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Together 的视频模型目录将标准 2.5 独立列项，并提供自家平台生成的示例。",
+        "en": "Together lists standard Seedance 2.5 as a video model and publishes an example generated on its platform."
+      },
+      "note": {
+        "zh": "模型页提供试用和文档入口；首页所示每条价格缺少本榜指定画幅和时长。",
+        "en": "The model card links to the playground and documentation. Its headline per-video price does not identify the benchmark dimensions and duration."
+      },
+      "playground": "https://api.together.ai/playground/ByteDance/Seedance-2.5",
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.together.ai/models"
+      ],
+      "siteDomain": "together.ai"
+    },
+    {
+      "slug": "tontria",
+      "name": "TONTRIA Motion Studio",
+      "home": "https://tontria.com",
+      "model": "https://motionstudio.tontria.com/",
+      "price": "https://motionstudio.tontria.com/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "TONTRIA Motion Studio 将 2.5 作为音乐影像制作用的视频模型，支持导出剪辑工程。",
+        "en": "TONTRIA Motion Studio lists 2.5 for music visuals and offers editing-project exports."
+      },
+      "note": {
+        "zh": "运营方条款来自 TONTRIA 的同一制作工具体系。",
+        "en": "The TONTRIA terms identify the operator of the associated production tools."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://clips.tontria.com/terms/",
+        "https://motionstudio.tontria.com/seedance-2-5/"
+      ],
+      "siteDomain": "tontria.com"
+    },
+    {
+      "slug": "topview",
+      "name": "Topview",
+      "home": "https://www.topview.ai/",
+      "model": "https://www.topview.ai/seedance-2-5-vs-wan-3",
+      "price": "https://www.topview.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Topview 在广告视频工具的型号说明和价目表中都区分 Seedance 2.5；720p 无视频输入按每四秒六积分列示。",
+        "en": "Topview identifies 2.5 both in its ad-video model guide and in its pricing table, which quotes six credits per four 720p output seconds without video input."
+      },
+      "note": {
+        "zh": "核对所选档位、月付或年付承诺，以及生成模型折扣是否适用于该账期。",
+        "en": "Match the tier, billing commitment and any model-specific rate to the same billing term."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.topview.ai/seedance-2-5",
+        "https://topview.ai/pricing",
+        "https://platform.topview.ai/docs/models/bytedance/seedance-2.5",
+        "https://platform.topview.ai/models/bytedance/seedance-2.5/text-to-video"
+      ],
+      "playground": "https://platform.topview.ai/models/bytedance/seedance-2.5/text-to-video",
+      "siteDomain": "topview.ai"
+    },
+    {
+      "slug": "trenz",
+      "name": "Trenz",
+      "home": "https://www.trenz.ai",
+      "model": "https://www.trenz.ai/ai-product-video-generator",
+      "price": "https://www.trenz.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Trenz 的 Creative Director 可读取商品和营销角度，为 TikTok Shop 制作脚本，再选标准 2.5 生成商品广告视频。",
+        "en": "Trenz describes generating a product script and rendering ads with 2.5 in its Creative Director."
+      },
+      "note": {
+        "zh": "广告各镜头可能使用不同模型，需核实任务级设置。",
+        "en": "Confirm the per-shot model when a campaign uses multiple generators."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.trenz.ai/terms"
+      ],
+      "siteDomain": "trenz.ai"
+    },
+    {
+      "slug": "vadoo",
+      "name": "Vadoo AI",
+      "home": "https://www.vadoo.tv",
+      "model": "https://www.vadoo.tv/",
+      "price": "https://www.vadoo.tv/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Vadoo AI 在官网列出 2.5 的试用入口，链接到带模型选择参数的视频创作界面。",
+        "en": "Vadoo AI links its full 2.5 early-access announcement to its online video composer."
+      },
+      "note": {
+        "zh": "早期访问可能取决于账户资格。",
+        "en": "Early access may depend on account eligibility."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://ai.vadoo.tv/ai-video?model=seedance_2_5"
+      ],
+      "siteDomain": "vadoo.tv"
+    },
+    {
+      "slug": "veed",
+      "name": "VEED",
+      "home": "https://www.veed.io/",
+      "model": "https://www.veed.io/tools/ai-video/seedance",
+      "price": "https://www.veed.io/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "官网说明付费方案可在视频编辑器里使用 Seedance 2.5 文生视频和图生视频。",
+        "en": "VEED offers Seedance 2.5 text- and image-to-video generation within its paid video editing workflow."
+      },
+      "note": {
+        "zh": "确认付费账户实际可选 2.5，再用同一段素材比较从生成到最终剪辑的流程。",
+        "en": "Confirm version 2.5 in the paid account’s model picker before evaluating the editing workflow."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "veed.io"
+    },
+    {
+      "slug": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway",
+      "home": "https://vercel.com/ai-gateway",
+      "model": "https://vercel.com/ai-gateway/models/bytedance/seedance-2.5",
+      "price": "https://vercel.com/ai-gateway/models/bytedance/seedance-2.5",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "在 AI Gateway 选择 bytedance/seedance-2.5，可用 Vercel AI SDK 发起生成并轮询。",
+        "en": "Vercel AI Gateway exposes bytedance/seedance-2.5 through the AI SDK and handles routing and polling."
+      },
+      "note": {
+        "zh": "按模型页面列出的上游供应商及其计费维度核算。",
+        "en": "Read the selected provider and billing dimensions on the gateway’s model page."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://vercel.com/ai-gateway/models/bytedance/seedance-2.5#playground",
+      "siteDomain": "vercel.com"
+    },
+    {
+      "slug": "videogen",
+      "name": "VideoGen",
+      "home": "https://videogen.io",
+      "model": "https://videogen.io/blog/how-to-use-seedance-2-5",
+      "price": "https://videogen.io/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "VideoGen 在官方指南中记录了将 2.5 用于文生、图生、分镜和视频旁白工程的流程。",
+        "en": "VideoGen documents using 2.5 for prompt-to-video and storyboard shots within its production workspace."
+      },
+      "note": {
+        "zh": "供应方指南包含参考素材与时长要求。",
+        "en": "The host guide describes the reference and duration conditions."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://videogen.io/terms-of-service"
+      ],
+      "siteDomain": "videogen.io"
+    },
+    {
+      "slug": "viggle",
+      "name": "Viggle",
+      "home": "https://viggle.ai/",
+      "model": "https://viggle.ai/models/seedance-2-5",
+      "price": "https://viggle.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在桌面网页 Video 中用文本、首尾帧或参考素材生成 4–30 秒镜头；官网列出 Pro Plus 与 Max 的准入条件。",
+        "en": "The desktop Video page accepts prompts, frames or references for 4–30 second shots. The provider names Pro Plus and Max as eligible plans."
+      },
+      "note": {
+        "zh": "官网注明本入口用于新生成，最高 1080p；手机浏览器和其他功能的可选型号可能不同。",
+        "en": "The published workflow creates new clips up to 1080p. The mobile browser and other tools offer different model menus."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "viggle.ai"
+    },
+    {
+      "slug": "visionstory",
+      "name": "VisionStory",
+      "home": "https://www.visionstory.ai/",
+      "model": "https://www.visionstory.ai/models/seedance",
+      "price": "https://www.visionstory.ai/models/seedance",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在数字人内容中需要环境镜头时，另开同站的 2.5 生成器准备补画面。",
+        "en": "Generate an environmental cutaway in its 2.5 tool to complement a talking-video segment."
+      },
+      "note": {
+        "zh": "品牌的独立模型页直接提供 2.5 视频生成功能。",
+        "en": "Its dedicated model page offers a 2.5 generation workflow within the brand’s video suite."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.visionstory.ai/es-es/models/seedance",
+        "https://developers.visionstory.ai/guides/ai-video"
+      ],
+      "siteDomain": "visionstory.ai"
+    },
+    {
+      "slug": "vizard",
+      "name": "Vizard Agent",
+      "home": "https://vizard.ai",
+      "model": "https://agent.vizard.ai/api",
+      "price": "https://agent.vizard.ai/pricing",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "Vizard Agent 明确支持在 ai-film 与 ai-short-drama 工程中传 videoModel=seedance-2.5。",
+        "en": "Vizard Agent explicitly accepts videoModel=seedance-2.5 in ai-film and ai-short-drama projects."
+      },
+      "note": {
+        "zh": "其方案说明将 Seedance 2.5 列为付费档能力；完整影片或短剧项目不同于固定单条原始渲染。",
+        "en": "Its plan comparison gates 2.5 on a paid tier; a film or drama project and one standalone render have different scopes."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "vizard.ai"
+    },
+    {
+      "slug": "vmake",
+      "name": "Vmake",
+      "home": "https://vmake.ai",
+      "model": "https://vmake.ai/workspace",
+      "price": "https://vmake.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Vmake 工作台的视频生成功能公开显示 2.5 模型，面向产品和社交视频。",
+        "en": "The Vmake workspace names 2.5 in its video generator for product and social content."
+      },
+      "note": {
+        "zh": "工作台模型与开发者接口账单分开看。",
+        "en": "Use the workspace price when comparing subscriptions; the developer API has its own billing."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "vmake.ai"
+    },
+    {
+      "slug": "volcengine",
+      "name": "Volcengine Ark (火山方舟)",
+      "home": "https://www.volcengine.com/product/ark",
+      "model": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+      "price": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh&redirect=1",
+      "kind": "api",
+      "region": "China",
+      "summary": {
+        "zh": "字节跳动中国大陆官方 API，以人民币结算，标准版模型 ID 为 doubao-seedance-2-5-260628。",
+        "en": "ByteDance’s mainland China API bills in RMB and lists doubao-seedance-2-5-260628 as the standard model."
+      },
+      "note": {
+        "zh": "价格表分别列出标准版和 flash。标准版无视频输入、16:9、720p、5 秒约 ¥7.56。",
+        "en": "Ark lists standard and Flash separately. Its standard 720p, 16:9 example is ¥7.56 for 5 seconds without video input."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://console.volcengine.com/ark/region%3Acn-beijing/experience/vision?modelId=doubao-seedance-2-5-260628&tab=GenVideo",
+      "siteDomain": "volcengine.com"
+    },
+    {
+      "slug": "voyager",
+      "name": "Voyager",
+      "home": "https://voyager.so",
+      "model": "https://voyager.so/resources/models/seedance-2-5",
+      "price": "https://voyager.so/pricing",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "Voyager 的 Playground 视频页列出 Seedance 2.5；该平台公开用 fal 费率估算其模型样例。",
+        "en": "Voyager’s playground lists standard Seedance 2.5 for video. Its model guide discloses fal’s rate as the basis for a sample estimate."
+      },
+      "note": {
+        "zh": "条款明示服务提供方为 Nullframe, Inc.。上游估价和 Voyager 账户实扣应分别核对。",
+        "en": "Its terms name Nullframe, Inc. as the operator. An upstream estimate and a Voyager account charge are distinct."
+      },
+      "playground": "https://voyager.so/playground",
+      "checked": "2026-11-29",
+      "also": [
+        "https://voyager.so/terms"
+      ],
+      "siteDomain": "voyager.so"
+    },
+    {
+      "slug": "vrew",
+      "name": "Vrew",
+      "home": "https://vrew.ai/",
+      "model": "https://docs.channel.io/vrew-jp/ja/articles/お知らせAIビデオモデルのご紹介-5d26007e",
+      "price": "https://vrew.ai/en/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "在 Vrew 的字幕编辑流程中，为需要补画面的段落单独选择 2.5。",
+        "en": "Select 2.5 for the inserts that need fresh footage in a caption-driven Vrew edit."
+      },
+      "note": {
+        "zh": "Vrew 指南逐模型说明可选生成方式、时长与参考素材；查看当前版本的模型菜单。",
+        "en": "Vrew’s guide lists 2.5 in its video tools and distinguishes the input modes and lengths by model."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://vrew.ai/en/"
+      ],
+      "siteDomain": "vrew.ai"
+    },
+    {
+      "slug": "wavespeed",
+      "name": "WaveSpeedAI",
+      "home": "https://wavespeed.ai",
+      "model": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
+      "price": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "标准文生视频 REST 端点列出各分辨率及片长对应的报价。",
+        "en": "The standard text-to-video REST endpoint publishes a resolution-by-duration price table."
+      },
+      "note": {
+        "zh": "选择常规文生端点和 720p；Turbo 与其他端点分别定价。",
+        "en": "Choose standard text-to-video at 720p. The Turbo option has a separate rate card."
+      },
+      "usd5": 1.8,
+      "basis": {
+        "zh": "常规标准文生端点的标价为每秒 $0.36，五秒 $1.80。",
+        "en": "Standard text-to-video list rate: $0.36 per output second, or $1.80 for five seconds."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "playground": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
+      "siteDomain": "wavespeed.ai"
+    },
+    {
+      "slug": "weshop",
+      "name": "WeShop AI",
+      "home": "https://weshop.ai/",
+      "model": "https://www.weshop.ai/models/seedance-2-5",
+      "price": null,
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "WeShop 演示把商品图和参考视频组合起来，复用既有视频的镜头运动及剪辑节奏。",
+        "en": "WeShop demonstrates using a product image and an existing clip to guide motion and edit rhythm in a new shot."
+      },
+      "note": {
+        "zh": "将参考视频时长记入报价条件，有视频参考的结果单独比较。",
+        "en": "Include the length of the video reference in any saved quote."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "weshop.ai"
+    },
+    {
+      "slug": "wireflow",
+      "name": "Wireflow",
+      "home": "https://www.wireflow.ai",
+      "model": "https://api.wireflow.ai/docs/nodes/video--seedance_2_5",
+      "price": "https://api.wireflow.ai/docs/credits-and-billing",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "Wireflow 的 video:seedance_2_5 工作流节点可通过已保存工作流的运行 API 执行。",
+        "en": "Wireflow’s video:seedance_2_5 node can be executed through its saved-workflow run API."
+      },
+      "note": {
+        "zh": "媒体模型作为工作流中的一个步骤；条款列明运营方为 CREATIVE AI HOLDING PTY LTD。",
+        "en": "The model is one step in a workflow. The terms identify CREATIVE AI HOLDING PTY LTD as the operator."
+      },
+      "playground": "https://api.wireflow.ai/models/seedance-2-5",
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.wireflow.ai/terms"
+      ],
+      "siteDomain": "wireflow.ai"
+    },
+    {
+      "slug": "wondercraft",
+      "name": "Wondercraft",
+      "home": "https://www.wondercraft.ai",
+      "model": "https://www.wondercraft.ai/ai-models/bytedance-seedance-2-5",
+      "price": "https://www.wondercraft.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Wondercraft 在自己的多媒体制作环境中提供 2.5，支持带声镜头与口播素材。",
+        "en": "Wondercraft offers 2.5 in its media production environment for video with native audio."
+      },
+      "note": {
+        "zh": "模型页可核验平台与开发商身份。",
+        "en": "Its model page identifies Wondercraft as the host and ByteDance as the model maker."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "wondercraft.ai"
+    },
+    {
+      "slug": "youart",
+      "name": "YouArt",
+      "home": "https://youart.ai",
+      "model": "https://youart.ai/release_log",
+      "price": "https://youart.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "YouArt 发布日志确认已推出标准 2.5 的 Extend 功能，可增加前置或后置片段。",
+        "en": "YouArt’s release log documents extending 2.5 videos by prepending or appending a generated segment."
+      },
+      "note": {
+        "zh": "这条证据直接覆盖视频延长，不能据此外推文生成本。",
+        "en": "This evidence covers video extension. Check a separate quote for text-to-video."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://youart.ai/terms-of-service"
+      ],
+      "siteDomain": "youart.ai"
+    },
+    {
+      "slug": "youcam-muse",
+      "name": "Perfect Corp. / YouCam Muse",
+      "home": "https://www.perfectcorp.com",
+      "model": "https://www.perfectcorp.com/consumer/blog/ai-music-video/youcam-muse-ai-music-video-challenge",
+      "price": "https://www.perfectcorp.com/consumer/apps/youcam-muse",
+      "kind": "integration",
+      "region": "Global",
+      "summary": {
+        "zh": "玩美移动的官方产品和活动说明确认 YouCam Muse 使用 Seedance 2.5 生成音乐视频，并给出网页创作间。",
+        "en": "Perfect Corp.’s launch and product guide identify Seedance 2.5 for YouCam Muse music videos and link to the web creation room."
+      },
+      "note": {
+        "zh": "该工作流以音乐视频为目标，不能与 5 秒原始文生视频单价直接横比。",
+        "en": "This is a music-video workflow. Its cost does not directly compare with a five-second text-to-video render."
+      },
+      "playground": "https://youcammuse.ai/mv/room",
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.perfectcorp.com/business/news/YouCam-Muse"
+      ],
+      "siteDomain": "perfectcorp.com"
+    },
+    {
+      "slug": "zcre",
+      "name": "zcre",
+      "home": "https://www.zcre.co.kr/",
+      "model": "https://www.zcre.co.kr/ai-models",
+      "price": "https://www.zcre.co.kr/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "从韩国产品的模型目录进入指定的 2.5 工作台，在导入参考素材前先选好镜头。",
+        "en": "Open the preselected Korean studio entry and pick the shot before importing reference assets."
+      },
+      "note": {
+        "zh": "模型目录在文生视频类别列出标准版，主页同时提供带模型参数的工作台入口。",
+        "en": "Its model catalogue lists the standard version for text-to-video, and its homepage links to a preselected studio."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.zcre.co.kr/studio/video?model=seedance-2.5"
+      ],
+      "siteDomain": "zcre.co.kr"
+    },
+    {
+      "slug": "zebracat",
+      "name": "Zebracat",
+      "home": "https://www.zebracat.ai",
+      "model": "https://www.zebracat.ai/features/seedance-2-5-video-generator",
+      "price": "https://www.zebracat.ai/pricing",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Zebracat 的专用功能页为标准 2.5 展示视频生成和最长 30 秒的输出。",
+        "en": "Zebracat publishes a dedicated 2.5 video generator and describes outputs up to 30 seconds."
+      },
+      "note": {
+        "zh": "其首页展示的限时付款折扣未用于常规定价。",
+        "en": "Introductory discounts shown on its site are excluded from ordinary plan comparisons."
+      },
+      "checked": "2026-11-29",
+      "also": [
+        "https://www.zebracat.ai/terms-and-conditions"
+      ],
+      "siteDomain": "zebracat.ai"
+    },
+    {
+      "slug": "zeely",
+      "name": "Zeely",
+      "home": "https://zeely.ai",
+      "model": "https://help.zeely.ai/en/articles/16645413-how-to-create-a-video-in-studio",
+      "price": "https://zeely.ai/pricing/",
+      "kind": "web",
+      "region": "Global",
+      "summary": {
+        "zh": "Zeely 的 Studio 帮助页写明通过 2.5 编辑或继续参考视频，并将标准与草稿选项分开。",
+        "en": "Zeely’s Studio guide documents full 2.5 and its draft option for editing or extending a reference clip."
+      },
+      "note": {
+        "zh": "本条优先证明编辑与续写工作流。",
+        "en": "The evidence specifically covers the edit and continuation workflows."
+      },
+      "checked": "2026-11-29",
+      "also": [],
+      "siteDomain": "zeely.ai"
+    },
+    {
+      "slug": "zenmux",
+      "name": "ZenMux",
+      "home": "https://zenmux.ai",
+      "model": "https://zenmux.ai/bytedance/doubao-seedance-2.5",
+      "price": "https://zenmux.ai/docs/guide/observability/pricing.html",
+      "kind": "api",
+      "region": "Global",
+      "summary": {
+        "zh": "ZenMux 目录中标准版为 bytedance/doubao-seedance-2.5，由统一模型路由提供。",
+        "en": "ZenMux’s provider catalog includes the standard bytedance/doubao-seedance-2.5 routed model."
+      },
+      "note": {
+        "zh": "另有单独的 Flash 条目；以账号实际选中的上游报价为准。",
+        "en": "Flash has a separate entry. Check the upstream selected for the request when budgeting."
+      },
+      "playground": "https://zenmux.ai/platform/video?model=bytedance/doubao-seedance-2.5",
+      "checked": "2026-11-29",
+      "also": [
+        "https://zenmux.ai/bytedance"
+      ],
+      "siteDomain": "zenmux.ai"
+    }
+  ],
+  "counts": {
+    "channels": 220,
+    "distinctSites": 215,
+    "distinctWebCreativeSites": 155,
+    "byChannel": {
+      "web": 157,
+      "api": 43,
+      "integration": 20
+    }
+  }
+}

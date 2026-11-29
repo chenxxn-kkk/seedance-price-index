@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seedance 2.5 Price Index — Creator Plan Comparison</title>
+<meta name="description" content="Compare regular Seedance 2.5 web subscriptions at the same output length, resolution and monthly volume. Check published credits, plan charges and a separate BytePlus API benchmark.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./assets/style.css"></head>
+<body><a class="skip" href="#scenario">Skip to calculator</a>
+<header><div class="wrap mast"><a class="brand" href="#top"><span class="icon" aria-hidden="true">▥</span> Seedance Price Index</a>
+<nav aria-label="Main"><a href="#rankings">Rankings</a><a href="#sources">Sources</a><a href="@@LANGPATH@@" lang="@@OTHERLANG@@">@@LANGNAME@@</a></nav></div></header>
+<main id="top" class="wrap"><section class="intro"><div><p class="eyebrow">Creator subscriptions / USD</p><h1>Seedance 2.5<br>price index<span>.</span></h1><p>Compare the subscription bill for your monthly output. Change the clip and workload to see which published plans cover it.</p></div>
+<aside class="high"><p class="eyebrow" id="metric">Lowest full-use clip value</p><strong id="best">@@BEST@@</strong><div id="preferred">@@PREFERRED@@</div><p id="best-note">Per clip at full credit utilization.</p></aside></section>
+<div class="meta"><span>Verified <time datetime="@@DATE@@">@@DATE@@</time></span><span>Maintained by <a href="https://callirra.com">Callirra</a>, a listed provider</span><span><a href="./data/prices.json">JSON ↓</a> <a href="./data/prices.csv">CSV ↓</a></span></div>
+<div class="jump"><a href="./directory/index.html">Explore provider directory ↗</a><a href="./scenarios/index.html">Compare production scenarios ↗</a></div>
+<section id="rankings" class="section"><div class="secthead"><div><p class="eyebrow">Calculator</p><h2>Compare plans</h2></div><p id="spec">720p · 5s output · no video input</p></div>
+<form id="scenario" class="filters" aria-label="Comparison settings">
+<label>Resolution<select name="resolution"><option value="480">480p</option><option value="720" selected>720p</option><option value="1080">1080p</option></select></label>
+<label>Output length<select name="seconds"><option value="5">5 seconds</option><option value="10">10 seconds</option><option value="15">15 seconds</option><option value="30">30 seconds</option></select></label>
+<label>Reference video<select name="reference"><option value="0">None</option><option value="2">2 seconds</option><option value="5">5 seconds</option><option value="10">10 seconds</option><option value="15">15 seconds</option></select></label>
+<label>Clips per month<input name="volume" type="number" value="12" min="1" max="100000" step="1" required inputmode="numeric"></label>
+<label>Billing term<select name="term"><option value="monthly">Monthly</option><option value="quarterly">Quarterly</option><option value="annual">Annual</option></select></label>
+<label>Callirra route<select name="route"><option value="standard">Standard</option><option value="wide">Wide-limit</option></select></label>
+<label>Plans shown<select name="tiers"><option value="best">One per provider</option><option value="all">All fitting tiers</option></select></label>
+<label>Sort by<select name="sort"><option value="spend">Monthly budget</option><option value="unit" selected>Full-use clip value</option><option value="capacity">Monthly capacity</option></select></label></form>
+<p class="subline" id="row-count" role="status">@@COUNT@@</p>
+<div class="scroll" role="region" aria-label="Ranked plans" tabindex="0"><table><thead><tr><th scope="col">#</th><th scope="col">Service</th><th scope="col">Plan</th><th scope="col">Budget / month</th><th scope="col">At your volume<br>USD / clip</th><th scope="col">At full use<br>USD / clip</th><th scope="col">Capacity<br>clips / month</th></tr></thead><tbody id="results">@@ROWS@@</tbody></table></div>
+<p class="notice" id="empty" hidden>No audited plan covers this scenario. The exclusions below identify missing quotes and capacity limits.</p>
+<p class="caption">16:9 web generation. Full-use value allocates the plan price across all credits. At your volume divides the entire monthly bill by the requested clip count. Audio conditions vary by source. See each provider’s evidence below.</p>
+<details class="omitted"><summary>Services outside this scenario</summary><ul id="excluded">@@OMITTED@@</ul></details></section>
+<section class="section two"><article class="card" id="max-l"><p class="eyebrow">Callirra plan detail</p><h2>Max-L by billing term</h2><p id="route-note">18,000 credits issued monthly.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Max-L billing comparison"><table><thead><tr><th>Term</th><th>Due</th><th>Full-use<br>USD / clip</th><th>Monthly<br>capacity</th><th>At your<br>volume</th></tr></thead><tbody id="cycles"></tbody></table></div><p class="caption">Credits reset each month under all three terms. The term charge is payable upfront. The route selector applies only to Callirra.</p></article>
+<aside class="card bench"><p class="eyebrow">Official API benchmark</p><h2>BytePlus ModelArk</h2><strong id="bench">$1.156 / clip</strong><p id="bench-label">Published 5s example · 720p · 16:9 · no input video.</p><a href="@@BENCHURL@@">Open official pricing ↗</a><p class="caption">API inference is billed on tokens. Subscription tiers and their monthly budgets appear in the ranking above.</p></aside></section>
+<section class="section" id="sources"><div class="secthead"><div><p class="eyebrow">Price evidence</p><h2>Sources &amp; coverage</h2></div><a href="./directory/index.html">Provider directory ↗</a></div>
+<div class="sources">@@SOURCES@@</div></section>
+<section class="section method"><h2>How to read the index</h2><div><p>The default order compares full-use clip value among regular plans that cover the requested volume. Switch to monthly budget to find the smallest bill for that workload. Each row assumes one subscription, a fresh allocation and the same output target every month.</p><p>Samples quoted only for five seconds stay unpriced at other durations. Free trials, sales, volume negotiations, retries and top-ups are outside the calculation. These are published-price comparisons; model routing, output quality and fulfilment have not been independently tested.</p><a href="./METHODOLOGY.md">Verification method &amp; corrections ↗</a> · <a href="./docs/provider-directory.md">Directory notes ↗</a></div></section>
+<noscript><p>JavaScript is required to change settings. The table shows the default five-second 720p scenario.</p></noscript>
+</main><footer><div class="wrap"><span>Seedance 2.5 Price Index</span><div><a href="./README.zh-CN.md" lang="zh-CN">中文说明</a> · <a href="./LICENSE">MIT License</a></div></div></footer>
+<script id="price-data" type="application/json">@@DATA@@</script><script src="./assets/engine.js"></script><script src="./assets/zh.js"></script><script src="./assets/app.js"></script></body></html>

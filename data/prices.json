@@ -1,0 +1,1422 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-11-29",
+  "version": "2026-11-29.1",
+  "currency": "USD",
+  "model": "ByteDance Seedance 2.5",
+  "maintainer": "Callirra",
+  "sourcesAsOf": "2026-11-29",
+  "providers": [
+    {
+      "id": "cutout",
+      "name": "Cutout.pro",
+      "home": "https://www.cutout.pro/",
+      "modelURL": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference",
+      "sources": [
+        {
+          "label": "Web generator with standard 2.5 selected",
+          "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+        },
+        {
+          "label": "Model billing by output, resolution and input type",
+          "url": "https://www.cutout.pro/api-document/image-to-video"
+        },
+        {
+          "label": "Current monthly image-credit subscription prices",
+          "url": "https://www.cutout.pro/image-pricing"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "additive",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 10,
+              "reference": 0
+            },
+            {
+              "resolution": 720,
+              "output": 16,
+              "reference": 0
+            },
+            {
+              "resolution": 1080,
+              "output": 60,
+              "reference": 0
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "100 image credits",
+          "credits": 100,
+          "termUSD": {
+            "monthly": 5
+          }
+        },
+        {
+          "name": "770 image credits",
+          "credits": 770,
+          "termUSD": {
+            "monthly": 16.9
+          }
+        },
+        {
+          "name": "2,600 image credits",
+          "credits": 2600,
+          "termUSD": {
+            "monthly": 49
+          }
+        },
+        {
+          "name": "6,750 image credits",
+          "credits": 6750,
+          "termUSD": {
+            "monthly": 108
+          }
+        },
+        {
+          "name": "30,700 image credits",
+          "credits": 30700,
+          "termUSD": {
+            "monthly": 399
+          }
+        }
+      ],
+      "note": "The web generator quotes 80 image credits for five seconds at 720p with no reference. The published service tariff bills output duration and says references and audio add no separate charge. Two image credits equal one video credit. Only monthly image-credit subscriptions are indexed."
+    },
+    {
+      "id": "bandicam",
+      "name": "Bandicam AI Studio",
+      "home": "https://bandicam.ai",
+      "modelURL": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/",
+      "sources": [
+        {
+          "label": "Tested 16:9 clips with sound and credit charges",
+          "url": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/"
+        },
+        {
+          "label": "Regular individual monthly plans",
+          "url": "https://bandicam.ai/pricing?billing=monthly"
+        },
+        {
+          "label": "Public extended-tier USD price configuration",
+          "url": "https://bandicam.ai/js/credit-plan-tiers.mjs?v=20261108-credit-tiers-2"
+        },
+        {
+          "label": "Credit plan terms",
+          "url": "https://www.bandicam.com/ai-studio/help/credits/plans-and-credit-packs/"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "sample",
+          "rates": [
+            {
+              "resolution": 480,
+              "samples": {
+                "5": 165
+              }
+            },
+            {
+              "resolution": 720,
+              "samples": {
+                "5": 370,
+                "10": 740
+              }
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "1K Plan",
+          "credits": 1000,
+          "termUSD": {
+            "monthly": 7.99
+          }
+        },
+        {
+          "name": "3K Plan",
+          "credits": 3000,
+          "termUSD": {
+            "monthly": 19.99
+          }
+        },
+        {
+          "name": "10K Plan",
+          "credits": 10000,
+          "termUSD": {
+            "monthly": 49.99
+          }
+        },
+        {
+          "name": "20K Plan",
+          "credits": 20000,
+          "termUSD": {
+            "monthly": 94.99
+          }
+        },
+        {
+          "name": "40K Plan",
+          "credits": 40000,
+          "termUSD": {
+            "monthly": 184.99
+          }
+        },
+        {
+          "name": "60K Plan",
+          "credits": 60000,
+          "termUSD": {
+            "monthly": 269.99
+          }
+        }
+      ],
+      "note": "Published Bandicam examples use 16:9 framing and generated sound. Only the three confirmed duration and resolution combinations are compared. Monthly credit plans and one-time packs have separate prices."
+    },
+    {
+      "id": "cutback",
+      "name": "Cutback Selects",
+      "home": "https://tryselects.com",
+      "modelURL": "https://help.cutback.video/en/articles/17434742-how-to-generate-ai-videos-in-selects",
+      "sources": [
+        {
+          "label": "Model quotes, tier comparison & monthly bills",
+          "url": "https://tryselects.com/pricing/"
+        },
+        {
+          "label": "Browser and desktop support",
+          "url": "https://tryselects.com/blog/video-editing-for-beginners/"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "sample",
+          "rates": [
+            {
+              "resolution": 480,
+              "samples": {
+                "5": 93
+              }
+            },
+            {
+              "resolution": 720,
+              "samples": {
+                "5": 208
+              }
+            },
+            {
+              "resolution": 1080,
+              "samples": {
+                "5": 512
+              }
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Starter",
+          "credits": 3600,
+          "termUSD": {
+            "monthly": 20
+          }
+        },
+        {
+          "name": "Pro",
+          "credits": 14400,
+          "termUSD": {
+            "monthly": 100
+          }
+        }
+      ],
+      "note": "Selects publishes estimated five-second clip charges. Only directly quoted configurations are used. Additional timeline, analysis or editing jobs are outside the sample."
+    },
+    {
+      "id": "jogg",
+      "name": "JoggAI",
+      "home": "https://www.jogg.ai",
+      "modelURL": "https://www.jogg.ai/seedance2_5/",
+      "sources": [
+        {
+          "label": "Model charges and regular monthly plan table",
+          "url": "https://www.jogg.ai/knowledge-base/how-to-use-joggai-credits/"
+        },
+        {
+          "label": "Subscription options",
+          "url": "https://www.jogg.ai/pricing/"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "output",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 120
+            },
+            {
+              "resolution": 720,
+              "output": 160
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Starter",
+          "credits": 12000,
+          "termUSD": {
+            "monthly": 29
+          }
+        },
+        {
+          "name": "Creator 1",
+          "credits": 22000,
+          "termUSD": {
+            "monthly": 49
+          }
+        },
+        {
+          "name": "Creator 2",
+          "credits": 33000,
+          "termUSD": {
+            "monthly": 74
+          }
+        },
+        {
+          "name": "Creator 3",
+          "credits": 44000,
+          "termUSD": {
+            "monthly": 98
+          }
+        },
+        {
+          "name": "Creator 4",
+          "credits": 66000,
+          "termUSD": {
+            "monthly": 146
+          }
+        },
+        {
+          "name": "Creator 5",
+          "credits": 110000,
+          "termUSD": {
+            "monthly": 238
+          }
+        }
+      ],
+      "note": "The text/image-to-video tariff lists 2.5 at 160 credits per second at 720p. Avatar VFX and product-video workflows have separate rates. Existing legacy unlimited plans are excluded."
+    },
+    {
+      "id": "prayproduction",
+      "name": "Pray Studio",
+      "home": "https://www.praystudio.com",
+      "modelURL": "https://www.praystudio.com/models/seedance-2-5",
+      "sources": [
+        {
+          "label": "Ten-second production quotes",
+          "url": "https://www.praystudio.com/models/seedance-2-5"
+        },
+        {
+          "label": "Regular bills and included monthly credits",
+          "url": "https://www.praystudio.com/tiers"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "sample",
+          "rates": [
+            {
+              "resolution": 720,
+              "samples": {
+                "10": 335
+              }
+            },
+            {
+              "resolution": 1080,
+              "samples": {
+                "10": 826
+              }
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Lite",
+          "credits": 1000,
+          "termUSD": {
+            "monthly": 19
+          }
+        },
+        {
+          "name": "Creator",
+          "credits": 2715,
+          "termUSD": {
+            "monthly": 49
+          }
+        },
+        {
+          "name": "Starter",
+          "credits": 12500,
+          "termUSD": {
+            "monthly": 199
+          }
+        },
+        {
+          "name": "Studio",
+          "credits": 36000,
+          "termUSD": {
+            "monthly": 499
+          }
+        }
+      ],
+      "note": "The provider publishes approximate ten-second costs at 720p and 1080p and grants all listed plans access to the generators. Five-second prices are unverified."
+    },
+    {
+      "id": "synthesia",
+      "name": "Synthesia",
+      "home": "https://www.synthesia.io",
+      "modelURL": "https://help.synthesia.io/en/articles/14050662-how-do-i-use-the-ai-playground-in-synthesia",
+      "sources": [
+        {
+          "label": "Generation rates and Starter access",
+          "url": "https://help.synthesia.io/en/articles/11793992-how-can-i-generate-custom-video-and-image-assets-in-synthesia"
+        },
+        {
+          "label": "Subscription renewal prices & credits",
+          "url": "https://www.synthesia.io/pricing"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "output",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 13
+            },
+            {
+              "resolution": 720,
+              "output": 30
+            },
+            {
+              "resolution": 1080,
+              "output": 70
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Starter",
+          "credits": 1250,
+          "termUSD": {
+            "monthly": 19
+          }
+        },
+        {
+          "name": "Pro 6K",
+          "credits": 6000,
+          "termUSD": {
+            "monthly": 89
+          }
+        }
+      ],
+      "note": "Full Seedance 2.5 is available on Starter and above. Native audio has no additional credit charge. Only ordinary monthly renewals are used; current first-month offers and discounted annual cards are excluded."
+    },
+    {
+      "id": "nightcafe",
+      "name": "NightCafe Studio",
+      "home": "https://nightcafe.studio",
+      "modelURL": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe",
+      "sources": [
+        {
+          "label": "Model rates and eligibility",
+          "url": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe"
+        },
+        {
+          "label": "PRO Fast Credit allocations & monthly prices",
+          "url": "https://help.nightcafe.studio/portal/en/kb/articles/nightcafe-pro-plans"
+        },
+        {
+          "label": "Usual annual totals, distinct from sale prices",
+          "url": "https://help.nightcafe.studio/portal/en/kb/articles/annual-pro-50-off-offer-2026"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "output",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 12
+            },
+            {
+              "resolution": 720,
+              "output": 25
+            },
+            {
+              "resolution": 1080,
+              "output": 57
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "AI Enthusiast",
+          "credits": 500,
+          "termUSD": {
+            "monthly": 24.99,
+            "annual": 179.91
+          }
+        },
+        {
+          "name": "AI Creator",
+          "credits": 850,
+          "termUSD": {
+            "monthly": 39.99,
+            "annual": 287.93
+          }
+        },
+        {
+          "name": "AI Artist",
+          "credits": 1400,
+          "termUSD": {
+            "monthly": 62.49,
+            "annual": 449.91
+          }
+        }
+      ],
+      "note": "Published model rates are approximate. Only purchased Fast Credits qualify, including the eligible subscription allowance. The provider says audio does not change the charge. Earned Relax Credits and top-ups are excluded."
+    },
+    {
+      "id": "topview",
+      "name": "Topview",
+      "home": "https://www.topview.ai",
+      "modelURL": "https://www.topview.ai/seedance-2-5",
+      "sources": [
+        {
+          "label": "Web plan cards, model rates and list prices",
+          "url": "https://www.topview.ai/pricing"
+        },
+        {
+          "label": "Thirty-second 720p example",
+          "url": "https://www.topview.ai/seedance-2-5"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "output",
+          "rates": [
+            {
+              "resolution": 720,
+              "output": 1.5
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Ultra 1× · list",
+          "credits": 500,
+          "termUSD": {
+            "monthly": 150
+          }
+        },
+        {
+          "name": "Ultra 5× · list",
+          "credits": 2500,
+          "termUSD": {
+            "monthly": 750
+          }
+        }
+      ],
+      "note": "Monthly Ultra list prices use the published undiscounted amounts. The currently advertised discounted bills and annual plan-only model discounts are excluded. The no-input-video rate matches 6 credits for four seconds and 45 for thirty."
+    },
+    {
+      "id": "viggle",
+      "name": "Viggle",
+      "home": "https://viggle.ai",
+      "modelURL": "https://viggle.ai/models/seedance-2-5",
+      "sources": [
+        {
+          "label": "Model rates, rounding and eligible tiers",
+          "url": "https://viggle.ai/models/seedance-2-5"
+        },
+        {
+          "label": "Regular monthly web plans",
+          "url": "https://viggle.ai/pricing"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "rounded-output",
+          "rates": [
+            {
+              "resolution": 720,
+              "output": 2.543
+            },
+            {
+              "resolution": 1080,
+              "output": 6.263
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Pro Plus",
+          "credits": 200,
+          "termUSD": {
+            "monthly": 19.99
+          }
+        },
+        {
+          "name": "Max",
+          "credits": 800,
+          "termUSD": {
+            "monthly": 79.99
+          }
+        }
+      ],
+      "note": "Viggle rounds each clip’s total charge up to the next whole credit. At 720p, a five-second clip costs 13 credits and a 30-second clip costs 77. Video-input charges and the 480p rate are unverified."
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe Firefly",
+      "home": "https://www.adobe.com/products/firefly.html",
+      "modelURL": "https://firefly.adobe.com",
+      "sources": [
+        {
+          "label": "Partner model credit rates",
+          "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+        },
+        {
+          "label": "US individual monthly plans",
+          "url": "https://www.adobe.com/products/firefly/plans.html?country=US&locale=en_US"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "output",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 45
+            },
+            {
+              "resolution": 720,
+              "output": 95
+            },
+            {
+              "resolution": 1080,
+              "output": 230
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Standard",
+          "credits": 2000,
+          "termUSD": {
+            "monthly": 9.99
+          }
+        },
+        {
+          "name": "Pro",
+          "credits": 4000,
+          "termUSD": {
+            "monthly": 19.99
+          }
+        },
+        {
+          "name": "Pro Plus",
+          "credits": 10000,
+          "termUSD": {
+            "monthly": 49.99
+          }
+        },
+        {
+          "name": "Premium",
+          "credits": 50000,
+          "termUSD": {
+            "monthly": 199.99
+          }
+        }
+      ],
+      "note": "Individual US month-to-month plans. Adobe publishes distinct rates for full Seedance 2.5. The Premium unlimited benefit for Adobe’s own Video Model does not cover this partner rate."
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "home": "https://www.heygen.com",
+      "modelURL": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio",
+      "sources": [
+        {
+          "label": "Creative Studio model charges and access",
+          "url": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio"
+        },
+        {
+          "label": "Individual plans and Pro tier range",
+          "url": "https://www.heygen.com/pricing"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "output",
+          "rates": [
+            {
+              "resolution": 720,
+              "output": 7.7
+            },
+            {
+              "resolution": 1080,
+              "output": 18.9
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Pro 1K",
+          "credits": 1000,
+          "termUSD": {
+            "monthly": 49
+          }
+        },
+        {
+          "name": "Pro 100K",
+          "credits": 100000,
+          "termUSD": {
+            "monthly": 4300
+          }
+        }
+      ],
+      "note": "Pro-only B-roll with frames or references, in five-second increments. This no-video-input comparison can use a still frame. Reference video pricing and intermediate Pro tier prices are not included."
+    },
+    {
+      "id": "scenario",
+      "name": "Scenario",
+      "home": "https://www.scenario.com",
+      "modelURL": "https://help.scenario.com/articles/1651934064-seedance-2-5-the-essentials",
+      "sources": [
+        {
+          "label": "Ten-second no-reference samples",
+          "url": "https://help.scenario.com/articles/1651934064-seedance-2-5-the-essentials"
+        },
+        {
+          "label": "Plans and monthly allowances",
+          "url": "https://www.scenario.com/pricing"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "sample",
+          "rates": [
+            {
+              "resolution": 720,
+              "samples": {
+                "10": 464
+              }
+            },
+            {
+              "resolution": 1080,
+              "samples": {
+                "10": 1138
+              }
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Starter",
+          "credits": 1500,
+          "termUSD": {
+            "monthly": 15
+          }
+        },
+        {
+          "name": "Pro",
+          "credits": 5000,
+          "termUSD": {
+            "monthly": 45
+          }
+        },
+        {
+          "name": "Max",
+          "credits": 10000,
+          "termUSD": {
+            "monthly": 75
+          }
+        }
+      ],
+      "note": "Ten-second text-to-video examples use no references. Audio does not change the quote. The 480p sample is a draft and charges for reference video are not specified. No five-second quote is derived."
+    },
+    {
+      "id": "piclumen",
+      "name": "PicLumen",
+      "home": "https://www.piclumen.com",
+      "modelURL": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/",
+      "sources": [
+        {
+          "label": "Regular rates effective Nov 5 and Elite cost",
+          "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+        },
+        {
+          "label": "Plan selector",
+          "url": "https://www.piclumen.com/pricing/"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "output",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 19.76
+            },
+            {
+              "resolution": 720,
+              "output": 44.4
+            },
+            {
+              "resolution": 1080,
+              "output": 110
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Lite",
+          "credits": 750,
+          "termUSD": {
+            "monthly": 7.59
+          }
+        },
+        {
+          "name": "Standard",
+          "credits": 2500,
+          "termUSD": {
+            "monthly": 24.99
+          }
+        },
+        {
+          "name": "Pro",
+          "credits": 6000,
+          "termUSD": {
+            "monthly": 49.99
+          }
+        },
+        {
+          "name": "Elite 60K",
+          "credits": 60000,
+          "termUSD": {
+            "annual": 3239.88,
+            "monthly": 359.99
+          }
+        }
+      ],
+      "note": "Published schedule effective November 5, with no uploaded video reference. The documented Elite annual payment is $3,239.88 for 60,000 Lumens monthly. No expired or introductory subscription rate is applied."
+    },
+    {
+      "id": "callirra",
+      "name": "Callirra",
+      "home": "https://callirra.com",
+      "modelURL": "https://callirra.com/seedance2.5",
+      "sources": [
+        {
+          "label": "Route rates & reference formula",
+          "url": "https://callirra.com/advantages/seedance"
+        },
+        {
+          "label": "All billing cycles",
+          "url": "https://callirra.com/advantages"
+        },
+        {
+          "label": "Credit expiry & checkout",
+          "url": "https://callirra.com/pricing"
+        },
+        {
+          "label": "Generator credit schedule",
+          "url": "https://callirra.com/credit-costs"
+        }
+      ],
+      "routes": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "billing": "combined",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 5,
+              "reference": 3
+            },
+            {
+              "resolution": 720,
+              "output": 12,
+              "reference": 7
+            },
+            {
+              "resolution": 1080,
+              "output": 21,
+              "reference": 13
+            }
+          ]
+        },
+        {
+          "id": "wide",
+          "name": "Wide-limit",
+          "billing": "combined",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 8,
+              "reference": 5
+            },
+            {
+              "resolution": 720,
+              "output": 18,
+              "reference": 11
+            },
+            {
+              "resolution": 1080,
+              "output": 45,
+              "reference": 27
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Starter",
+          "credits": 800,
+          "termUSD": {
+            "monthly": 9.9,
+            "quarterly": 25.25,
+            "annual": 95.04
+          }
+        },
+        {
+          "name": "Pro",
+          "credits": 3000,
+          "termUSD": {
+            "monthly": 29.9,
+            "quarterly": 76.25,
+            "annual": 287.04
+          }
+        },
+        {
+          "name": "Max",
+          "credits": 8000,
+          "termUSD": {
+            "monthly": 69.9,
+            "quarterly": 178.25,
+            "annual": 671.04
+          }
+        },
+        {
+          "name": "Max-L",
+          "credits": 18000,
+          "termUSD": {
+            "monthly": 149,
+            "quarterly": 379.95,
+            "annual": 1430.4
+          }
+        }
+      ],
+      "note": "Maintainer-operated service. Standard and Wide-limit are separate routing options. The 5-second Standard 720p web form quotes 60 credits with audio off. Credits release monthly and usually expire at the monthly reset."
+    },
+    {
+      "id": "pika",
+      "name": "Pika",
+      "home": "https://pika.art",
+      "modelURL": "https://create.pika.art/apps/seedance-2-5",
+      "sources": [
+        {
+          "label": "Web credits per five-second shot",
+          "url": "https://creation.pika.art/learn/make-ai-movie-from-script"
+        },
+        {
+          "label": "Regular plans & 16:9 benchmark",
+          "url": "https://pika.art/model/seedance-2-5"
+        },
+        {
+          "label": "Plan selector",
+          "url": "https://pika.art/pricing"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "sample",
+          "rates": [
+            {
+              "resolution": 720,
+              "samples": {
+                "5": 122
+              }
+            },
+            {
+              "resolution": 1080,
+              "samples": {
+                "5": 299
+              }
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Starter",
+          "credits": 600,
+          "termUSD": {
+            "monthly": 10,
+            "annual": 96
+          }
+        },
+        {
+          "name": "Creator",
+          "credits": 2600,
+          "termUSD": {
+            "monthly": 35,
+            "annual": 336
+          }
+        },
+        {
+          "name": "Fancy",
+          "credits": 8550,
+          "termUSD": {
+            "monthly": 95,
+            "annual": 912
+          }
+        }
+      ],
+      "note": "Pika publishes five-second web quotes. The generator describes 122 credits at 720p as approximate. Other durations and video-reference charges are not inferred."
+    },
+    {
+      "id": "luma",
+      "name": "Luma",
+      "home": "https://lumalabs.ai",
+      "modelURL": "https://app.lumalabs.ai",
+      "sources": [
+        {
+          "label": "Model rates, video inputs & regular plans",
+          "url": "https://lumalabs.ai/pricing"
+        },
+        {
+          "label": "Machine-readable price table",
+          "url": "https://lumalabs.ai/pricing.md"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "combined",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 36,
+              "reference": 22
+            },
+            {
+              "resolution": 720,
+              "output": 78,
+              "reference": 47
+            },
+            {
+              "resolution": 1080,
+              "output": 191,
+              "reference": 115
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Plus",
+          "credits": 10000,
+          "termUSD": {
+            "monthly": 30,
+            "annual": 300
+          }
+        },
+        {
+          "name": "Pro",
+          "credits": 40000,
+          "termUSD": {
+            "monthly": 90,
+            "annual": 900
+          }
+        },
+        {
+          "name": "Ultra",
+          "credits": 150000,
+          "termUSD": {
+            "monthly": 300,
+            "annual": 3000
+          }
+        }
+      ],
+      "note": "Published regular rates include audio. Video-to-video uses combined input and output seconds at the reference rate. Modify has a separate tariff."
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "home": "https://runwayml.com",
+      "modelURL": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5",
+      "sources": [
+        {
+          "label": "Model & input-video rate",
+          "url": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5"
+        },
+        {
+          "label": "Plans & allowances",
+          "url": "https://runwayml.com/pricing"
+        },
+        {
+          "label": "Pro plan",
+          "url": "https://help.runwayml.com/hc/en-us/articles/52070807060755-Pro-plan-details"
+        },
+        {
+          "label": "Max regular monthly price",
+          "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "additive",
+          "rates": [
+            {
+              "resolution": 480,
+              "output": 20,
+              "reference": 10
+            },
+            {
+              "resolution": 720,
+              "output": 30,
+              "reference": 15
+            },
+            {
+              "resolution": 1080,
+              "output": 68,
+              "reference": 34
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Pro",
+          "credits": 2250,
+          "termUSD": {
+            "monthly": 35,
+            "annual": 336
+          }
+        },
+        {
+          "name": "Max",
+          "credits": 9500,
+          "termUSD": {
+            "monthly": 95,
+            "annual": 912
+          }
+        }
+      ],
+      "note": "Bills output seconds plus a separate input-video charge. Only plans with verified access are represented. Max can roll one month of credits forward. Calculations start with a fresh allocation."
+    },
+    {
+      "id": "openart",
+      "name": "OpenArt",
+      "home": "https://openart.ai",
+      "modelURL": "https://openart.ai/ai-model/seedance-2-5/",
+      "sources": [
+        {
+          "label": "Regular 650-credit quote",
+          "url": "https://openart.ai/blog/seedance-2-5-black-friday-pricing/"
+        },
+        {
+          "label": "Regular monthly plan prices",
+          "url": "https://i18n.openart.ai/blog/what-is-openart"
+        },
+        {
+          "label": "Current plan allowances",
+          "url": "https://openart.ai/pricing"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "sample",
+          "rates": [
+            {
+              "resolution": 720,
+              "samples": {
+                "5": 650
+              }
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Starter",
+          "credits": 4000,
+          "termUSD": {
+            "monthly": 14
+          }
+        },
+        {
+          "name": "Plus",
+          "credits": 12000,
+          "termUSD": {
+            "monthly": 34
+          }
+        },
+        {
+          "name": "Pro",
+          "credits": 24000,
+          "termUSD": {
+            "monthly": 56
+          }
+        },
+        {
+          "name": "Wonder",
+          "credits": 106000,
+          "termUSD": {
+            "monthly": 240
+          }
+        }
+      ],
+      "note": "Published five-second quote includes audio. The cited article separates the regular model credit rate from a temporary annual discount. Only the regular rate and regular monthly plans are used."
+    },
+    {
+      "id": "higgsfield",
+      "name": "Higgsfield",
+      "home": "https://higgsfield.ai",
+      "modelURL": "https://higgsfield.ai/seedance/2.5",
+      "sources": [
+        {
+          "label": "5, 10 and 30-second quotes",
+          "url": "https://geo.higgsfield.ai/blog/recommended/which-platform-is-best-for-running-seedance-2-5-2ac516"
+        },
+        {
+          "label": "10-second resolution quotes",
+          "url": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+        },
+        {
+          "label": "Nov 26 plan allowances",
+          "url": "https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work"
+        },
+        {
+          "label": "Subscription plans",
+          "url": "https://higgsfield.ai/pricing"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "sample",
+          "rates": [
+            {
+              "resolution": 480,
+              "samples": {
+                "10": 30
+              }
+            },
+            {
+              "resolution": 720,
+              "samples": {
+                "5": 35,
+                "10": 70,
+                "30": 210
+              }
+            },
+            {
+              "resolution": 1080,
+              "samples": {
+                "5": 80,
+                "10": 160
+              }
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Plus",
+          "credits": 1200,
+          "termUSD": {
+            "monthly": 59
+          }
+        },
+        {
+          "name": "Ultra 3K",
+          "credits": 3000,
+          "termUSD": {
+            "monthly": 129
+          }
+        },
+        {
+          "name": "Ultra 9K",
+          "credits": 9000,
+          "termUSD": {
+            "monthly": 375
+          }
+        }
+      ],
+      "note": "Uses the November 26 plan schedule. An older November 10 article quotes a different Plus allowance. Reference-video charges and unpublished durations are unranked."
+    },
+    {
+      "id": "artlist",
+      "name": "Artlist",
+      "home": "https://artlist.io",
+      "modelURL": "https://help.artlist.io/hc/en-us/articles/38194082501021-Seedance-2-5",
+      "sources": [
+        {
+          "label": "Model rates & draft restrictions",
+          "url": "https://help.artlist.io/hc/en-us/articles/38194082501021-Seedance-2-5"
+        },
+        {
+          "label": "Monthly plan prices",
+          "url": "https://artlist.io/blog/artlist-pricing-and-plans-explained/"
+        },
+        {
+          "label": "Plans & billing",
+          "url": "https://artlist.io/page/pricing/max?tab=ai-suite"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "output",
+          "rates": [
+            {
+              "resolution": 720,
+              "output": 500
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "AI Starter",
+          "credits": 16500,
+          "termUSD": {
+            "monthly": 19.99
+          }
+        },
+        {
+          "name": "AI Core",
+          "credits": 40000,
+          "termUSD": {
+            "monthly": 39.99
+          }
+        },
+        {
+          "name": "AI Creator",
+          "credits": 80000,
+          "termUSD": {
+            "monthly": 69.99
+          }
+        }
+      ],
+      "note": "720p is a direct render. 480p is a draft, and 1080p requires a separate finishing step. Neither is compared to a direct finished render. Reference-edit pricing is a different task."
+    },
+    {
+      "id": "magnific",
+      "name": "Magnific (Freepik)",
+      "home": "https://www.magnific.com",
+      "modelURL": "https://www.magnific.com/ai/seedance/seedance-2-5",
+      "sources": [
+        {
+          "label": "Output credit rates",
+          "url": "https://www.magnific.com/ai/docs/ai-video-generator-credits"
+        },
+        {
+          "label": "Premium renewal & annual allowance",
+          "url": "https://www.magnific.com/pricing"
+        }
+      ],
+      "routes": [
+        {
+          "id": "default",
+          "name": "Web",
+          "billing": "output",
+          "rates": [
+            {
+              "resolution": 720,
+              "output": 440
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "name": "Premium",
+          "credits": 20000,
+          "termUSD": {
+            "annual": 174
+          },
+          "allocation": "annual"
+        }
+      ],
+      "note": "Annual pool of 240,000 credits. The calculator spreads it across 12 equal production months. Only the explicitly listed regular renewal value is indexed. Conflicting 1080p figures are omitted."
+    }
+  ],
+  "benchmark": {
+    "name": "BytePlus ModelArk",
+    "home": "https://www.byteplus.com",
+    "modelURL": "https://docs.byteplus.com/en/docs/modelark/create-video-generation-task-api",
+    "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing",
+    "kind": "International online API estimate",
+    "samples": {
+      "480": 0.514,
+      "720": 1.156,
+      "1080": 2.843
+    },
+    "seconds": 5,
+    "note": "Published five-second 16:9 examples without input video. For other output durations the benchmark scales the five-second example; estimates inherit its rounding. Video inputs have their own token rate and minimum token consumption. They are not extrapolated."
+  }
+}

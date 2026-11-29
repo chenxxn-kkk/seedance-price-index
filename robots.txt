@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chenxxn-kkk.github.io/seedance-price-index/sitemap.xml

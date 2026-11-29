@@ -1,0 +1,5300 @@
+{
+  "schemaVersion": 1,
+  "model": "ByteDance Seedance 2.5",
+  "date": "2026-11-29",
+  "sourceVersion": "2026-11-29.1",
+  "currency": "USD",
+  "source": "../data/prices.json",
+  "engine": "../assets/engine.js",
+  "maintainer": "Callirra",
+  "contract": {
+    "en": "Full Seedance 2.5 creator subscriptions, 16:9, USD before tax, one plan per provider. Standard Callirra route. Excludes top-ups, promotions and API charges.",
+    "zh": "完整 Seedance 2.5 创作者订阅，16:9，税前美元，每家一个套餐，Callirra 使用标准路线。剔除额外充值、促销和 API 费。"
+  },
+  "ranking": {
+    "en": "Competition rank: equal displayed primary metrics share a place. Unit cost rounds to four decimals, bills to cents, and capacity to whole clips. Tied entries display in order of lower term charge, then name.",
+    "zh": "并列名次按相同展示精度判断：单价四位小数，账单两位小数，产量取整。并列按完整账单较低、名称顺序展示。"
+  },
+  "scenarios": [
+    {
+      "id": "monthly-unit",
+      "title": {
+        "en": "Full-use cost per clip",
+        "zh": "满额使用时的单条成本"
+      },
+      "metric": "unit",
+      "term": "monthly",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 0,
+      "volume": 1,
+      "budget": null,
+      "formula": {
+        "en": "Term charge ÷ months in term × credits per clip ÷ monthly credit allowance. Assumes every credit is used.",
+        "zh": "周期账单 ÷ 周期月数 × 每条积分 ÷ 月度积分。假设所有积分均被用完。"
+      },
+      "rankingPrecision": 4,
+      "participantCount": 18,
+      "callirraRank": 1,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Max-L",
+          "route": "Standard",
+          "value": 0.4967,
+          "monthlyCredits": 18000,
+          "creditsPerClip": 60,
+          "creditCalculation": "5 × 12",
+          "capacity": 300,
+          "termChargeUSD": 149,
+          "monthlyEquivalentUSD": 149,
+          "fullUseUSD": 0.49666667,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Ultra",
+          "route": "Web",
+          "value": 0.78,
+          "monthlyCredits": 150000,
+          "creditsPerClip": 390,
+          "creditCalculation": "5 × 78",
+          "capacity": 384,
+          "termChargeUSD": 300,
+          "monthlyEquivalentUSD": 300,
+          "fullUseUSD": 0.78,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "plan": "30,700 image credits",
+          "route": "Web",
+          "value": 1.0397,
+          "monthlyCredits": 30700,
+          "creditsPerClip": 80,
+          "creditCalculation": "5 × 16",
+          "capacity": 383,
+          "termChargeUSD": 399,
+          "monthlyEquivalentUSD": 399,
+          "fullUseUSD": 1.03973941,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/cutout.html",
+          "official": "https://www.cutout.pro/",
+          "sources": [
+            {
+              "label": "Web generator with standard 2.5 selected",
+              "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+            },
+            {
+              "label": "Model billing by output, resolution and input type",
+              "url": "https://www.cutout.pro/api-document/image-to-video"
+            },
+            {
+              "label": "Current monthly image-credit subscription prices",
+              "url": "https://www.cutout.pro/image-pricing"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "plan": "Starter",
+          "route": "Web",
+          "value": 1.1556,
+          "monthlyCredits": 3600,
+          "creditsPerClip": 208,
+          "creditCalculation": "208 (5s quote)",
+          "capacity": 17,
+          "termChargeUSD": 20,
+          "monthlyEquivalentUSD": 20,
+          "fullUseUSD": 1.15555556,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/cutback.html",
+          "official": "https://tryselects.com",
+          "sources": [
+            {
+              "label": "Model quotes, tier comparison & monthly bills",
+              "url": "https://tryselects.com/pricing/"
+            },
+            {
+              "label": "Browser and desktop support",
+              "url": "https://tryselects.com/blog/video-editing-for-beginners/"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "plan": "Pro Plus",
+          "route": "Web",
+          "value": 1.2994,
+          "monthlyCredits": 200,
+          "creditsPerClip": 13,
+          "creditCalculation": "ceil(5 × 2.543)",
+          "capacity": 15,
+          "termChargeUSD": 19.99,
+          "monthlyEquivalentUSD": 19.99,
+          "fullUseUSD": 1.29935,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/viggle.html",
+          "official": "https://viggle.ai",
+          "sources": [
+            {
+              "label": "Model rates, rounding and eligible tiers",
+              "url": "https://viggle.ai/models/seedance-2-5"
+            },
+            {
+              "label": "Regular monthly web plans",
+              "url": "https://viggle.ai/pricing"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "plan": "Elite 60K",
+          "route": "Web",
+          "value": 1.332,
+          "monthlyCredits": 60000,
+          "creditsPerClip": 222,
+          "creditCalculation": "5 × 44.4",
+          "capacity": 270,
+          "termChargeUSD": 359.99,
+          "monthlyEquivalentUSD": 359.99,
+          "fullUseUSD": 1.331963,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/piclumen.html",
+          "official": "https://www.piclumen.com",
+          "sources": [
+            {
+              "label": "Regular rates effective Nov 5 and Elite cost",
+              "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://www.piclumen.com/pricing/"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "plan": "Fancy",
+          "route": "Web",
+          "value": 1.3556,
+          "monthlyCredits": 8550,
+          "creditsPerClip": 122,
+          "creditCalculation": "122 (5s quote)",
+          "capacity": 70,
+          "termChargeUSD": 95,
+          "monthlyEquivalentUSD": 95,
+          "fullUseUSD": 1.35555556,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/pika.html",
+          "official": "https://pika.art",
+          "sources": [
+            {
+              "label": "Web credits per five-second shot",
+              "url": "https://creation.pika.art/learn/make-ai-movie-from-script"
+            },
+            {
+              "label": "Regular plans & 16:9 benchmark",
+              "url": "https://pika.art/model/seedance-2-5"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://pika.art/pricing"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "plan": "Ultra 9K",
+          "route": "Web",
+          "value": 1.4583,
+          "monthlyCredits": 9000,
+          "creditsPerClip": 35,
+          "creditCalculation": "35 (5s quote)",
+          "capacity": 257,
+          "termChargeUSD": 375,
+          "monthlyEquivalentUSD": 375,
+          "fullUseUSD": 1.45833333,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/higgsfield.html",
+          "official": "https://higgsfield.ai",
+          "sources": [
+            {
+              "label": "5, 10 and 30-second quotes",
+              "url": "https://geo.higgsfield.ai/blog/recommended/which-platform-is-best-for-running-seedance-2-5-2ac516"
+            },
+            {
+              "label": "10-second resolution quotes",
+              "url": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+            },
+            {
+              "label": "Nov 26 plan allowances",
+              "url": "https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work"
+            },
+            {
+              "label": "Subscription plans",
+              "url": "https://higgsfield.ai/pricing"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "plan": "Wonder",
+          "route": "Web",
+          "value": 1.4717,
+          "monthlyCredits": 106000,
+          "creditsPerClip": 650,
+          "creditCalculation": "650 (5s quote)",
+          "capacity": 163,
+          "termChargeUSD": 240,
+          "monthlyEquivalentUSD": 240,
+          "fullUseUSD": 1.47169811,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/openart.html",
+          "official": "https://openart.ai",
+          "sources": [
+            {
+              "label": "Regular 650-credit quote",
+              "url": "https://openart.ai/blog/seedance-2-5-black-friday-pricing/"
+            },
+            {
+              "label": "Regular monthly plan prices",
+              "url": "https://i18n.openart.ai/blog/what-is-openart"
+            },
+            {
+              "label": "Current plan allowances",
+              "url": "https://openart.ai/pricing"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "plan": "Max",
+          "route": "Web",
+          "value": 1.5,
+          "monthlyCredits": 9500,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 63,
+          "termChargeUSD": 95,
+          "monthlyEquivalentUSD": 95,
+          "fullUseUSD": 1.5,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/runway.html",
+          "official": "https://runwayml.com",
+          "sources": [
+            {
+              "label": "Model & input-video rate",
+              "url": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5"
+            },
+            {
+              "label": "Plans & allowances",
+              "url": "https://runwayml.com/pricing"
+            },
+            {
+              "label": "Pro plan",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52070807060755-Pro-plan-details"
+            },
+            {
+              "label": "Max regular monthly price",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "plan": "Pro 100K",
+          "route": "Web",
+          "value": 1.6555,
+          "monthlyCredits": 100000,
+          "creditsPerClip": 38.5,
+          "creditCalculation": "5 × 7.7",
+          "capacity": 2597,
+          "termChargeUSD": 4300,
+          "monthlyEquivalentUSD": 4300,
+          "fullUseUSD": 1.6555,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/heygen.html",
+          "official": "https://www.heygen.com",
+          "sources": [
+            {
+              "label": "Creative Studio model charges and access",
+              "url": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio"
+            },
+            {
+              "label": "Individual plans and Pro tier range",
+              "url": "https://www.heygen.com/pricing"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "plan": "60K Plan",
+          "route": "Web",
+          "value": 1.6649,
+          "monthlyCredits": 60000,
+          "creditsPerClip": 370,
+          "creditCalculation": "370 (5s quote)",
+          "capacity": 162,
+          "termChargeUSD": 269.99,
+          "monthlyEquivalentUSD": 269.99,
+          "fullUseUSD": 1.66493833,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/bandicam.html",
+          "official": "https://bandicam.ai",
+          "sources": [
+            {
+              "label": "Tested 16:9 clips with sound and credit charges",
+              "url": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/"
+            },
+            {
+              "label": "Regular individual monthly plans",
+              "url": "https://bandicam.ai/pricing?billing=monthly"
+            },
+            {
+              "label": "Public extended-tier USD price configuration",
+              "url": "https://bandicam.ai/js/credit-plan-tiers.mjs?v=20261108-credit-tiers-2"
+            },
+            {
+              "label": "Credit plan terms",
+              "url": "https://www.bandicam.com/ai-studio/help/credits/plans-and-credit-packs/"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "plan": "Creator 5",
+          "route": "Web",
+          "value": 1.7309,
+          "monthlyCredits": 110000,
+          "creditsPerClip": 800,
+          "creditCalculation": "5 × 160",
+          "capacity": 137,
+          "termChargeUSD": 238,
+          "monthlyEquivalentUSD": 238,
+          "fullUseUSD": 1.73090909,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/jogg.html",
+          "official": "https://www.jogg.ai",
+          "sources": [
+            {
+              "label": "Model charges and regular monthly plan table",
+              "url": "https://www.jogg.ai/knowledge-base/how-to-use-joggai-credits/"
+            },
+            {
+              "label": "Subscription options",
+              "url": "https://www.jogg.ai/pricing/"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "plan": "Premium",
+          "route": "Web",
+          "value": 1.8999,
+          "monthlyCredits": 50000,
+          "creditsPerClip": 475,
+          "creditCalculation": "5 × 95",
+          "capacity": 105,
+          "termChargeUSD": 199.99,
+          "monthlyEquivalentUSD": 199.99,
+          "fullUseUSD": 1.899905,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/adobe.html",
+          "official": "https://www.adobe.com/products/firefly.html",
+          "sources": [
+            {
+              "label": "Partner model credit rates",
+              "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+            },
+            {
+              "label": "US individual monthly plans",
+              "url": "https://www.adobe.com/products/firefly/plans.html?country=US&locale=en_US"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "plan": "AI Creator",
+          "route": "Web",
+          "value": 2.1872,
+          "monthlyCredits": 80000,
+          "creditsPerClip": 2500,
+          "creditCalculation": "5 × 500",
+          "capacity": 32,
+          "termChargeUSD": 69.99,
+          "monthlyEquivalentUSD": 69.99,
+          "fullUseUSD": 2.1871875,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/artlist.html",
+          "official": "https://artlist.io",
+          "sources": [
+            {
+              "label": "Model rates & draft restrictions",
+              "url": "https://help.artlist.io/hc/en-us/articles/38194082501021-Seedance-2-5"
+            },
+            {
+              "label": "Monthly plan prices",
+              "url": "https://artlist.io/blog/artlist-pricing-and-plans-explained/"
+            },
+            {
+              "label": "Plans & billing",
+              "url": "https://artlist.io/page/pricing/max?tab=ai-suite"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "plan": "Pro 6K",
+          "route": "Web",
+          "value": 2.225,
+          "monthlyCredits": 6000,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 40,
+          "termChargeUSD": 89,
+          "monthlyEquivalentUSD": 89,
+          "fullUseUSD": 2.225,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/synthesia.html",
+          "official": "https://www.synthesia.io",
+          "sources": [
+            {
+              "label": "Generation rates and Starter access",
+              "url": "https://help.synthesia.io/en/articles/11793992-how-can-i-generate-custom-video-and-image-assets-in-synthesia"
+            },
+            {
+              "label": "Subscription renewal prices & credits",
+              "url": "https://www.synthesia.io/pricing"
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "plan": "Ultra 1× · list",
+          "route": "Web",
+          "value": 2.25,
+          "monthlyCredits": 500,
+          "creditsPerClip": 7.5,
+          "creditCalculation": "5 × 1.5",
+          "capacity": 66,
+          "termChargeUSD": 150,
+          "monthlyEquivalentUSD": 150,
+          "fullUseUSD": 2.25,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/topview.html",
+          "official": "https://www.topview.ai",
+          "sources": [
+            {
+              "label": "Web plan cards, model rates and list prices",
+              "url": "https://www.topview.ai/pricing"
+            },
+            {
+              "label": "Thirty-second 720p example",
+              "url": "https://www.topview.ai/seedance-2-5"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "plan": "AI Artist",
+          "route": "Web",
+          "value": 5.5795,
+          "monthlyCredits": 1400,
+          "creditsPerClip": 125,
+          "creditCalculation": "5 × 25",
+          "capacity": 11,
+          "termChargeUSD": 62.49,
+          "monthlyEquivalentUSD": 62.49,
+          "fullUseUSD": 5.57946429,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/nightcafe.html",
+          "official": "https://nightcafe.studio",
+          "sources": [
+            {
+              "label": "Model rates and eligibility",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe"
+            },
+            {
+              "label": "PRO Fast Credit allocations & monthly prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/nightcafe-pro-plans"
+            },
+            {
+              "label": "Usual annual totals, distinct from sale prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/annual-pro-50-off-offer-2026"
+            }
+          ],
+          "rank": 18
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monthly-capacity",
+      "title": {
+        "en": "Most clips on $150 a month",
+        "zh": "每月 150 美元能做多少条"
+      },
+      "metric": "capacity",
+      "term": "monthly",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 0,
+      "volume": 1,
+      "budget": 150,
+      "formula": {
+        "en": "Among plans within the budget, take each provider’s largest whole number of clips: floor(monthly credits ÷ credits per clip).",
+        "zh": "在预算内，为每家选出可生成整条视频数最多的套餐：月度积分 ÷ 每条积分后向下取整。"
+      },
+      "rankingPrecision": 0,
+      "participantCount": 18,
+      "callirraRank": 1,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Max-L",
+          "route": "Standard",
+          "value": 300,
+          "monthlyCredits": 18000,
+          "creditsPerClip": 60,
+          "creditCalculation": "5 × 12",
+          "capacity": 300,
+          "termChargeUSD": 149,
+          "monthlyEquivalentUSD": 149,
+          "fullUseUSD": 0.49666667,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 102,
+          "monthlyCredits": 40000,
+          "creditsPerClip": 390,
+          "creditCalculation": "5 × 78",
+          "capacity": 102,
+          "termChargeUSD": 90,
+          "monthlyEquivalentUSD": 90,
+          "fullUseUSD": 0.8775,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "plan": "Ultra 3K",
+          "route": "Web",
+          "value": 85,
+          "monthlyCredits": 3000,
+          "creditsPerClip": 35,
+          "creditCalculation": "35 (5s quote)",
+          "capacity": 85,
+          "termChargeUSD": 129,
+          "monthlyEquivalentUSD": 129,
+          "fullUseUSD": 1.505,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/higgsfield.html",
+          "official": "https://higgsfield.ai",
+          "sources": [
+            {
+              "label": "5, 10 and 30-second quotes",
+              "url": "https://geo.higgsfield.ai/blog/recommended/which-platform-is-best-for-running-seedance-2-5-2ac516"
+            },
+            {
+              "label": "10-second resolution quotes",
+              "url": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+            },
+            {
+              "label": "Nov 26 plan allowances",
+              "url": "https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work"
+            },
+            {
+              "label": "Subscription plans",
+              "url": "https://higgsfield.ai/pricing"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "plan": "6,750 image credits",
+          "route": "Web",
+          "value": 84,
+          "monthlyCredits": 6750,
+          "creditsPerClip": 80,
+          "creditCalculation": "5 × 16",
+          "capacity": 84,
+          "termChargeUSD": 108,
+          "monthlyEquivalentUSD": 108,
+          "fullUseUSD": 1.28,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/cutout.html",
+          "official": "https://www.cutout.pro/",
+          "sources": [
+            {
+              "label": "Web generator with standard 2.5 selected",
+              "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+            },
+            {
+              "label": "Model billing by output, resolution and input type",
+              "url": "https://www.cutout.pro/api-document/image-to-video"
+            },
+            {
+              "label": "Current monthly image-credit subscription prices",
+              "url": "https://www.cutout.pro/image-pricing"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "plan": "Creator 4",
+          "route": "Web",
+          "value": 82,
+          "monthlyCredits": 66000,
+          "creditsPerClip": 800,
+          "creditCalculation": "5 × 160",
+          "capacity": 82,
+          "termChargeUSD": 146,
+          "monthlyEquivalentUSD": 146,
+          "fullUseUSD": 1.76969697,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/jogg.html",
+          "official": "https://www.jogg.ai",
+          "sources": [
+            {
+              "label": "Model charges and regular monthly plan table",
+              "url": "https://www.jogg.ai/knowledge-base/how-to-use-joggai-credits/"
+            },
+            {
+              "label": "Subscription options",
+              "url": "https://www.jogg.ai/pricing/"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "plan": "Fancy",
+          "route": "Web",
+          "value": 70,
+          "monthlyCredits": 8550,
+          "creditsPerClip": 122,
+          "creditCalculation": "122 (5s quote)",
+          "capacity": 70,
+          "termChargeUSD": 95,
+          "monthlyEquivalentUSD": 95,
+          "fullUseUSD": 1.35555556,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/pika.html",
+          "official": "https://pika.art",
+          "sources": [
+            {
+              "label": "Web credits per five-second shot",
+              "url": "https://creation.pika.art/learn/make-ai-movie-from-script"
+            },
+            {
+              "label": "Regular plans & 16:9 benchmark",
+              "url": "https://pika.art/model/seedance-2-5"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://pika.art/pricing"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 69,
+          "monthlyCredits": 14400,
+          "creditsPerClip": 208,
+          "creditCalculation": "208 (5s quote)",
+          "capacity": 69,
+          "termChargeUSD": 100,
+          "monthlyEquivalentUSD": 100,
+          "fullUseUSD": 1.44444444,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/cutback.html",
+          "official": "https://tryselects.com",
+          "sources": [
+            {
+              "label": "Model quotes, tier comparison & monthly bills",
+              "url": "https://tryselects.com/pricing/"
+            },
+            {
+              "label": "Browser and desktop support",
+              "url": "https://tryselects.com/blog/video-editing-for-beginners/"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "plan": "Ultra 1× · list",
+          "route": "Web",
+          "value": 66,
+          "monthlyCredits": 500,
+          "creditsPerClip": 7.5,
+          "creditCalculation": "5 × 1.5",
+          "capacity": 66,
+          "termChargeUSD": 150,
+          "monthlyEquivalentUSD": 150,
+          "fullUseUSD": 2.25,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/topview.html",
+          "official": "https://www.topview.ai",
+          "sources": [
+            {
+              "label": "Web plan cards, model rates and list prices",
+              "url": "https://www.topview.ai/pricing"
+            },
+            {
+              "label": "Thirty-second 720p example",
+              "url": "https://www.topview.ai/seedance-2-5"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "plan": "Max",
+          "route": "Web",
+          "value": 63,
+          "monthlyCredits": 9500,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 63,
+          "termChargeUSD": 95,
+          "monthlyEquivalentUSD": 95,
+          "fullUseUSD": 1.5,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/runway.html",
+          "official": "https://runwayml.com",
+          "sources": [
+            {
+              "label": "Model & input-video rate",
+              "url": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5"
+            },
+            {
+              "label": "Plans & allowances",
+              "url": "https://runwayml.com/pricing"
+            },
+            {
+              "label": "Pro plan",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52070807060755-Pro-plan-details"
+            },
+            {
+              "label": "Max regular monthly price",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "plan": "Max",
+          "route": "Web",
+          "value": 61,
+          "monthlyCredits": 800,
+          "creditsPerClip": 13,
+          "creditCalculation": "ceil(5 × 2.543)",
+          "capacity": 61,
+          "termChargeUSD": 79.99,
+          "monthlyEquivalentUSD": 79.99,
+          "fullUseUSD": 1.2998375,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/viggle.html",
+          "official": "https://viggle.ai",
+          "sources": [
+            {
+              "label": "Model rates, rounding and eligible tiers",
+              "url": "https://viggle.ai/models/seedance-2-5"
+            },
+            {
+              "label": "Regular monthly web plans",
+              "url": "https://viggle.ai/pricing"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "plan": "20K Plan",
+          "route": "Web",
+          "value": 54,
+          "monthlyCredits": 20000,
+          "creditsPerClip": 370,
+          "creditCalculation": "370 (5s quote)",
+          "capacity": 54,
+          "termChargeUSD": 94.99,
+          "monthlyEquivalentUSD": 94.99,
+          "fullUseUSD": 1.757315,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/bandicam.html",
+          "official": "https://bandicam.ai",
+          "sources": [
+            {
+              "label": "Tested 16:9 clips with sound and credit charges",
+              "url": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/"
+            },
+            {
+              "label": "Regular individual monthly plans",
+              "url": "https://bandicam.ai/pricing?billing=monthly"
+            },
+            {
+              "label": "Public extended-tier USD price configuration",
+              "url": "https://bandicam.ai/js/credit-plan-tiers.mjs?v=20261108-credit-tiers-2"
+            },
+            {
+              "label": "Credit plan terms",
+              "url": "https://www.bandicam.com/ai-studio/help/credits/plans-and-credit-packs/"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "plan": "Pro 6K",
+          "route": "Web",
+          "value": 40,
+          "monthlyCredits": 6000,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 40,
+          "termChargeUSD": 89,
+          "monthlyEquivalentUSD": 89,
+          "fullUseUSD": 2.225,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/synthesia.html",
+          "official": "https://www.synthesia.io",
+          "sources": [
+            {
+              "label": "Generation rates and Starter access",
+              "url": "https://help.synthesia.io/en/articles/11793992-how-can-i-generate-custom-video-and-image-assets-in-synthesia"
+            },
+            {
+              "label": "Subscription renewal prices & credits",
+              "url": "https://www.synthesia.io/pricing"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 36,
+          "monthlyCredits": 24000,
+          "creditsPerClip": 650,
+          "creditCalculation": "650 (5s quote)",
+          "capacity": 36,
+          "termChargeUSD": 56,
+          "monthlyEquivalentUSD": 56,
+          "fullUseUSD": 1.51666667,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/openart.html",
+          "official": "https://openart.ai",
+          "sources": [
+            {
+              "label": "Regular 650-credit quote",
+              "url": "https://openart.ai/blog/seedance-2-5-black-friday-pricing/"
+            },
+            {
+              "label": "Regular monthly plan prices",
+              "url": "https://i18n.openart.ai/blog/what-is-openart"
+            },
+            {
+              "label": "Current plan allowances",
+              "url": "https://openart.ai/pricing"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "plan": "AI Creator",
+          "route": "Web",
+          "value": 32,
+          "monthlyCredits": 80000,
+          "creditsPerClip": 2500,
+          "creditCalculation": "5 × 500",
+          "capacity": 32,
+          "termChargeUSD": 69.99,
+          "monthlyEquivalentUSD": 69.99,
+          "fullUseUSD": 2.1871875,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/artlist.html",
+          "official": "https://artlist.io",
+          "sources": [
+            {
+              "label": "Model rates & draft restrictions",
+              "url": "https://help.artlist.io/hc/en-us/articles/38194082501021-Seedance-2-5"
+            },
+            {
+              "label": "Monthly plan prices",
+              "url": "https://artlist.io/blog/artlist-pricing-and-plans-explained/"
+            },
+            {
+              "label": "Plans & billing",
+              "url": "https://artlist.io/page/pricing/max?tab=ai-suite"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 27,
+          "monthlyCredits": 6000,
+          "creditsPerClip": 222,
+          "creditCalculation": "5 × 44.4",
+          "capacity": 27,
+          "termChargeUSD": 49.99,
+          "monthlyEquivalentUSD": 49.99,
+          "fullUseUSD": 1.84963,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/piclumen.html",
+          "official": "https://www.piclumen.com",
+          "sources": [
+            {
+              "label": "Regular rates effective Nov 5 and Elite cost",
+              "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://www.piclumen.com/pricing/"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "plan": "Pro 1K",
+          "route": "Web",
+          "value": 25,
+          "monthlyCredits": 1000,
+          "creditsPerClip": 38.5,
+          "creditCalculation": "5 × 7.7",
+          "capacity": 25,
+          "termChargeUSD": 49,
+          "monthlyEquivalentUSD": 49,
+          "fullUseUSD": 1.8865,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/heygen.html",
+          "official": "https://www.heygen.com",
+          "sources": [
+            {
+              "label": "Creative Studio model charges and access",
+              "url": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio"
+            },
+            {
+              "label": "Individual plans and Pro tier range",
+              "url": "https://www.heygen.com/pricing"
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "plan": "Pro Plus",
+          "route": "Web",
+          "value": 21,
+          "monthlyCredits": 10000,
+          "creditsPerClip": 475,
+          "creditCalculation": "5 × 95",
+          "capacity": 21,
+          "termChargeUSD": 49.99,
+          "monthlyEquivalentUSD": 49.99,
+          "fullUseUSD": 2.374525,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/adobe.html",
+          "official": "https://www.adobe.com/products/firefly.html",
+          "sources": [
+            {
+              "label": "Partner model credit rates",
+              "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+            },
+            {
+              "label": "US individual monthly plans",
+              "url": "https://www.adobe.com/products/firefly/plans.html?country=US&locale=en_US"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "plan": "AI Artist",
+          "route": "Web",
+          "value": 11,
+          "monthlyCredits": 1400,
+          "creditsPerClip": 125,
+          "creditCalculation": "5 × 25",
+          "capacity": 11,
+          "termChargeUSD": 62.49,
+          "monthlyEquivalentUSD": 62.49,
+          "fullUseUSD": 5.57946429,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/nightcafe.html",
+          "official": "https://nightcafe.studio",
+          "sources": [
+            {
+              "label": "Model rates and eligibility",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe"
+            },
+            {
+              "label": "PRO Fast Credit allocations & monthly prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/nightcafe-pro-plans"
+            },
+            {
+              "label": "Usual annual totals, distinct from sale prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/annual-pro-50-off-offer-2026"
+            }
+          ],
+          "rank": 18
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monthly-100",
+      "title": {
+        "en": "Monthly bill for 100 clips",
+        "zh": "每月做 100 条的完整账单"
+      },
+      "metric": "bill",
+      "term": "monthly",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 0,
+      "volume": 100,
+      "budget": null,
+      "formula": {
+        "en": "Keep plans where floor(monthly credits ÷ credits per clip) covers the target. Select the lowest complete charge for the billing term.",
+        "zh": "月度积分 ÷ 每条积分后向下取整，先筛出可覆盖产量的套餐，再取完整计费周期账单最低者。"
+      },
+      "rankingPrecision": 2,
+      "participantCount": 11,
+      "callirraRank": 1,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Max",
+          "route": "Standard",
+          "value": 69.9,
+          "monthlyCredits": 8000,
+          "creditsPerClip": 60,
+          "creditCalculation": "5 × 12",
+          "capacity": 133,
+          "termChargeUSD": 69.9,
+          "monthlyEquivalentUSD": 69.9,
+          "fullUseUSD": 0.52425,
+          "spendPerUsedClipUSD": 0.699,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 90,
+          "monthlyCredits": 40000,
+          "creditsPerClip": 390,
+          "creditCalculation": "5 × 78",
+          "capacity": 102,
+          "termChargeUSD": 90,
+          "monthlyEquivalentUSD": 90,
+          "fullUseUSD": 0.8775,
+          "spendPerUsedClipUSD": 0.9,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "plan": "40K Plan",
+          "route": "Web",
+          "value": 184.99,
+          "monthlyCredits": 40000,
+          "creditsPerClip": 370,
+          "creditCalculation": "370 (5s quote)",
+          "capacity": 108,
+          "termChargeUSD": 184.99,
+          "monthlyEquivalentUSD": 184.99,
+          "fullUseUSD": 1.7111575,
+          "spendPerUsedClipUSD": 1.8499,
+          "details": "../directory/bandicam.html",
+          "official": "https://bandicam.ai",
+          "sources": [
+            {
+              "label": "Tested 16:9 clips with sound and credit charges",
+              "url": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/"
+            },
+            {
+              "label": "Regular individual monthly plans",
+              "url": "https://bandicam.ai/pricing?billing=monthly"
+            },
+            {
+              "label": "Public extended-tier USD price configuration",
+              "url": "https://bandicam.ai/js/credit-plan-tiers.mjs?v=20261108-credit-tiers-2"
+            },
+            {
+              "label": "Credit plan terms",
+              "url": "https://www.bandicam.com/ai-studio/help/credits/plans-and-credit-packs/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "plan": "Premium",
+          "route": "Web",
+          "value": 199.99,
+          "monthlyCredits": 50000,
+          "creditsPerClip": 475,
+          "creditCalculation": "5 × 95",
+          "capacity": 105,
+          "termChargeUSD": 199.99,
+          "monthlyEquivalentUSD": 199.99,
+          "fullUseUSD": 1.899905,
+          "spendPerUsedClipUSD": 1.9999,
+          "details": "../directory/adobe.html",
+          "official": "https://www.adobe.com/products/firefly.html",
+          "sources": [
+            {
+              "label": "Partner model credit rates",
+              "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+            },
+            {
+              "label": "US individual monthly plans",
+              "url": "https://www.adobe.com/products/firefly/plans.html?country=US&locale=en_US"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "plan": "Creator 5",
+          "route": "Web",
+          "value": 238,
+          "monthlyCredits": 110000,
+          "creditsPerClip": 800,
+          "creditCalculation": "5 × 160",
+          "capacity": 137,
+          "termChargeUSD": 238,
+          "monthlyEquivalentUSD": 238,
+          "fullUseUSD": 1.73090909,
+          "spendPerUsedClipUSD": 2.38,
+          "details": "../directory/jogg.html",
+          "official": "https://www.jogg.ai",
+          "sources": [
+            {
+              "label": "Model charges and regular monthly plan table",
+              "url": "https://www.jogg.ai/knowledge-base/how-to-use-joggai-credits/"
+            },
+            {
+              "label": "Subscription options",
+              "url": "https://www.jogg.ai/pricing/"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "plan": "Wonder",
+          "route": "Web",
+          "value": 240,
+          "monthlyCredits": 106000,
+          "creditsPerClip": 650,
+          "creditCalculation": "650 (5s quote)",
+          "capacity": 163,
+          "termChargeUSD": 240,
+          "monthlyEquivalentUSD": 240,
+          "fullUseUSD": 1.47169811,
+          "spendPerUsedClipUSD": 2.4,
+          "details": "../directory/openart.html",
+          "official": "https://openart.ai",
+          "sources": [
+            {
+              "label": "Regular 650-credit quote",
+              "url": "https://openart.ai/blog/seedance-2-5-black-friday-pricing/"
+            },
+            {
+              "label": "Regular monthly plan prices",
+              "url": "https://i18n.openart.ai/blog/what-is-openart"
+            },
+            {
+              "label": "Current plan allowances",
+              "url": "https://openart.ai/pricing"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "plan": "Elite 60K",
+          "route": "Web",
+          "value": 359.99,
+          "monthlyCredits": 60000,
+          "creditsPerClip": 222,
+          "creditCalculation": "5 × 44.4",
+          "capacity": 270,
+          "termChargeUSD": 359.99,
+          "monthlyEquivalentUSD": 359.99,
+          "fullUseUSD": 1.331963,
+          "spendPerUsedClipUSD": 3.5999,
+          "details": "../directory/piclumen.html",
+          "official": "https://www.piclumen.com",
+          "sources": [
+            {
+              "label": "Regular rates effective Nov 5 and Elite cost",
+              "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://www.piclumen.com/pricing/"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "plan": "Ultra 9K",
+          "route": "Web",
+          "value": 375,
+          "monthlyCredits": 9000,
+          "creditsPerClip": 35,
+          "creditCalculation": "35 (5s quote)",
+          "capacity": 257,
+          "termChargeUSD": 375,
+          "monthlyEquivalentUSD": 375,
+          "fullUseUSD": 1.45833333,
+          "spendPerUsedClipUSD": 3.75,
+          "details": "../directory/higgsfield.html",
+          "official": "https://higgsfield.ai",
+          "sources": [
+            {
+              "label": "5, 10 and 30-second quotes",
+              "url": "https://geo.higgsfield.ai/blog/recommended/which-platform-is-best-for-running-seedance-2-5-2ac516"
+            },
+            {
+              "label": "10-second resolution quotes",
+              "url": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+            },
+            {
+              "label": "Nov 26 plan allowances",
+              "url": "https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work"
+            },
+            {
+              "label": "Subscription plans",
+              "url": "https://higgsfield.ai/pricing"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "plan": "30,700 image credits",
+          "route": "Web",
+          "value": 399,
+          "monthlyCredits": 30700,
+          "creditsPerClip": 80,
+          "creditCalculation": "5 × 16",
+          "capacity": 383,
+          "termChargeUSD": 399,
+          "monthlyEquivalentUSD": 399,
+          "fullUseUSD": 1.03973941,
+          "spendPerUsedClipUSD": 3.99,
+          "details": "../directory/cutout.html",
+          "official": "https://www.cutout.pro/",
+          "sources": [
+            {
+              "label": "Web generator with standard 2.5 selected",
+              "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+            },
+            {
+              "label": "Model billing by output, resolution and input type",
+              "url": "https://www.cutout.pro/api-document/image-to-video"
+            },
+            {
+              "label": "Current monthly image-credit subscription prices",
+              "url": "https://www.cutout.pro/image-pricing"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "plan": "Ultra 5× · list",
+          "route": "Web",
+          "value": 750,
+          "monthlyCredits": 2500,
+          "creditsPerClip": 7.5,
+          "creditCalculation": "5 × 1.5",
+          "capacity": 333,
+          "termChargeUSD": 750,
+          "monthlyEquivalentUSD": 750,
+          "fullUseUSD": 2.25,
+          "spendPerUsedClipUSD": 7.5,
+          "details": "../directory/topview.html",
+          "official": "https://www.topview.ai",
+          "sources": [
+            {
+              "label": "Web plan cards, model rates and list prices",
+              "url": "https://www.topview.ai/pricing"
+            },
+            {
+              "label": "Thirty-second 720p example",
+              "url": "https://www.topview.ai/seedance-2-5"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "plan": "Pro 100K",
+          "route": "Web",
+          "value": 4300,
+          "monthlyCredits": 100000,
+          "creditsPerClip": 38.5,
+          "creditCalculation": "5 × 7.7",
+          "capacity": 2597,
+          "termChargeUSD": 4300,
+          "monthlyEquivalentUSD": 4300,
+          "fullUseUSD": 1.6555,
+          "spendPerUsedClipUSD": 43,
+          "details": "../directory/heygen.html",
+          "official": "https://www.heygen.com",
+          "sources": [
+            {
+              "label": "Creative Studio model charges and access",
+              "url": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio"
+            },
+            {
+              "label": "Individual plans and Pro tier range",
+              "url": "https://www.heygen.com/pricing"
+            }
+          ],
+          "rank": 11
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monthly-10",
+      "title": {
+        "en": "Monthly bill for 10 clips",
+        "zh": "每月做 10 条的完整账单"
+      },
+      "metric": "bill",
+      "term": "monthly",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 0,
+      "volume": 10,
+      "budget": null,
+      "formula": {
+        "en": "Keep plans where floor(monthly credits ÷ credits per clip) covers the target. Select the lowest complete charge for the billing term.",
+        "zh": "月度积分 ÷ 每条积分后向下取整，先筛出可覆盖产量的套餐，再取完整计费周期账单最低者。"
+      },
+      "rankingPrecision": 2,
+      "participantCount": 18,
+      "callirraRank": 1,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Starter",
+          "route": "Standard",
+          "value": 9.9,
+          "monthlyCredits": 800,
+          "creditsPerClip": 60,
+          "creditCalculation": "5 × 12",
+          "capacity": 13,
+          "termChargeUSD": 9.9,
+          "monthlyEquivalentUSD": 9.9,
+          "fullUseUSD": 0.7425,
+          "spendPerUsedClipUSD": 0.99,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "plan": "Pro Plus",
+          "route": "Web",
+          "value": 19.99,
+          "monthlyCredits": 200,
+          "creditsPerClip": 13,
+          "creditCalculation": "ceil(5 × 2.543)",
+          "capacity": 15,
+          "termChargeUSD": 19.99,
+          "monthlyEquivalentUSD": 19.99,
+          "fullUseUSD": 1.29935,
+          "spendPerUsedClipUSD": 1.999,
+          "details": "../directory/viggle.html",
+          "official": "https://viggle.ai",
+          "sources": [
+            {
+              "label": "Model rates, rounding and eligible tiers",
+              "url": "https://viggle.ai/models/seedance-2-5"
+            },
+            {
+              "label": "Regular monthly web plans",
+              "url": "https://viggle.ai/pricing"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "plan": "Starter",
+          "route": "Web",
+          "value": 20,
+          "monthlyCredits": 3600,
+          "creditsPerClip": 208,
+          "creditCalculation": "208 (5s quote)",
+          "capacity": 17,
+          "termChargeUSD": 20,
+          "monthlyEquivalentUSD": 20,
+          "fullUseUSD": 1.15555556,
+          "spendPerUsedClipUSD": 2,
+          "details": "../directory/cutback.html",
+          "official": "https://tryselects.com",
+          "sources": [
+            {
+              "label": "Model quotes, tier comparison & monthly bills",
+              "url": "https://tryselects.com/pricing/"
+            },
+            {
+              "label": "Browser and desktop support",
+              "url": "https://tryselects.com/blog/video-editing-for-beginners/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "plan": "Standard",
+          "route": "Web",
+          "value": 24.99,
+          "monthlyCredits": 2500,
+          "creditsPerClip": 222,
+          "creditCalculation": "5 × 44.4",
+          "capacity": 11,
+          "termChargeUSD": 24.99,
+          "monthlyEquivalentUSD": 24.99,
+          "fullUseUSD": 2.219112,
+          "spendPerUsedClipUSD": 2.499,
+          "details": "../directory/piclumen.html",
+          "official": "https://www.piclumen.com",
+          "sources": [
+            {
+              "label": "Regular rates effective Nov 5 and Elite cost",
+              "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://www.piclumen.com/pricing/"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "plan": "Starter",
+          "route": "Web",
+          "value": 29,
+          "monthlyCredits": 12000,
+          "creditsPerClip": 800,
+          "creditCalculation": "5 × 160",
+          "capacity": 15,
+          "termChargeUSD": 29,
+          "monthlyEquivalentUSD": 29,
+          "fullUseUSD": 1.93333333,
+          "spendPerUsedClipUSD": 2.9,
+          "details": "../directory/jogg.html",
+          "official": "https://www.jogg.ai",
+          "sources": [
+            {
+              "label": "Model charges and regular monthly plan table",
+              "url": "https://www.jogg.ai/knowledge-base/how-to-use-joggai-credits/"
+            },
+            {
+              "label": "Subscription options",
+              "url": "https://www.jogg.ai/pricing/"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Plus",
+          "route": "Web",
+          "value": 30,
+          "monthlyCredits": 10000,
+          "creditsPerClip": 390,
+          "creditCalculation": "5 × 78",
+          "capacity": 25,
+          "termChargeUSD": 30,
+          "monthlyEquivalentUSD": 30,
+          "fullUseUSD": 1.17,
+          "spendPerUsedClipUSD": 3,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "plan": "Plus",
+          "route": "Web",
+          "value": 34,
+          "monthlyCredits": 12000,
+          "creditsPerClip": 650,
+          "creditCalculation": "650 (5s quote)",
+          "capacity": 18,
+          "termChargeUSD": 34,
+          "monthlyEquivalentUSD": 34,
+          "fullUseUSD": 1.84166667,
+          "spendPerUsedClipUSD": 3.4,
+          "details": "../directory/openart.html",
+          "official": "https://openart.ai",
+          "sources": [
+            {
+              "label": "Regular 650-credit quote",
+              "url": "https://openart.ai/blog/seedance-2-5-black-friday-pricing/"
+            },
+            {
+              "label": "Regular monthly plan prices",
+              "url": "https://i18n.openart.ai/blog/what-is-openart"
+            },
+            {
+              "label": "Current plan allowances",
+              "url": "https://openart.ai/pricing"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "plan": "Creator",
+          "route": "Web",
+          "value": 35,
+          "monthlyCredits": 2600,
+          "creditsPerClip": 122,
+          "creditCalculation": "122 (5s quote)",
+          "capacity": 21,
+          "termChargeUSD": 35,
+          "monthlyEquivalentUSD": 35,
+          "fullUseUSD": 1.64230769,
+          "spendPerUsedClipUSD": 3.5,
+          "details": "../directory/pika.html",
+          "official": "https://pika.art",
+          "sources": [
+            {
+              "label": "Web credits per five-second shot",
+              "url": "https://creation.pika.art/learn/make-ai-movie-from-script"
+            },
+            {
+              "label": "Regular plans & 16:9 benchmark",
+              "url": "https://pika.art/model/seedance-2-5"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://pika.art/pricing"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 35,
+          "monthlyCredits": 2250,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 15,
+          "termChargeUSD": 35,
+          "monthlyEquivalentUSD": 35,
+          "fullUseUSD": 2.33333333,
+          "spendPerUsedClipUSD": 3.5,
+          "details": "../directory/runway.html",
+          "official": "https://runwayml.com",
+          "sources": [
+            {
+              "label": "Model & input-video rate",
+              "url": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5"
+            },
+            {
+              "label": "Plans & allowances",
+              "url": "https://runwayml.com/pricing"
+            },
+            {
+              "label": "Pro plan",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52070807060755-Pro-plan-details"
+            },
+            {
+              "label": "Max regular monthly price",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "plan": "AI Core",
+          "route": "Web",
+          "value": 39.99,
+          "monthlyCredits": 40000,
+          "creditsPerClip": 2500,
+          "creditCalculation": "5 × 500",
+          "capacity": 16,
+          "termChargeUSD": 39.99,
+          "monthlyEquivalentUSD": 39.99,
+          "fullUseUSD": 2.499375,
+          "spendPerUsedClipUSD": 3.999,
+          "details": "../directory/artlist.html",
+          "official": "https://artlist.io",
+          "sources": [
+            {
+              "label": "Model rates & draft restrictions",
+              "url": "https://help.artlist.io/hc/en-us/articles/38194082501021-Seedance-2-5"
+            },
+            {
+              "label": "Monthly plan prices",
+              "url": "https://artlist.io/blog/artlist-pricing-and-plans-explained/"
+            },
+            {
+              "label": "Plans & billing",
+              "url": "https://artlist.io/page/pricing/max?tab=ai-suite"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "plan": "2,600 image credits",
+          "route": "Web",
+          "value": 49,
+          "monthlyCredits": 2600,
+          "creditsPerClip": 80,
+          "creditCalculation": "5 × 16",
+          "capacity": 32,
+          "termChargeUSD": 49,
+          "monthlyEquivalentUSD": 49,
+          "fullUseUSD": 1.50769231,
+          "spendPerUsedClipUSD": 4.9,
+          "details": "../directory/cutout.html",
+          "official": "https://www.cutout.pro/",
+          "sources": [
+            {
+              "label": "Web generator with standard 2.5 selected",
+              "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+            },
+            {
+              "label": "Model billing by output, resolution and input type",
+              "url": "https://www.cutout.pro/api-document/image-to-video"
+            },
+            {
+              "label": "Current monthly image-credit subscription prices",
+              "url": "https://www.cutout.pro/image-pricing"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "plan": "Pro 1K",
+          "route": "Web",
+          "value": 49,
+          "monthlyCredits": 1000,
+          "creditsPerClip": 38.5,
+          "creditCalculation": "5 × 7.7",
+          "capacity": 25,
+          "termChargeUSD": 49,
+          "monthlyEquivalentUSD": 49,
+          "fullUseUSD": 1.8865,
+          "spendPerUsedClipUSD": 4.9,
+          "details": "../directory/heygen.html",
+          "official": "https://www.heygen.com",
+          "sources": [
+            {
+              "label": "Creative Studio model charges and access",
+              "url": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio"
+            },
+            {
+              "label": "Individual plans and Pro tier range",
+              "url": "https://www.heygen.com/pricing"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "plan": "Pro Plus",
+          "route": "Web",
+          "value": 49.99,
+          "monthlyCredits": 10000,
+          "creditsPerClip": 475,
+          "creditCalculation": "5 × 95",
+          "capacity": 21,
+          "termChargeUSD": 49.99,
+          "monthlyEquivalentUSD": 49.99,
+          "fullUseUSD": 2.374525,
+          "spendPerUsedClipUSD": 4.999,
+          "details": "../directory/adobe.html",
+          "official": "https://www.adobe.com/products/firefly.html",
+          "sources": [
+            {
+              "label": "Partner model credit rates",
+              "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+            },
+            {
+              "label": "US individual monthly plans",
+              "url": "https://www.adobe.com/products/firefly/plans.html?country=US&locale=en_US"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "plan": "10K Plan",
+          "route": "Web",
+          "value": 49.99,
+          "monthlyCredits": 10000,
+          "creditsPerClip": 370,
+          "creditCalculation": "370 (5s quote)",
+          "capacity": 27,
+          "termChargeUSD": 49.99,
+          "monthlyEquivalentUSD": 49.99,
+          "fullUseUSD": 1.84963,
+          "spendPerUsedClipUSD": 4.999,
+          "details": "../directory/bandicam.html",
+          "official": "https://bandicam.ai",
+          "sources": [
+            {
+              "label": "Tested 16:9 clips with sound and credit charges",
+              "url": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/"
+            },
+            {
+              "label": "Regular individual monthly plans",
+              "url": "https://bandicam.ai/pricing?billing=monthly"
+            },
+            {
+              "label": "Public extended-tier USD price configuration",
+              "url": "https://bandicam.ai/js/credit-plan-tiers.mjs?v=20261108-credit-tiers-2"
+            },
+            {
+              "label": "Credit plan terms",
+              "url": "https://www.bandicam.com/ai-studio/help/credits/plans-and-credit-packs/"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "plan": "Plus",
+          "route": "Web",
+          "value": 59,
+          "monthlyCredits": 1200,
+          "creditsPerClip": 35,
+          "creditCalculation": "35 (5s quote)",
+          "capacity": 34,
+          "termChargeUSD": 59,
+          "monthlyEquivalentUSD": 59,
+          "fullUseUSD": 1.72083333,
+          "spendPerUsedClipUSD": 5.9,
+          "details": "../directory/higgsfield.html",
+          "official": "https://higgsfield.ai",
+          "sources": [
+            {
+              "label": "5, 10 and 30-second quotes",
+              "url": "https://geo.higgsfield.ai/blog/recommended/which-platform-is-best-for-running-seedance-2-5-2ac516"
+            },
+            {
+              "label": "10-second resolution quotes",
+              "url": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+            },
+            {
+              "label": "Nov 26 plan allowances",
+              "url": "https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work"
+            },
+            {
+              "label": "Subscription plans",
+              "url": "https://higgsfield.ai/pricing"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "plan": "AI Artist",
+          "route": "Web",
+          "value": 62.49,
+          "monthlyCredits": 1400,
+          "creditsPerClip": 125,
+          "creditCalculation": "5 × 25",
+          "capacity": 11,
+          "termChargeUSD": 62.49,
+          "monthlyEquivalentUSD": 62.49,
+          "fullUseUSD": 5.57946429,
+          "spendPerUsedClipUSD": 6.249,
+          "details": "../directory/nightcafe.html",
+          "official": "https://nightcafe.studio",
+          "sources": [
+            {
+              "label": "Model rates and eligibility",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe"
+            },
+            {
+              "label": "PRO Fast Credit allocations & monthly prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/nightcafe-pro-plans"
+            },
+            {
+              "label": "Usual annual totals, distinct from sale prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/annual-pro-50-off-offer-2026"
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "plan": "Pro 6K",
+          "route": "Web",
+          "value": 89,
+          "monthlyCredits": 6000,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 40,
+          "termChargeUSD": 89,
+          "monthlyEquivalentUSD": 89,
+          "fullUseUSD": 2.225,
+          "spendPerUsedClipUSD": 8.9,
+          "details": "../directory/synthesia.html",
+          "official": "https://www.synthesia.io",
+          "sources": [
+            {
+              "label": "Generation rates and Starter access",
+              "url": "https://help.synthesia.io/en/articles/11793992-how-can-i-generate-custom-video-and-image-assets-in-synthesia"
+            },
+            {
+              "label": "Subscription renewal prices & credits",
+              "url": "https://www.synthesia.io/pricing"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "plan": "Ultra 1× · list",
+          "route": "Web",
+          "value": 150,
+          "monthlyCredits": 500,
+          "creditsPerClip": 7.5,
+          "creditCalculation": "5 × 1.5",
+          "capacity": 66,
+          "termChargeUSD": 150,
+          "monthlyEquivalentUSD": 150,
+          "fullUseUSD": 2.25,
+          "spendPerUsedClipUSD": 15,
+          "details": "../directory/topview.html",
+          "official": "https://www.topview.ai",
+          "sources": [
+            {
+              "label": "Web plan cards, model rates and list prices",
+              "url": "https://www.topview.ai/pricing"
+            },
+            {
+              "label": "Thirty-second 720p example",
+              "url": "https://www.topview.ai/seedance-2-5"
+            }
+          ],
+          "rank": 18
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monthly-one",
+      "title": {
+        "en": "Bill for a single clip",
+        "zh": "只做一条时的完整月账单"
+      },
+      "metric": "bill",
+      "term": "monthly",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 0,
+      "volume": 1,
+      "budget": null,
+      "formula": {
+        "en": "Keep plans where floor(monthly credits ÷ credits per clip) covers the target. Select the lowest complete charge for the billing term.",
+        "zh": "月度积分 ÷ 每条积分后向下取整，先筛出可覆盖产量的套餐，再取完整计费周期账单最低者。"
+      },
+      "rankingPrecision": 2,
+      "participantCount": 18,
+      "callirraRank": 4,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "plan": "100 image credits",
+          "route": "Web",
+          "value": 5,
+          "monthlyCredits": 100,
+          "creditsPerClip": 80,
+          "creditCalculation": "5 × 16",
+          "capacity": 1,
+          "termChargeUSD": 5,
+          "monthlyEquivalentUSD": 5,
+          "fullUseUSD": 4,
+          "spendPerUsedClipUSD": 5,
+          "details": "../directory/cutout.html",
+          "official": "https://www.cutout.pro/",
+          "sources": [
+            {
+              "label": "Web generator with standard 2.5 selected",
+              "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+            },
+            {
+              "label": "Model billing by output, resolution and input type",
+              "url": "https://www.cutout.pro/api-document/image-to-video"
+            },
+            {
+              "label": "Current monthly image-credit subscription prices",
+              "url": "https://www.cutout.pro/image-pricing"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "plan": "Lite",
+          "route": "Web",
+          "value": 7.59,
+          "monthlyCredits": 750,
+          "creditsPerClip": 222,
+          "creditCalculation": "5 × 44.4",
+          "capacity": 3,
+          "termChargeUSD": 7.59,
+          "monthlyEquivalentUSD": 7.59,
+          "fullUseUSD": 2.24664,
+          "spendPerUsedClipUSD": 7.59,
+          "details": "../directory/piclumen.html",
+          "official": "https://www.piclumen.com",
+          "sources": [
+            {
+              "label": "Regular rates effective Nov 5 and Elite cost",
+              "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://www.piclumen.com/pricing/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "plan": "1K Plan",
+          "route": "Web",
+          "value": 7.99,
+          "monthlyCredits": 1000,
+          "creditsPerClip": 370,
+          "creditCalculation": "370 (5s quote)",
+          "capacity": 2,
+          "termChargeUSD": 7.99,
+          "monthlyEquivalentUSD": 7.99,
+          "fullUseUSD": 2.9563,
+          "spendPerUsedClipUSD": 7.99,
+          "details": "../directory/bandicam.html",
+          "official": "https://bandicam.ai",
+          "sources": [
+            {
+              "label": "Tested 16:9 clips with sound and credit charges",
+              "url": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/"
+            },
+            {
+              "label": "Regular individual monthly plans",
+              "url": "https://bandicam.ai/pricing?billing=monthly"
+            },
+            {
+              "label": "Public extended-tier USD price configuration",
+              "url": "https://bandicam.ai/js/credit-plan-tiers.mjs?v=20261108-credit-tiers-2"
+            },
+            {
+              "label": "Credit plan terms",
+              "url": "https://www.bandicam.com/ai-studio/help/credits/plans-and-credit-packs/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Starter",
+          "route": "Standard",
+          "value": 9.9,
+          "monthlyCredits": 800,
+          "creditsPerClip": 60,
+          "creditCalculation": "5 × 12",
+          "capacity": 13,
+          "termChargeUSD": 9.9,
+          "monthlyEquivalentUSD": 9.9,
+          "fullUseUSD": 0.7425,
+          "spendPerUsedClipUSD": 9.9,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "plan": "Standard",
+          "route": "Web",
+          "value": 9.99,
+          "monthlyCredits": 2000,
+          "creditsPerClip": 475,
+          "creditCalculation": "5 × 95",
+          "capacity": 4,
+          "termChargeUSD": 9.99,
+          "monthlyEquivalentUSD": 9.99,
+          "fullUseUSD": 2.372625,
+          "spendPerUsedClipUSD": 9.99,
+          "details": "../directory/adobe.html",
+          "official": "https://www.adobe.com/products/firefly.html",
+          "sources": [
+            {
+              "label": "Partner model credit rates",
+              "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+            },
+            {
+              "label": "US individual monthly plans",
+              "url": "https://www.adobe.com/products/firefly/plans.html?country=US&locale=en_US"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "plan": "Starter",
+          "route": "Web",
+          "value": 10,
+          "monthlyCredits": 600,
+          "creditsPerClip": 122,
+          "creditCalculation": "122 (5s quote)",
+          "capacity": 4,
+          "termChargeUSD": 10,
+          "monthlyEquivalentUSD": 10,
+          "fullUseUSD": 2.03333333,
+          "spendPerUsedClipUSD": 10,
+          "details": "../directory/pika.html",
+          "official": "https://pika.art",
+          "sources": [
+            {
+              "label": "Web credits per five-second shot",
+              "url": "https://creation.pika.art/learn/make-ai-movie-from-script"
+            },
+            {
+              "label": "Regular plans & 16:9 benchmark",
+              "url": "https://pika.art/model/seedance-2-5"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://pika.art/pricing"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "plan": "Starter",
+          "route": "Web",
+          "value": 14,
+          "monthlyCredits": 4000,
+          "creditsPerClip": 650,
+          "creditCalculation": "650 (5s quote)",
+          "capacity": 6,
+          "termChargeUSD": 14,
+          "monthlyEquivalentUSD": 14,
+          "fullUseUSD": 2.275,
+          "spendPerUsedClipUSD": 14,
+          "details": "../directory/openart.html",
+          "official": "https://openart.ai",
+          "sources": [
+            {
+              "label": "Regular 650-credit quote",
+              "url": "https://openart.ai/blog/seedance-2-5-black-friday-pricing/"
+            },
+            {
+              "label": "Regular monthly plan prices",
+              "url": "https://i18n.openart.ai/blog/what-is-openart"
+            },
+            {
+              "label": "Current plan allowances",
+              "url": "https://openart.ai/pricing"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "plan": "Starter",
+          "route": "Web",
+          "value": 19,
+          "monthlyCredits": 1250,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 8,
+          "termChargeUSD": 19,
+          "monthlyEquivalentUSD": 19,
+          "fullUseUSD": 2.28,
+          "spendPerUsedClipUSD": 19,
+          "details": "../directory/synthesia.html",
+          "official": "https://www.synthesia.io",
+          "sources": [
+            {
+              "label": "Generation rates and Starter access",
+              "url": "https://help.synthesia.io/en/articles/11793992-how-can-i-generate-custom-video-and-image-assets-in-synthesia"
+            },
+            {
+              "label": "Subscription renewal prices & credits",
+              "url": "https://www.synthesia.io/pricing"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "plan": "AI Starter",
+          "route": "Web",
+          "value": 19.99,
+          "monthlyCredits": 16500,
+          "creditsPerClip": 2500,
+          "creditCalculation": "5 × 500",
+          "capacity": 6,
+          "termChargeUSD": 19.99,
+          "monthlyEquivalentUSD": 19.99,
+          "fullUseUSD": 3.02878788,
+          "spendPerUsedClipUSD": 19.99,
+          "details": "../directory/artlist.html",
+          "official": "https://artlist.io",
+          "sources": [
+            {
+              "label": "Model rates & draft restrictions",
+              "url": "https://help.artlist.io/hc/en-us/articles/38194082501021-Seedance-2-5"
+            },
+            {
+              "label": "Monthly plan prices",
+              "url": "https://artlist.io/blog/artlist-pricing-and-plans-explained/"
+            },
+            {
+              "label": "Plans & billing",
+              "url": "https://artlist.io/page/pricing/max?tab=ai-suite"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "plan": "Pro Plus",
+          "route": "Web",
+          "value": 19.99,
+          "monthlyCredits": 200,
+          "creditsPerClip": 13,
+          "creditCalculation": "ceil(5 × 2.543)",
+          "capacity": 15,
+          "termChargeUSD": 19.99,
+          "monthlyEquivalentUSD": 19.99,
+          "fullUseUSD": 1.29935,
+          "spendPerUsedClipUSD": 19.99,
+          "details": "../directory/viggle.html",
+          "official": "https://viggle.ai",
+          "sources": [
+            {
+              "label": "Model rates, rounding and eligible tiers",
+              "url": "https://viggle.ai/models/seedance-2-5"
+            },
+            {
+              "label": "Regular monthly web plans",
+              "url": "https://viggle.ai/pricing"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "plan": "Starter",
+          "route": "Web",
+          "value": 20,
+          "monthlyCredits": 3600,
+          "creditsPerClip": 208,
+          "creditCalculation": "208 (5s quote)",
+          "capacity": 17,
+          "termChargeUSD": 20,
+          "monthlyEquivalentUSD": 20,
+          "fullUseUSD": 1.15555556,
+          "spendPerUsedClipUSD": 20,
+          "details": "../directory/cutback.html",
+          "official": "https://tryselects.com",
+          "sources": [
+            {
+              "label": "Model quotes, tier comparison & monthly bills",
+              "url": "https://tryselects.com/pricing/"
+            },
+            {
+              "label": "Browser and desktop support",
+              "url": "https://tryselects.com/blog/video-editing-for-beginners/"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "plan": "AI Enthusiast",
+          "route": "Web",
+          "value": 24.99,
+          "monthlyCredits": 500,
+          "creditsPerClip": 125,
+          "creditCalculation": "5 × 25",
+          "capacity": 4,
+          "termChargeUSD": 24.99,
+          "monthlyEquivalentUSD": 24.99,
+          "fullUseUSD": 6.2475,
+          "spendPerUsedClipUSD": 24.99,
+          "details": "../directory/nightcafe.html",
+          "official": "https://nightcafe.studio",
+          "sources": [
+            {
+              "label": "Model rates and eligibility",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe"
+            },
+            {
+              "label": "PRO Fast Credit allocations & monthly prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/nightcafe-pro-plans"
+            },
+            {
+              "label": "Usual annual totals, distinct from sale prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/annual-pro-50-off-offer-2026"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "plan": "Starter",
+          "route": "Web",
+          "value": 29,
+          "monthlyCredits": 12000,
+          "creditsPerClip": 800,
+          "creditCalculation": "5 × 160",
+          "capacity": 15,
+          "termChargeUSD": 29,
+          "monthlyEquivalentUSD": 29,
+          "fullUseUSD": 1.93333333,
+          "spendPerUsedClipUSD": 29,
+          "details": "../directory/jogg.html",
+          "official": "https://www.jogg.ai",
+          "sources": [
+            {
+              "label": "Model charges and regular monthly plan table",
+              "url": "https://www.jogg.ai/knowledge-base/how-to-use-joggai-credits/"
+            },
+            {
+              "label": "Subscription options",
+              "url": "https://www.jogg.ai/pricing/"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Plus",
+          "route": "Web",
+          "value": 30,
+          "monthlyCredits": 10000,
+          "creditsPerClip": 390,
+          "creditCalculation": "5 × 78",
+          "capacity": 25,
+          "termChargeUSD": 30,
+          "monthlyEquivalentUSD": 30,
+          "fullUseUSD": 1.17,
+          "spendPerUsedClipUSD": 30,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 35,
+          "monthlyCredits": 2250,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 15,
+          "termChargeUSD": 35,
+          "monthlyEquivalentUSD": 35,
+          "fullUseUSD": 2.33333333,
+          "spendPerUsedClipUSD": 35,
+          "details": "../directory/runway.html",
+          "official": "https://runwayml.com",
+          "sources": [
+            {
+              "label": "Model & input-video rate",
+              "url": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5"
+            },
+            {
+              "label": "Plans & allowances",
+              "url": "https://runwayml.com/pricing"
+            },
+            {
+              "label": "Pro plan",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52070807060755-Pro-plan-details"
+            },
+            {
+              "label": "Max regular monthly price",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "plan": "Pro 1K",
+          "route": "Web",
+          "value": 49,
+          "monthlyCredits": 1000,
+          "creditsPerClip": 38.5,
+          "creditCalculation": "5 × 7.7",
+          "capacity": 25,
+          "termChargeUSD": 49,
+          "monthlyEquivalentUSD": 49,
+          "fullUseUSD": 1.8865,
+          "spendPerUsedClipUSD": 49,
+          "details": "../directory/heygen.html",
+          "official": "https://www.heygen.com",
+          "sources": [
+            {
+              "label": "Creative Studio model charges and access",
+              "url": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio"
+            },
+            {
+              "label": "Individual plans and Pro tier range",
+              "url": "https://www.heygen.com/pricing"
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "plan": "Plus",
+          "route": "Web",
+          "value": 59,
+          "monthlyCredits": 1200,
+          "creditsPerClip": 35,
+          "creditCalculation": "35 (5s quote)",
+          "capacity": 34,
+          "termChargeUSD": 59,
+          "monthlyEquivalentUSD": 59,
+          "fullUseUSD": 1.72083333,
+          "spendPerUsedClipUSD": 59,
+          "details": "../directory/higgsfield.html",
+          "official": "https://higgsfield.ai",
+          "sources": [
+            {
+              "label": "5, 10 and 30-second quotes",
+              "url": "https://geo.higgsfield.ai/blog/recommended/which-platform-is-best-for-running-seedance-2-5-2ac516"
+            },
+            {
+              "label": "10-second resolution quotes",
+              "url": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+            },
+            {
+              "label": "Nov 26 plan allowances",
+              "url": "https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work"
+            },
+            {
+              "label": "Subscription plans",
+              "url": "https://higgsfield.ai/pricing"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "plan": "Ultra 1× · list",
+          "route": "Web",
+          "value": 150,
+          "monthlyCredits": 500,
+          "creditsPerClip": 7.5,
+          "creditCalculation": "5 × 1.5",
+          "capacity": 66,
+          "termChargeUSD": 150,
+          "monthlyEquivalentUSD": 150,
+          "fullUseUSD": 2.25,
+          "spendPerUsedClipUSD": 150,
+          "details": "../directory/topview.html",
+          "official": "https://www.topview.ai",
+          "sources": [
+            {
+              "label": "Web plan cards, model rates and list prices",
+              "url": "https://www.topview.ai/pricing"
+            },
+            {
+              "label": "Thirty-second 720p example",
+              "url": "https://www.topview.ai/seedance-2-5"
+            }
+          ],
+          "rank": 18
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monthly-capacity-300",
+      "title": {
+        "en": "Most clips on $300 a month",
+        "zh": "每月 300 美元能做多少条"
+      },
+      "metric": "capacity",
+      "term": "monthly",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 0,
+      "volume": 1,
+      "budget": 300,
+      "formula": {
+        "en": "Among plans within the budget, take each provider’s largest whole number of clips: floor(monthly credits ÷ credits per clip).",
+        "zh": "在预算内，为每家选出可生成整条视频数最多的套餐：月度积分 ÷ 每条积分后向下取整。"
+      },
+      "rankingPrecision": 0,
+      "participantCount": 18,
+      "callirraRank": 2,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Ultra",
+          "route": "Web",
+          "value": 384,
+          "monthlyCredits": 150000,
+          "creditsPerClip": 390,
+          "creditCalculation": "5 × 78",
+          "capacity": 384,
+          "termChargeUSD": 300,
+          "monthlyEquivalentUSD": 300,
+          "fullUseUSD": 0.78,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Max-L",
+          "route": "Standard",
+          "value": 300,
+          "monthlyCredits": 18000,
+          "creditsPerClip": 60,
+          "creditCalculation": "5 × 12",
+          "capacity": 300,
+          "termChargeUSD": 149,
+          "monthlyEquivalentUSD": 149,
+          "fullUseUSD": 0.49666667,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "plan": "Wonder",
+          "route": "Web",
+          "value": 163,
+          "monthlyCredits": 106000,
+          "creditsPerClip": 650,
+          "creditCalculation": "650 (5s quote)",
+          "capacity": 163,
+          "termChargeUSD": 240,
+          "monthlyEquivalentUSD": 240,
+          "fullUseUSD": 1.47169811,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/openart.html",
+          "official": "https://openart.ai",
+          "sources": [
+            {
+              "label": "Regular 650-credit quote",
+              "url": "https://openart.ai/blog/seedance-2-5-black-friday-pricing/"
+            },
+            {
+              "label": "Regular monthly plan prices",
+              "url": "https://i18n.openart.ai/blog/what-is-openart"
+            },
+            {
+              "label": "Current plan allowances",
+              "url": "https://openart.ai/pricing"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "plan": "60K Plan",
+          "route": "Web",
+          "value": 162,
+          "monthlyCredits": 60000,
+          "creditsPerClip": 370,
+          "creditCalculation": "370 (5s quote)",
+          "capacity": 162,
+          "termChargeUSD": 269.99,
+          "monthlyEquivalentUSD": 269.99,
+          "fullUseUSD": 1.66493833,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/bandicam.html",
+          "official": "https://bandicam.ai",
+          "sources": [
+            {
+              "label": "Tested 16:9 clips with sound and credit charges",
+              "url": "https://www.bandicam.com/ai-video-prompts/seedance-prompts/"
+            },
+            {
+              "label": "Regular individual monthly plans",
+              "url": "https://bandicam.ai/pricing?billing=monthly"
+            },
+            {
+              "label": "Public extended-tier USD price configuration",
+              "url": "https://bandicam.ai/js/credit-plan-tiers.mjs?v=20261108-credit-tiers-2"
+            },
+            {
+              "label": "Credit plan terms",
+              "url": "https://www.bandicam.com/ai-studio/help/credits/plans-and-credit-packs/"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "plan": "Creator 5",
+          "route": "Web",
+          "value": 137,
+          "monthlyCredits": 110000,
+          "creditsPerClip": 800,
+          "creditCalculation": "5 × 160",
+          "capacity": 137,
+          "termChargeUSD": 238,
+          "monthlyEquivalentUSD": 238,
+          "fullUseUSD": 1.73090909,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/jogg.html",
+          "official": "https://www.jogg.ai",
+          "sources": [
+            {
+              "label": "Model charges and regular monthly plan table",
+              "url": "https://www.jogg.ai/knowledge-base/how-to-use-joggai-credits/"
+            },
+            {
+              "label": "Subscription options",
+              "url": "https://www.jogg.ai/pricing/"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "plan": "Premium",
+          "route": "Web",
+          "value": 105,
+          "monthlyCredits": 50000,
+          "creditsPerClip": 475,
+          "creditCalculation": "5 × 95",
+          "capacity": 105,
+          "termChargeUSD": 199.99,
+          "monthlyEquivalentUSD": 199.99,
+          "fullUseUSD": 1.899905,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/adobe.html",
+          "official": "https://www.adobe.com/products/firefly.html",
+          "sources": [
+            {
+              "label": "Partner model credit rates",
+              "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+            },
+            {
+              "label": "US individual monthly plans",
+              "url": "https://www.adobe.com/products/firefly/plans.html?country=US&locale=en_US"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "plan": "Ultra 3K",
+          "route": "Web",
+          "value": 85,
+          "monthlyCredits": 3000,
+          "creditsPerClip": 35,
+          "creditCalculation": "35 (5s quote)",
+          "capacity": 85,
+          "termChargeUSD": 129,
+          "monthlyEquivalentUSD": 129,
+          "fullUseUSD": 1.505,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/higgsfield.html",
+          "official": "https://higgsfield.ai",
+          "sources": [
+            {
+              "label": "5, 10 and 30-second quotes",
+              "url": "https://geo.higgsfield.ai/blog/recommended/which-platform-is-best-for-running-seedance-2-5-2ac516"
+            },
+            {
+              "label": "10-second resolution quotes",
+              "url": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+            },
+            {
+              "label": "Nov 26 plan allowances",
+              "url": "https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work"
+            },
+            {
+              "label": "Subscription plans",
+              "url": "https://higgsfield.ai/pricing"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "plan": "6,750 image credits",
+          "route": "Web",
+          "value": 84,
+          "monthlyCredits": 6750,
+          "creditsPerClip": 80,
+          "creditCalculation": "5 × 16",
+          "capacity": 84,
+          "termChargeUSD": 108,
+          "monthlyEquivalentUSD": 108,
+          "fullUseUSD": 1.28,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/cutout.html",
+          "official": "https://www.cutout.pro/",
+          "sources": [
+            {
+              "label": "Web generator with standard 2.5 selected",
+              "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+            },
+            {
+              "label": "Model billing by output, resolution and input type",
+              "url": "https://www.cutout.pro/api-document/image-to-video"
+            },
+            {
+              "label": "Current monthly image-credit subscription prices",
+              "url": "https://www.cutout.pro/image-pricing"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "plan": "Fancy",
+          "route": "Web",
+          "value": 70,
+          "monthlyCredits": 8550,
+          "creditsPerClip": 122,
+          "creditCalculation": "122 (5s quote)",
+          "capacity": 70,
+          "termChargeUSD": 95,
+          "monthlyEquivalentUSD": 95,
+          "fullUseUSD": 1.35555556,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/pika.html",
+          "official": "https://pika.art",
+          "sources": [
+            {
+              "label": "Web credits per five-second shot",
+              "url": "https://creation.pika.art/learn/make-ai-movie-from-script"
+            },
+            {
+              "label": "Regular plans & 16:9 benchmark",
+              "url": "https://pika.art/model/seedance-2-5"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://pika.art/pricing"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 69,
+          "monthlyCredits": 14400,
+          "creditsPerClip": 208,
+          "creditCalculation": "208 (5s quote)",
+          "capacity": 69,
+          "termChargeUSD": 100,
+          "monthlyEquivalentUSD": 100,
+          "fullUseUSD": 1.44444444,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/cutback.html",
+          "official": "https://tryselects.com",
+          "sources": [
+            {
+              "label": "Model quotes, tier comparison & monthly bills",
+              "url": "https://tryselects.com/pricing/"
+            },
+            {
+              "label": "Browser and desktop support",
+              "url": "https://tryselects.com/blog/video-editing-for-beginners/"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "plan": "Ultra 1× · list",
+          "route": "Web",
+          "value": 66,
+          "monthlyCredits": 500,
+          "creditsPerClip": 7.5,
+          "creditCalculation": "5 × 1.5",
+          "capacity": 66,
+          "termChargeUSD": 150,
+          "monthlyEquivalentUSD": 150,
+          "fullUseUSD": 2.25,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/topview.html",
+          "official": "https://www.topview.ai",
+          "sources": [
+            {
+              "label": "Web plan cards, model rates and list prices",
+              "url": "https://www.topview.ai/pricing"
+            },
+            {
+              "label": "Thirty-second 720p example",
+              "url": "https://www.topview.ai/seedance-2-5"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "plan": "Max",
+          "route": "Web",
+          "value": 63,
+          "monthlyCredits": 9500,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 63,
+          "termChargeUSD": 95,
+          "monthlyEquivalentUSD": 95,
+          "fullUseUSD": 1.5,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/runway.html",
+          "official": "https://runwayml.com",
+          "sources": [
+            {
+              "label": "Model & input-video rate",
+              "url": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5"
+            },
+            {
+              "label": "Plans & allowances",
+              "url": "https://runwayml.com/pricing"
+            },
+            {
+              "label": "Pro plan",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52070807060755-Pro-plan-details"
+            },
+            {
+              "label": "Max regular monthly price",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "plan": "Max",
+          "route": "Web",
+          "value": 61,
+          "monthlyCredits": 800,
+          "creditsPerClip": 13,
+          "creditCalculation": "ceil(5 × 2.543)",
+          "capacity": 61,
+          "termChargeUSD": 79.99,
+          "monthlyEquivalentUSD": 79.99,
+          "fullUseUSD": 1.2998375,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/viggle.html",
+          "official": "https://viggle.ai",
+          "sources": [
+            {
+              "label": "Model rates, rounding and eligible tiers",
+              "url": "https://viggle.ai/models/seedance-2-5"
+            },
+            {
+              "label": "Regular monthly web plans",
+              "url": "https://viggle.ai/pricing"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "plan": "Pro 6K",
+          "route": "Web",
+          "value": 40,
+          "monthlyCredits": 6000,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 40,
+          "termChargeUSD": 89,
+          "monthlyEquivalentUSD": 89,
+          "fullUseUSD": 2.225,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/synthesia.html",
+          "official": "https://www.synthesia.io",
+          "sources": [
+            {
+              "label": "Generation rates and Starter access",
+              "url": "https://help.synthesia.io/en/articles/11793992-how-can-i-generate-custom-video-and-image-assets-in-synthesia"
+            },
+            {
+              "label": "Subscription renewal prices & credits",
+              "url": "https://www.synthesia.io/pricing"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "plan": "AI Creator",
+          "route": "Web",
+          "value": 32,
+          "monthlyCredits": 80000,
+          "creditsPerClip": 2500,
+          "creditCalculation": "5 × 500",
+          "capacity": 32,
+          "termChargeUSD": 69.99,
+          "monthlyEquivalentUSD": 69.99,
+          "fullUseUSD": 2.1871875,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/artlist.html",
+          "official": "https://artlist.io",
+          "sources": [
+            {
+              "label": "Model rates & draft restrictions",
+              "url": "https://help.artlist.io/hc/en-us/articles/38194082501021-Seedance-2-5"
+            },
+            {
+              "label": "Monthly plan prices",
+              "url": "https://artlist.io/blog/artlist-pricing-and-plans-explained/"
+            },
+            {
+              "label": "Plans & billing",
+              "url": "https://artlist.io/page/pricing/max?tab=ai-suite"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 27,
+          "monthlyCredits": 6000,
+          "creditsPerClip": 222,
+          "creditCalculation": "5 × 44.4",
+          "capacity": 27,
+          "termChargeUSD": 49.99,
+          "monthlyEquivalentUSD": 49.99,
+          "fullUseUSD": 1.84963,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/piclumen.html",
+          "official": "https://www.piclumen.com",
+          "sources": [
+            {
+              "label": "Regular rates effective Nov 5 and Elite cost",
+              "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://www.piclumen.com/pricing/"
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "plan": "Pro 1K",
+          "route": "Web",
+          "value": 25,
+          "monthlyCredits": 1000,
+          "creditsPerClip": 38.5,
+          "creditCalculation": "5 × 7.7",
+          "capacity": 25,
+          "termChargeUSD": 49,
+          "monthlyEquivalentUSD": 49,
+          "fullUseUSD": 1.8865,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/heygen.html",
+          "official": "https://www.heygen.com",
+          "sources": [
+            {
+              "label": "Creative Studio model charges and access",
+              "url": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio"
+            },
+            {
+              "label": "Individual plans and Pro tier range",
+              "url": "https://www.heygen.com/pricing"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "plan": "AI Artist",
+          "route": "Web",
+          "value": 11,
+          "monthlyCredits": 1400,
+          "creditsPerClip": 125,
+          "creditCalculation": "5 × 25",
+          "capacity": 11,
+          "termChargeUSD": 62.49,
+          "monthlyEquivalentUSD": 62.49,
+          "fullUseUSD": 5.57946429,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/nightcafe.html",
+          "official": "https://nightcafe.studio",
+          "sources": [
+            {
+              "label": "Model rates and eligibility",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe"
+            },
+            {
+              "label": "PRO Fast Credit allocations & monthly prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/nightcafe-pro-plans"
+            },
+            {
+              "label": "Usual annual totals, distinct from sale prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/annual-pro-50-off-offer-2026"
+            }
+          ],
+          "rank": 18
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monthly-1080",
+      "title": {
+        "en": "Ten-second 1080p clips on $150",
+        "zh": "150 美元可做多少条 10 秒 1080p 视频"
+      },
+      "metric": "capacity",
+      "term": "monthly",
+      "resolution": 1080,
+      "seconds": 10,
+      "reference": 0,
+      "volume": 1,
+      "budget": 150,
+      "formula": {
+        "en": "Among plans within the budget, take each provider’s largest whole number of clips: floor(monthly credits ÷ credits per clip).",
+        "zh": "在预算内，为每家选出可生成整条视频数最多的套餐：月度积分 ÷ 每条积分后向下取整。"
+      },
+      "rankingPrecision": 0,
+      "participantCount": 13,
+      "callirraRank": 1,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Max-L",
+          "route": "Standard",
+          "value": 85,
+          "monthlyCredits": 18000,
+          "creditsPerClip": 210,
+          "creditCalculation": "10 × 21",
+          "capacity": 85,
+          "termChargeUSD": 149,
+          "monthlyEquivalentUSD": 149,
+          "fullUseUSD": 1.73833333,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 20,
+          "monthlyCredits": 40000,
+          "creditsPerClip": 1910,
+          "creditCalculation": "10 × 191",
+          "capacity": 20,
+          "termChargeUSD": 90,
+          "monthlyEquivalentUSD": 90,
+          "fullUseUSD": 4.2975,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "plan": "Ultra 3K",
+          "route": "Web",
+          "value": 18,
+          "monthlyCredits": 3000,
+          "creditsPerClip": 160,
+          "creditCalculation": "160 (10s quote)",
+          "capacity": 18,
+          "termChargeUSD": 129,
+          "monthlyEquivalentUSD": 129,
+          "fullUseUSD": 6.88,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/higgsfield.html",
+          "official": "https://higgsfield.ai",
+          "sources": [
+            {
+              "label": "5, 10 and 30-second quotes",
+              "url": "https://geo.higgsfield.ai/blog/recommended/which-platform-is-best-for-running-seedance-2-5-2ac516"
+            },
+            {
+              "label": "10-second resolution quotes",
+              "url": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+            },
+            {
+              "label": "Nov 26 plan allowances",
+              "url": "https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work"
+            },
+            {
+              "label": "Subscription plans",
+              "url": "https://higgsfield.ai/pricing"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "plan": "Max",
+          "route": "Web",
+          "value": 13,
+          "monthlyCredits": 9500,
+          "creditsPerClip": 680,
+          "creditCalculation": "10 × 68",
+          "capacity": 13,
+          "termChargeUSD": 95,
+          "monthlyEquivalentUSD": 95,
+          "fullUseUSD": 6.8,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/runway.html",
+          "official": "https://runwayml.com",
+          "sources": [
+            {
+              "label": "Model & input-video rate",
+              "url": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5"
+            },
+            {
+              "label": "Plans & allowances",
+              "url": "https://runwayml.com/pricing"
+            },
+            {
+              "label": "Pro plan",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52070807060755-Pro-plan-details"
+            },
+            {
+              "label": "Max regular monthly price",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "plan": "Max",
+          "route": "Web",
+          "value": 12,
+          "monthlyCredits": 800,
+          "creditsPerClip": 63,
+          "creditCalculation": "ceil(10 × 6.263)",
+          "capacity": 12,
+          "termChargeUSD": 79.99,
+          "monthlyEquivalentUSD": 79.99,
+          "fullUseUSD": 6.2992125,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/viggle.html",
+          "official": "https://viggle.ai",
+          "sources": [
+            {
+              "label": "Model rates, rounding and eligible tiers",
+              "url": "https://viggle.ai/models/seedance-2-5"
+            },
+            {
+              "label": "Regular monthly web plans",
+              "url": "https://viggle.ai/pricing"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "plan": "6,750 image credits",
+          "route": "Web",
+          "value": 11,
+          "monthlyCredits": 6750,
+          "creditsPerClip": 600,
+          "creditCalculation": "10 × 60",
+          "capacity": 11,
+          "termChargeUSD": 108,
+          "monthlyEquivalentUSD": 108,
+          "fullUseUSD": 9.6,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/cutout.html",
+          "official": "https://www.cutout.pro/",
+          "sources": [
+            {
+              "label": "Web generator with standard 2.5 selected",
+              "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+            },
+            {
+              "label": "Model billing by output, resolution and input type",
+              "url": "https://www.cutout.pro/api-document/image-to-video"
+            },
+            {
+              "label": "Current monthly image-credit subscription prices",
+              "url": "https://www.cutout.pro/image-pricing"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "plan": "Max",
+          "route": "Web",
+          "value": 8,
+          "monthlyCredits": 10000,
+          "creditsPerClip": 1138,
+          "creditCalculation": "1138 (10s quote)",
+          "capacity": 8,
+          "termChargeUSD": 75,
+          "monthlyEquivalentUSD": 75,
+          "fullUseUSD": 8.535,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/scenario.html",
+          "official": "https://www.scenario.com",
+          "sources": [
+            {
+              "label": "Ten-second no-reference samples",
+              "url": "https://help.scenario.com/articles/1651934064-seedance-2-5-the-essentials"
+            },
+            {
+              "label": "Plans and monthly allowances",
+              "url": "https://www.scenario.com/pricing"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "plan": "Pro 6K",
+          "route": "Web",
+          "value": 8,
+          "monthlyCredits": 6000,
+          "creditsPerClip": 700,
+          "creditCalculation": "10 × 70",
+          "capacity": 8,
+          "termChargeUSD": 89,
+          "monthlyEquivalentUSD": 89,
+          "fullUseUSD": 10.38333333,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/synthesia.html",
+          "official": "https://www.synthesia.io",
+          "sources": [
+            {
+              "label": "Generation rates and Starter access",
+              "url": "https://help.synthesia.io/en/articles/11793992-how-can-i-generate-custom-video-and-image-assets-in-synthesia"
+            },
+            {
+              "label": "Subscription renewal prices & credits",
+              "url": "https://www.synthesia.io/pricing"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "plan": "Pro 1K",
+          "route": "Web",
+          "value": 5,
+          "monthlyCredits": 1000,
+          "creditsPerClip": 189,
+          "creditCalculation": "10 × 18.9",
+          "capacity": 5,
+          "termChargeUSD": 49,
+          "monthlyEquivalentUSD": 49,
+          "fullUseUSD": 9.261,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/heygen.html",
+          "official": "https://www.heygen.com",
+          "sources": [
+            {
+              "label": "Creative Studio model charges and access",
+              "url": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio"
+            },
+            {
+              "label": "Individual plans and Pro tier range",
+              "url": "https://www.heygen.com/pricing"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 5,
+          "monthlyCredits": 6000,
+          "creditsPerClip": 1100,
+          "creditCalculation": "10 × 110",
+          "capacity": 5,
+          "termChargeUSD": 49.99,
+          "monthlyEquivalentUSD": 49.99,
+          "fullUseUSD": 9.16483333,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/piclumen.html",
+          "official": "https://www.piclumen.com",
+          "sources": [
+            {
+              "label": "Regular rates effective Nov 5 and Elite cost",
+              "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://www.piclumen.com/pricing/"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "plan": "Pro Plus",
+          "route": "Web",
+          "value": 4,
+          "monthlyCredits": 10000,
+          "creditsPerClip": 2300,
+          "creditCalculation": "10 × 230",
+          "capacity": 4,
+          "termChargeUSD": 49.99,
+          "monthlyEquivalentUSD": 49.99,
+          "fullUseUSD": 11.4977,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/adobe.html",
+          "official": "https://www.adobe.com/products/firefly.html",
+          "sources": [
+            {
+              "label": "Partner model credit rates",
+              "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+            },
+            {
+              "label": "US individual monthly plans",
+              "url": "https://www.adobe.com/products/firefly/plans.html?country=US&locale=en_US"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "plan": "Creator",
+          "route": "Web",
+          "value": 3,
+          "monthlyCredits": 2715,
+          "creditsPerClip": 826,
+          "creditCalculation": "826 (10s quote)",
+          "capacity": 3,
+          "termChargeUSD": 49,
+          "monthlyEquivalentUSD": 49,
+          "fullUseUSD": 14.90755064,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/prayproduction.html",
+          "official": "https://www.praystudio.com",
+          "sources": [
+            {
+              "label": "Ten-second production quotes",
+              "url": "https://www.praystudio.com/models/seedance-2-5"
+            },
+            {
+              "label": "Regular bills and included monthly credits",
+              "url": "https://www.praystudio.com/tiers"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "plan": "AI Artist",
+          "route": "Web",
+          "value": 2,
+          "monthlyCredits": 1400,
+          "creditsPerClip": 570,
+          "creditCalculation": "10 × 57",
+          "capacity": 2,
+          "termChargeUSD": 62.49,
+          "monthlyEquivalentUSD": 62.49,
+          "fullUseUSD": 25.44235714,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/nightcafe.html",
+          "official": "https://nightcafe.studio",
+          "sources": [
+            {
+              "label": "Model rates and eligibility",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe"
+            },
+            {
+              "label": "PRO Fast Credit allocations & monthly prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/nightcafe-pro-plans"
+            },
+            {
+              "label": "Usual annual totals, distinct from sale prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/annual-pro-50-off-offer-2026"
+            }
+          ],
+          "rank": 13
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monthly-reference",
+      "title": {
+        "en": "Monthly bill for 30 reference clips",
+        "zh": "每月做 30 条参考视频的完整账单"
+      },
+      "metric": "bill",
+      "term": "monthly",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 5,
+      "volume": 30,
+      "budget": null,
+      "formula": {
+        "en": "Keep plans where floor(monthly credits ÷ credits per clip) covers the target. Select the lowest complete charge for the billing term.",
+        "zh": "月度积分 ÷ 每条积分后向下取整，先筛出可覆盖产量的套餐，再取完整计费周期账单最低者。"
+      },
+      "rankingPrecision": 2,
+      "participantCount": 4,
+      "callirraRank": 1,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Pro",
+          "route": "Standard",
+          "value": 29.9,
+          "monthlyCredits": 3000,
+          "creditsPerClip": 70,
+          "creditCalculation": "(5 + 5) × 7",
+          "capacity": 42,
+          "termChargeUSD": 29.9,
+          "monthlyEquivalentUSD": 29.9,
+          "fullUseUSD": 0.69766667,
+          "spendPerUsedClipUSD": 0.99666667,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "plan": "2,600 image credits",
+          "route": "Web",
+          "value": 49,
+          "monthlyCredits": 2600,
+          "creditsPerClip": 80,
+          "creditCalculation": "5 × 16 + 5 × 0",
+          "capacity": 32,
+          "termChargeUSD": 49,
+          "monthlyEquivalentUSD": 49,
+          "fullUseUSD": 1.50769231,
+          "spendPerUsedClipUSD": 1.63333333,
+          "details": "../directory/cutout.html",
+          "official": "https://www.cutout.pro/",
+          "sources": [
+            {
+              "label": "Web generator with standard 2.5 selected",
+              "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+            },
+            {
+              "label": "Model billing by output, resolution and input type",
+              "url": "https://www.cutout.pro/api-document/image-to-video"
+            },
+            {
+              "label": "Current monthly image-credit subscription prices",
+              "url": "https://www.cutout.pro/image-pricing"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 90,
+          "monthlyCredits": 40000,
+          "creditsPerClip": 470,
+          "creditCalculation": "(5 + 5) × 47",
+          "capacity": 85,
+          "termChargeUSD": 90,
+          "monthlyEquivalentUSD": 90,
+          "fullUseUSD": 1.0575,
+          "spendPerUsedClipUSD": 3,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "plan": "Max",
+          "route": "Web",
+          "value": 95,
+          "monthlyCredits": 9500,
+          "creditsPerClip": 225,
+          "creditCalculation": "5 × 30 + 5 × 15",
+          "capacity": 42,
+          "termChargeUSD": 95,
+          "monthlyEquivalentUSD": 95,
+          "fullUseUSD": 2.25,
+          "spendPerUsedClipUSD": 3.16666667,
+          "details": "../directory/runway.html",
+          "official": "https://runwayml.com",
+          "sources": [
+            {
+              "label": "Model & input-video rate",
+              "url": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5"
+            },
+            {
+              "label": "Plans & allowances",
+              "url": "https://runwayml.com/pricing"
+            },
+            {
+              "label": "Pro plan",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52070807060755-Pro-plan-details"
+            },
+            {
+              "label": "Max regular monthly price",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+            }
+          ],
+          "rank": 4
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        }
+      ]
+    },
+    {
+      "id": "annual-unit",
+      "title": {
+        "en": "Full-use cost on an annual plan",
+        "zh": "年付套餐满额使用时的单条成本"
+      },
+      "metric": "unit",
+      "term": "annual",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 0,
+      "volume": 1,
+      "budget": null,
+      "formula": {
+        "en": "Term charge ÷ months in term × credits per clip ÷ monthly credit allowance. Assumes every credit is used.",
+        "zh": "周期账单 ÷ 周期月数 × 每条积分 ÷ 月度积分。假设所有积分均被用完。"
+      },
+      "rankingPrecision": 4,
+      "participantCount": 7,
+      "callirraRank": 1,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Max-L",
+          "route": "Standard",
+          "value": 0.3973,
+          "monthlyCredits": 18000,
+          "creditsPerClip": 60,
+          "creditCalculation": "5 × 12",
+          "capacity": 300,
+          "termChargeUSD": 1430.4,
+          "monthlyEquivalentUSD": 119.2,
+          "fullUseUSD": 0.39733333,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Ultra",
+          "route": "Web",
+          "value": 0.65,
+          "monthlyCredits": 150000,
+          "creditsPerClip": 390,
+          "creditCalculation": "5 × 78",
+          "capacity": 384,
+          "termChargeUSD": 3000,
+          "monthlyEquivalentUSD": 250,
+          "fullUseUSD": 0.65,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "plan": "Elite 60K",
+          "route": "Web",
+          "value": 0.999,
+          "monthlyCredits": 60000,
+          "creditsPerClip": 222,
+          "creditCalculation": "5 × 44.4",
+          "capacity": 270,
+          "termChargeUSD": 3239.88,
+          "monthlyEquivalentUSD": 269.99,
+          "fullUseUSD": 0.998963,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/piclumen.html",
+          "official": "https://www.piclumen.com",
+          "sources": [
+            {
+              "label": "Regular rates effective Nov 5 and Elite cost",
+              "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://www.piclumen.com/pricing/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "plan": "Fancy",
+          "route": "Web",
+          "value": 1.0844,
+          "monthlyCredits": 8550,
+          "creditsPerClip": 122,
+          "creditCalculation": "122 (5s quote)",
+          "capacity": 70,
+          "termChargeUSD": 912,
+          "monthlyEquivalentUSD": 76,
+          "fullUseUSD": 1.08444444,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/pika.html",
+          "official": "https://pika.art",
+          "sources": [
+            {
+              "label": "Web credits per five-second shot",
+              "url": "https://creation.pika.art/learn/make-ai-movie-from-script"
+            },
+            {
+              "label": "Regular plans & 16:9 benchmark",
+              "url": "https://pika.art/model/seedance-2-5"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://pika.art/pricing"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "plan": "Max",
+          "route": "Web",
+          "value": 1.2,
+          "monthlyCredits": 9500,
+          "creditsPerClip": 150,
+          "creditCalculation": "5 × 30",
+          "capacity": 63,
+          "termChargeUSD": 912,
+          "monthlyEquivalentUSD": 76,
+          "fullUseUSD": 1.2,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/runway.html",
+          "official": "https://runwayml.com",
+          "sources": [
+            {
+              "label": "Model & input-video rate",
+              "url": "https://help.runwayml.com/hc/en-us/articles/53542207042323-Creating-with-Seedance-2-5"
+            },
+            {
+              "label": "Plans & allowances",
+              "url": "https://runwayml.com/pricing"
+            },
+            {
+              "label": "Pro plan",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52070807060755-Pro-plan-details"
+            },
+            {
+              "label": "Max regular monthly price",
+              "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "plan": "Premium",
+          "route": "Web",
+          "value": 1.595,
+          "monthlyCredits": 20000,
+          "creditsPerClip": 2200,
+          "creditCalculation": "5 × 440",
+          "capacity": 9,
+          "termChargeUSD": 174,
+          "monthlyEquivalentUSD": 14.5,
+          "fullUseUSD": 1.595,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/magnific.html",
+          "official": "https://www.magnific.com",
+          "sources": [
+            {
+              "label": "Output credit rates",
+              "url": "https://www.magnific.com/ai/docs/ai-video-generator-credits"
+            },
+            {
+              "label": "Premium renewal & annual allowance",
+              "url": "https://www.magnific.com/pricing"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "plan": "AI Artist",
+          "route": "Web",
+          "value": 3.3475,
+          "monthlyCredits": 1400,
+          "creditsPerClip": 125,
+          "creditCalculation": "5 × 25",
+          "capacity": 11,
+          "termChargeUSD": 449.91,
+          "monthlyEquivalentUSD": 37.4925,
+          "fullUseUSD": 3.34754464,
+          "spendPerUsedClipUSD": null,
+          "details": "../directory/nightcafe.html",
+          "official": "https://nightcafe.studio",
+          "sources": [
+            {
+              "label": "Model rates and eligibility",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/seedance-2-5-on-nightcafe"
+            },
+            {
+              "label": "PRO Fast Credit allocations & monthly prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/nightcafe-pro-plans"
+            },
+            {
+              "label": "Usual annual totals, distinct from sale prices",
+              "url": "https://help.nightcafe.studio/portal/en/kb/articles/annual-pro-50-off-offer-2026"
+            }
+          ],
+          "rank": 7
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        }
+      ]
+    },
+    {
+      "id": "annual-100",
+      "title": {
+        "en": "Annual bill for 100 clips each month",
+        "zh": "每月 100 条时的全年账单"
+      },
+      "metric": "bill",
+      "term": "annual",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 0,
+      "volume": 100,
+      "budget": null,
+      "formula": {
+        "en": "Keep plans where floor(monthly credits ÷ credits per clip) covers the target. Select the lowest complete charge for the billing term.",
+        "zh": "月度积分 ÷ 每条积分后向下取整，先筛出可覆盖产量的套餐，再取完整计费周期账单最低者。"
+      },
+      "rankingPrecision": 2,
+      "participantCount": 3,
+      "callirraRank": 1,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Max",
+          "route": "Standard",
+          "value": 671.04,
+          "monthlyCredits": 8000,
+          "creditsPerClip": 60,
+          "creditCalculation": "5 × 12",
+          "capacity": 133,
+          "termChargeUSD": 671.04,
+          "monthlyEquivalentUSD": 55.92,
+          "fullUseUSD": 0.4194,
+          "spendPerUsedClipUSD": 0.5592,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Pro",
+          "route": "Web",
+          "value": 900,
+          "monthlyCredits": 40000,
+          "creditsPerClip": 390,
+          "creditCalculation": "5 × 78",
+          "capacity": 102,
+          "termChargeUSD": 900,
+          "monthlyEquivalentUSD": 75,
+          "fullUseUSD": 0.73125,
+          "spendPerUsedClipUSD": 0.75,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "plan": "Elite 60K",
+          "route": "Web",
+          "value": 3239.88,
+          "monthlyCredits": 60000,
+          "creditsPerClip": 222,
+          "creditCalculation": "5 × 44.4",
+          "capacity": 270,
+          "termChargeUSD": 3239.88,
+          "monthlyEquivalentUSD": 269.99,
+          "fullUseUSD": 0.998963,
+          "spendPerUsedClipUSD": 2.6999,
+          "details": "../directory/piclumen.html",
+          "official": "https://www.piclumen.com",
+          "sources": [
+            {
+              "label": "Regular rates effective Nov 5 and Elite cost",
+              "url": "https://www.piclumen.com/blog/cheapest-ai-video-generators-pricing/"
+            },
+            {
+              "label": "Plan selector",
+              "url": "https://www.piclumen.com/pricing/"
+            }
+          ],
+          "rank": 3
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monthly-300",
+      "title": {
+        "en": "Monthly bill for 300 clips",
+        "zh": "每月做 300 条的完整账单"
+      },
+      "metric": "bill",
+      "term": "monthly",
+      "resolution": 720,
+      "seconds": 5,
+      "reference": 0,
+      "volume": 300,
+      "budget": null,
+      "formula": {
+        "en": "Keep plans where floor(monthly credits ÷ credits per clip) covers the target. Select the lowest complete charge for the billing term.",
+        "zh": "月度积分 ÷ 每条积分后向下取整，先筛出可覆盖产量的套餐，再取完整计费周期账单最低者。"
+      },
+      "rankingPrecision": 2,
+      "participantCount": 5,
+      "callirraRank": 1,
+      "callirraTied": false,
+      "rows": [
+        {
+          "providerId": "callirra",
+          "provider": "Callirra",
+          "plan": "Max-L",
+          "route": "Standard",
+          "value": 149,
+          "monthlyCredits": 18000,
+          "creditsPerClip": 60,
+          "creditCalculation": "5 × 12",
+          "capacity": 300,
+          "termChargeUSD": 149,
+          "monthlyEquivalentUSD": 149,
+          "fullUseUSD": 0.49666667,
+          "spendPerUsedClipUSD": 0.49666667,
+          "details": "../directory/callirra.html",
+          "official": "https://callirra.com",
+          "sources": [
+            {
+              "label": "Route rates & reference formula",
+              "url": "https://callirra.com/advantages/seedance"
+            },
+            {
+              "label": "All billing cycles",
+              "url": "https://callirra.com/advantages"
+            },
+            {
+              "label": "Credit expiry & checkout",
+              "url": "https://callirra.com/pricing"
+            },
+            {
+              "label": "Generator credit schedule",
+              "url": "https://callirra.com/credit-costs"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "providerId": "luma",
+          "provider": "Luma",
+          "plan": "Ultra",
+          "route": "Web",
+          "value": 300,
+          "monthlyCredits": 150000,
+          "creditsPerClip": 390,
+          "creditCalculation": "5 × 78",
+          "capacity": 384,
+          "termChargeUSD": 300,
+          "monthlyEquivalentUSD": 300,
+          "fullUseUSD": 0.78,
+          "spendPerUsedClipUSD": 1,
+          "details": "../directory/luma.html",
+          "official": "https://lumalabs.ai",
+          "sources": [
+            {
+              "label": "Model rates, video inputs & regular plans",
+              "url": "https://lumalabs.ai/pricing"
+            },
+            {
+              "label": "Machine-readable price table",
+              "url": "https://lumalabs.ai/pricing.md"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "providerId": "cutout",
+          "provider": "Cutout.pro",
+          "plan": "30,700 image credits",
+          "route": "Web",
+          "value": 399,
+          "monthlyCredits": 30700,
+          "creditsPerClip": 80,
+          "creditCalculation": "5 × 16",
+          "capacity": 383,
+          "termChargeUSD": 399,
+          "monthlyEquivalentUSD": 399,
+          "fullUseUSD": 1.03973941,
+          "spendPerUsedClipUSD": 1.33,
+          "details": "../directory/cutout.html",
+          "official": "https://www.cutout.pro/",
+          "sources": [
+            {
+              "label": "Web generator with standard 2.5 selected",
+              "url": "https://www.cutout.pro/image-to-video?model=seedance_2_5&referenceMode=seedance25_reference"
+            },
+            {
+              "label": "Model billing by output, resolution and input type",
+              "url": "https://www.cutout.pro/api-document/image-to-video"
+            },
+            {
+              "label": "Current monthly image-credit subscription prices",
+              "url": "https://www.cutout.pro/image-pricing"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "providerId": "topview",
+          "provider": "Topview",
+          "plan": "Ultra 5× · list",
+          "route": "Web",
+          "value": 750,
+          "monthlyCredits": 2500,
+          "creditsPerClip": 7.5,
+          "creditCalculation": "5 × 1.5",
+          "capacity": 333,
+          "termChargeUSD": 750,
+          "monthlyEquivalentUSD": 750,
+          "fullUseUSD": 2.25,
+          "spendPerUsedClipUSD": 2.5,
+          "details": "../directory/topview.html",
+          "official": "https://www.topview.ai",
+          "sources": [
+            {
+              "label": "Web plan cards, model rates and list prices",
+              "url": "https://www.topview.ai/pricing"
+            },
+            {
+              "label": "Thirty-second 720p example",
+              "url": "https://www.topview.ai/seedance-2-5"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "providerId": "heygen",
+          "provider": "HeyGen",
+          "plan": "Pro 100K",
+          "route": "Web",
+          "value": 4300,
+          "monthlyCredits": 100000,
+          "creditsPerClip": 38.5,
+          "creditCalculation": "5 × 7.7",
+          "capacity": 2597,
+          "termChargeUSD": 4300,
+          "monthlyEquivalentUSD": 4300,
+          "fullUseUSD": 1.6555,
+          "spendPerUsedClipUSD": 14.33333333,
+          "details": "../directory/heygen.html",
+          "official": "https://www.heygen.com",
+          "sources": [
+            {
+              "label": "Creative Studio model charges and access",
+              "url": "https://help.heygen.com/en/articles/17680953-how-to-create-b-roll-with-heygen-creative-studio"
+            },
+            {
+              "label": "Individual plans and Pro tier range",
+              "url": "https://www.heygen.com/pricing"
+            }
+          ],
+          "rank": 5
+        }
+      ],
+      "excluded": [
+        {
+          "providerId": "bandicam",
+          "provider": "Bandicam AI Studio",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "cutback",
+          "provider": "Cutback Selects",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "jogg",
+          "provider": "JoggAI",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "prayproduction",
+          "provider": "Pray Studio",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "synthesia",
+          "provider": "Synthesia",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "nightcafe",
+          "provider": "NightCafe Studio",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "viggle",
+          "provider": "Viggle",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "adobe",
+          "provider": "Adobe Firefly",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "scenario",
+          "provider": "Scenario",
+          "reason": "quote",
+          "description": {
+            "en": "No matching published generation quote",
+            "zh": "没有匹配的公开生成报价"
+          }
+        },
+        {
+          "providerId": "piclumen",
+          "provider": "PicLumen",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "pika",
+          "provider": "Pika",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "runway",
+          "provider": "Runway",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "openart",
+          "provider": "OpenArt",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "higgsfield",
+          "provider": "Higgsfield",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "artlist",
+          "provider": "Artlist",
+          "reason": "volume",
+          "description": {
+            "en": "Indexed plans do not cover the target",
+            "zh": "已核套餐额度不足以覆盖目标产量"
+          }
+        },
+        {
+          "providerId": "magnific",
+          "provider": "Magnific (Freepik)",
+          "reason": "term",
+          "description": {
+            "en": "No verified price for this billing term",
+            "zh": "没有该付款周期的已核价格"
+          }
+        }
+      ]
+    }
+  ]
+}
